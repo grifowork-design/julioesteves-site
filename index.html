@@ -94,6 +94,14 @@ footer .logo{font-size:20px}
 footer small{color:var(--mut)}
 @media(max-width:960px){.hero-grid,.split{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.pillars{grid-template-columns:1fr 1fr}.stats .wrap{grid-template-columns:1fr 1fr}.arch{margin:0 auto}.badge{left:8px}}
 @media(max-width:560px){.cards{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}.nav .links{display:none}.arch img{height:420px}}
+
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:8px;padding-bottom:8px}
+.band figure{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.band img{width:100%;height:320px;object-fit:cover;object-position:top;display:block;transition:transform .5s}
+.band figure:hover img{transform:scale(1.04)}
+.final-flex{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.final-flex img{width:100%;height:420px;object-fit:cover;object-position:top;border-radius:20px;border:1px solid rgba(255,255,255,.08)}
+@media(max-width:820px){.band{grid-template-columns:1fr}.final-flex{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -150,6 +158,7 @@ footer small{color:var(--mut)}
   </div>
 </section>
 
+<div class="wrap"><div class="band"><figure><img src="fotos/camisa-branca-rua.jpg" alt="Julio Esteves em Lisboa"></figure><figure><img src="fotos/preto-escadas.jpg" alt="Julio Esteves em ambiente corporativo"></figure><figure><img src="fotos/gola-alta-laranja.jpg" alt="Julio Esteves, retrato de estúdio"></figure></div></div>
 <section id="experiencia" class="wrap">
   <div class="split">
     <div>
@@ -165,13 +174,14 @@ footer small{color:var(--mut)}
         <span class="chip" data-i="ch6">Cloud e Automação</span>
       </div>
     </div>
+    <div><img src="fotos/blazer-estudio.jpg" alt="Julio Esteves, retrato executivo" style="width:100%;height:300px;object-fit:cover;object-position:top;border-radius:18px;margin-bottom:22px">
     <div class="timeline">
       <div class="tl"><div class="when" data-i="t1w">NOV 2025 · HOJE · LISBOA</div><h3 data-i="t1h">Senior Agile Transformation Consultant · MIGSO-PCUBED</h3><p data-i="t1p">Transformação Agile em serviços financeiros (SIBS Payments e Natixis, Groupe BPCE): framework de governação PMO empresarial, adoção Scrum e Kanban e alinhamento entre estratégia e entrega.</p></div>
       <div class="tl"><div class="when" data-i="t2w">ABR 2022 · NOV 2025 · PORTUGAL</div><h3 data-i="t2h">Account e IT Delivery Manager · Deal Technology</h3><p data-i="t2p">Portfólio de transformação digital acima de 20 milhões de euros, 8 programas em simultâneo e liderança de mais de 67 profissionais na Europa e na América Latina, com ganhos de eficiência até 30 por cento.</p></div>
       <div class="tl"><div class="when" data-i="t3w">JAN 2021 · ABR 2022 · BRASIL</div><h3 data-i="t3h">Software Project Manager e Agile Lead · Blue Advisory</h3><p data-i="t3p">Programas de transformação para clientes Fortune 500 em ambientes regulados, automação e RPA com poupanças acima de 1,2 milhões de euros e adoção da mudança melhorada em 25 por cento.</p></div>
       <div class="tl"><div class="when" data-i="t4w">MAI 2011 · MAR 2020 · BRASIL</div><h3 data-i="t4h">IT Manager e Head de Inovação · ESSE Engineering</h3><p data-i="t4p">Construção da função de TI para mais de 3.000 colaboradores e operações acima de 50 milhões de euros por ano: roadmap de transformação digital, estratégia cloud-first e governação reportada ao conselho.</p></div>
       <div class="tl"><div class="when" data-i="t5w">SET 2008 · MAI 2011 · BRASIL</div><h3 data-i="t5h">IT Head e Fundador do PMO · Dampecas Autoparts</h3><p data-i="t5p">Fundação do PMO interno, migrações de ERP e CRM e modernização da infraestrutura e da estratégia de TI.</p></div>
-    </div>
+    </div></div>
   </div>
 </section>
 
@@ -191,6 +201,7 @@ footer small{color:var(--mut)}
 </section>
 
 <section id="contacto" class="wrap final">
+  <div class="final-flex"><div>
   <div class="display" style="font-size:clamp(40px,6.5vw,84px)" data-i="cta_h">Vamos construir o próximo passo?</div>
   <p data-i="cta_p">Consultoria, palestras, podcast ou parcerias. Lisboa · Europa · remoto.</p>
   <a class="btn btn-teal" href="mailto:jcsar.esteves@gmail.com"><span data-i="cta_b">ENVIAR EMAIL</span> →</a>
@@ -201,6 +212,7 @@ footer small{color:var(--mut)}
     <textarea name="mensagem" rows="4" data-i-ph="f_msg" placeholder="A sua mensagem" required></textarea>
     <button class="btn btn-teal" type="submit" data-i="f_send">ENVIAR MENSAGEM</button>
   </form>
+  </div><img src="fotos/retrato-sombra.jpg" alt="Julio Esteves, retrato"></div>
 </section>
 
 <footer><div class="wrap">
