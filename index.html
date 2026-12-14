@@ -48,9 +48,9 @@ h1{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(40px,5.4vw,68p
 .lede{font-size:19px;color:var(--mut);max-width:56ch}
 .cta-row{display:flex;gap:16px;margin-top:36px;flex-wrap:wrap}
 .photo-col{position:relative}
-.arch{border:1.5px solid rgba(45,212,191,.5);border-radius:999px 999px 26px 26px;padding:14px;max-width:430px;margin-left:auto}
-.arch img{display:block;width:100%;height:520px;object-fit:cover;object-position:top center;border-radius:999px 999px 18px 18px}
-.badge{position:absolute;left:-14px;bottom:56px;background:#fff;color:#0a1f1c;border-radius:16px;padding:14px 20px;box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.arch{border:1.5px solid rgba(45,212,191,.5);border-radius:50%;padding:12px;max-width:430px;aspect-ratio:1/1;margin-left:auto}
+.arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%;border-radius:50%}
+.badge{position:absolute;left:-6px;bottom:38px;background:#fff;color:#0a1f1c;border-radius:16px;padding:14px 20px;box-shadow:0 24px 50px rgba(0,0,0,.45)}
 .badge b{font-family:Anton,sans-serif;font-size:30px;display:block;line-height:1;color:#06231f}
 .badge span{font-size:10px;font-weight:700;letter-spacing:.16em;color:#33524c}
 .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.015)}
@@ -93,7 +93,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;paddi
 footer .logo{font-size:20px}
 footer small{color:var(--mut)}
 @media(max-width:960px){.hero-grid,.split{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.pillars{grid-template-columns:1fr 1fr}.stats .wrap{grid-template-columns:1fr 1fr}.arch{margin:0 auto}.badge{left:8px}}
-@media(max-width:560px){.cards{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}.nav .links{display:none}.arch img{height:420px}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}.nav .links{display:none}}
 
 .band{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:8px;padding-bottom:8px}
 .band figure{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
@@ -102,6 +102,12 @@ footer small{color:var(--mut)}
 .final-flex{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
 .final-flex img{width:100%;height:420px;object-fit:cover;object-position:top;border-radius:20px;border:1px solid rgba(255,255,255,.08)}
 @media(max-width:820px){.band{grid-template-columns:1fr}.final-flex{grid-template-columns:1fr}}
+
+.tagline{padding:64px 0 8px;text-align:center}
+.tagline .big{font-family:Anton,sans-serif;font-size:clamp(30px,4.6vw,54px);line-height:1.12;letter-spacing:.01em;text-transform:none}
+.tagline .hl{background:var(--teal);color:#03211f;padding:0 12px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.tagline .areas{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;margin-top:28px;color:var(--mut);font-size:14.5px}
+.tagline .areas b{color:var(--txt);font-weight:600}
 </style>
 </head>
 <body>
@@ -133,11 +139,15 @@ footer small{color:var(--mut)}
     </div>
     <div class="photo-col">
       <div class="arch"><img src="foto.jpg" alt="Julio Esteves"></div>
-      <div class="badge"><b>24K+</b><span data-i="badge">REDE EXECUTIVA · LINKEDIN</span></div>
+      <div class="badge"><b>25K+</b><span data-i="badge">REDE EXECUTIVA · LINKEDIN</span></div>
     </div>
   </div>
 </div>
 
+<div class="tagline wrap">
+  <div class="big">Strategy, Technology &amp; AI<br>for <span class="hl">Real Business Impact.</span></div>
+  <div class="areas"><span><b>Digital Transformation</b></span><span><b>Project Management</b></span><span><b>Innovation &amp; Growth</b></span><span><b>Leadership &amp; AI for Business</b></span></div>
+</div>
 <div class="stats"><div class="wrap">
   <div class="stat"><b>17+</b><span data-i="s1">anos de experiência internacional</span></div>
   <div class="stat"><b>2</b><span data-i="s2">continentes: Europa e América Latina</span></div>
