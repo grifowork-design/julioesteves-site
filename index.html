@@ -108,6 +108,10 @@ footer small{color:var(--mut)}
 .tagline .hl{background:var(--teal);color:#03211f;padding:0 12px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .tagline .areas{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;margin-top:28px;color:var(--mut);font-size:14.5px}
 .tagline .areas b{color:var(--txt);font-weight:600}
+
+.name-title{font-family:Anton,sans-serif;font-size:clamp(52px,7.5vw,104px);line-height:.98;color:#fff;letter-spacing:.01em;margin-bottom:16px}
+.hero{overflow:hidden}
+.hero .bgface{position:absolute;top:0;right:0;height:100%;width:56%;object-fit:cover;object-position:center 20%;opacity:.16;-webkit-mask-image:linear-gradient(to right,transparent,#000 55%);mask-image:linear-gradient(to right,transparent,#000 55%);pointer-events:none}
 </style>
 </head>
 <body>
@@ -115,7 +119,6 @@ footer small{color:var(--mut)}
   <nav class="nav">
     <div class="links">
       <a href="#sobre" data-i="nav_about">SOBRE</a>
-      <a href="#experiencia" data-i="nav_exp">EXPERIÊNCIA</a>
       <a href="#kollter" data-i="nav_kol">MÉTODO KOLLTER</a>
     </div>
     <div class="logo">JULIO ESTEVES</div>
@@ -127,9 +130,11 @@ footer small{color:var(--mut)}
 </header>
 
 <div class="hero wrap">
+  <img class="bgface" src="fotos/retrato-sombra.jpg" alt="">
   <div class="hero-grid">
     <div>
-      <div class="eyebrow" data-i="eyebrow">Líder de Tecnologia · PMO · Governação de IA</div>
+      <div class="name-title">JULIO ESTEVES</div>
+      <div class="eyebrow" data-i="eyebrow">Líder de Tecnologia e Governação de IA</div>
       <h1 data-i="h1">Orquestro pessoas e agentes de IA para transformar organizações.</h1>
       <p class="lede" data-i="lede">Carreira construída desde 2008 a liderar estratégia de TI, PMO empresarial e transformação Agile na Europa e na América Latina. Criador do Método Kollter.</p>
       <div class="cta-row">
@@ -152,7 +157,7 @@ footer small{color:var(--mut)}
   <div class="stat"><b>17+</b><span data-i="s1">anos de experiência internacional</span></div>
   <div class="stat"><b>2</b><span data-i="s2">continentes: Europa e América Latina</span></div>
   <div class="stat"><b>5</b><span data-i="s3">pilares do Método Kollter</span></div>
-  <div class="stat"><b>UE</b><span data-i="s4">autorização de trabalho plena</span></div>
+  <div class="stat"><b>PT · BR</b><span data-i="s4">nacionalidade portuguesa e brasileira</span></div>
 </div></div>
 
 <section id="sobre" class="wrap">
@@ -168,32 +173,6 @@ footer small{color:var(--mut)}
   </div>
 </section>
 
-<div class="wrap"><div class="band"><figure><img src="fotos/camisa-branca-rua.jpg" alt="Julio Esteves em Lisboa"></figure><figure><img src="fotos/preto-escadas.jpg" alt="Julio Esteves em ambiente corporativo"></figure><figure><img src="fotos/gola-alta-laranja.jpg" alt="Julio Esteves, retrato de estúdio"></figure></div></div>
-<section id="experiencia" class="wrap">
-  <div class="split">
-    <div>
-      <div class="kicker" data-i="exp_k">Percurso</div>
-      <h2 data-i="exp_h">Transformação em grandes organizações.</h2>
-      <p style="color:var(--mut);max-width:48ch" data-i="exp_p">Do discovery de processos à operação com IA: estratégia de TI, PMO, Agile, gestão da mudança, cloud e automação.</p>
-      <div class="chips">
-        <span class="chip" data-i="ch1">Estratégia de TI</span>
-        <span class="chip" data-i="ch2">PMO Empresarial</span>
-        <span class="chip">Agile</span>
-        <span class="chip" data-i="ch4">Governação de IA</span>
-        <span class="chip">Lean Six Sigma</span>
-        <span class="chip" data-i="ch6">Cloud e Automação</span>
-      </div>
-    </div>
-    <div><img src="fotos/blazer-estudio.jpg" alt="Julio Esteves, retrato executivo" style="width:100%;height:300px;object-fit:cover;object-position:top;border-radius:18px;margin-bottom:22px">
-    <div class="timeline">
-      <div class="tl"><div class="when" data-i="t1w">NOV 2025 · HOJE · LISBOA</div><h3 data-i="t1h">Senior Agile Transformation Consultant · MIGSO-PCUBED</h3><p data-i="t1p">Transformação Agile em serviços financeiros: framework de governação PMO empresarial, adoção Scrum e Kanban e alinhamento entre estratégia e entrega.</p></div>
-      <div class="tl"><div class="when" data-i="t2w">ABR 2022 · NOV 2025 · PORTUGAL</div><h3 data-i="t2h">Account e IT Delivery Manager · Deal Technology</h3><p data-i="t2p">Portfólio de transformação digital acima de 20 milhões de euros, 8 programas em simultâneo e liderança de mais de 67 profissionais na Europa e na América Latina, com ganhos de eficiência até 30 por cento.</p></div>
-      <div class="tl"><div class="when" data-i="t3w">JAN 2021 · ABR 2022 · BRASIL</div><h3 data-i="t3h">Software Project Manager e Agile Lead · Blue Advisory</h3><p data-i="t3p">Programas de transformação para clientes Fortune 500 em ambientes regulados, automação e RPA com poupanças acima de 1,2 milhões de euros e adoção da mudança melhorada em 25 por cento.</p></div>
-      <div class="tl"><div class="when" data-i="t4w">MAI 2011 · MAR 2020 · BRASIL</div><h3 data-i="t4h">IT Manager e Head de Inovação · ESSE Engineering</h3><p data-i="t4p">Construção da função de TI para mais de 3.000 colaboradores e operações acima de 50 milhões de euros por ano: roadmap de transformação digital, estratégia cloud-first e governação reportada ao conselho.</p></div>
-      <div class="tl"><div class="when" data-i="t5w">SET 2008 · MAI 2011 · BRASIL</div><h3 data-i="t5h">IT Head e Fundador do PMO · Dampecas Autoparts</h3><p data-i="t5p">Fundação do PMO interno, migrações de ERP e CRM e modernização da infraestrutura e da estratégia de TI.</p></div>
-    </div></div>
-  </div>
-</section>
 
 <section id="kollter" class="kollter">
   <div class="wrap">
@@ -211,7 +190,7 @@ footer small{color:var(--mut)}
 </section>
 
 <section id="contacto" class="wrap final">
-  <div class="final-flex"><div>
+  <div>
   <div class="display" style="font-size:clamp(40px,6.5vw,84px)" data-i="cta_h">Vamos construir o próximo passo?</div>
   <p data-i="cta_p">Consultoria, palestras, podcast ou parcerias. Lisboa · Europa · remoto.</p>
   <a class="btn btn-teal" href="mailto:jcsar.esteves@gmail.com"><span data-i="cta_b">ENVIAR EMAIL</span> →</a>
@@ -222,7 +201,7 @@ footer small{color:var(--mut)}
     <textarea name="mensagem" rows="4" data-i-ph="f_msg" placeholder="A sua mensagem" required></textarea>
     <button class="btn btn-teal" type="submit" data-i="f_send">ENVIAR MENSAGEM</button>
   </form>
-  </div><img src="fotos/retrato-sombra.jpg" alt="Julio Esteves, retrato"></div>
+  </div>
 </section>
 
 <footer><div class="wrap">
@@ -232,8 +211,8 @@ footer small{color:var(--mut)}
 
 <script>
 const T={
-en:{nav_about:"ABOUT",nav_exp:"EXPERIENCE",nav_kol:"KOLLTER METHOD",nav_cta:"TALK TO ME",eyebrow:"Technology Leader · PMO · AI Governance",h1:"I orchestrate people and AI agents to transform organizations.",lede:"A career built since 2008 leading IT strategy, enterprise PMO and Agile transformation across Europe and Latin America. Creator of the Kollter Method.",b_linkedin:"VIEW LINKEDIN",b_podcast:"LISTEN TO THE PODCAST",badge:"EXECUTIVE NETWORK · LINKEDIN",s1:"years of international experience",s2:"continents: Europe and Latin America",s3:"pillars of the Kollter Method",s4:"full EU work authorisation",hub_k:"Where to find me",hub_h:"One hub for everything I build.",c_linkedin:"Executive networking, Brazil and Europe",c_podcast:"AI, technology and the future of work, on Spotify",c_kollter:"Orchestration method for humans + AI agents",c_ig1:"AI authority: business, productivity and news",c_ig2:"Behind the scenes of the work and life behind AI",c_cv_t:"CV on request",c_cv:"Full version, sent on request by email",exp_k:"Track record",exp_h:"Transformation in large organizations.",exp_p:"From process discovery to AI-enabled operations: IT strategy, PMO, Agile, change management, cloud and automation.",ch1:"IT Strategy",ch2:"Enterprise PMO",ch4:"AI Governance",ch6:"Cloud and Automation",t1w:"NOV 2025 · PRESENT · LISBON",t1h:"Senior Agile Transformation Consultant · MIGSO-PCUBED",t1p:"Agile transformation in financial services: enterprise PMO governance framework, Scrum and Kanban adoption and strategy-to-delivery alignment.",t2w:"APR 2022 · NOV 2025 · PORTUGAL",t2h:"Account and IT Delivery Manager · Deal Technology",t2p:"Digital transformation portfolio above 20 million euros, 8 concurrent programs and leadership of 67+ professionals across Europe and Latin America, with efficiency gains up to 30 percent.",t3w:"JAN 2021 · APR 2022 · BRAZIL",t3h:"Software Project Manager and Agile Lead · Blue Advisory",t3p:"Transformation programs for Fortune 500 clients in regulated environments, automation and RPA with savings above 1.2 million euros and change adoption improved by 25 percent.",t4w:"MAY 2011 · MAR 2020 · BRAZIL",t4h:"IT Manager and Head of Innovation · ESSE Engineering",t4p:"Built the IT function for 3,000+ employees and operations above 50 million euros a year: digital transformation roadmap, cloud-first strategy and governance reported to the board.",t5w:"SEP 2008 · MAY 2011 · BRAZIL",t5h:"IT Head and PMO Founder · Dampecas Autoparts",t5p:"Founded the internal PMO, ERP and CRM migrations and modernization of IT infrastructure and strategy.",kol_h:"Kollter Method",kol_p:"My methodology for hybrid teams, where people and AI agents work as one system, with people keeping responsibility for decisions.",kol_b:"EXPLORE THE METHOD",cta_h:"Shall we build the next step?",cta_p:"Consulting, talks, podcast or partnerships. Lisbon · Europe · remote.",cta_b:"SEND EMAIL",f_name:"Your name",f_email:"Your email",f_subj:"Subject",f_msg:"Your message",f_send:"SEND MESSAGE",foot:"Lisbon, Portugal"},
-es:{nav_about:"SOBRE MÍ",nav_exp:"EXPERIENCIA",nav_kol:"MÉTODO KOLLTER",nav_cta:"HABLAR CONMIGO",eyebrow:"Líder de Tecnología · PMO · Gobernanza de IA",h1:"Orquesto personas y agentes de IA para transformar organizaciones.",lede:"Carrera construida desde 2008 liderando estrategia de TI, PMO empresarial y transformación Agile en Europa y América Latina. Creador del Método Kollter.",b_linkedin:"VER LINKEDIN",b_podcast:"ESCUCHAR EL PODCAST",badge:"RED EJECUTIVA · LINKEDIN",s1:"años de experiencia internacional",s2:"continentes: Europa y América Latina",s3:"pilares del Método Kollter",s4:"autorización de trabajo plena en la UE",hub_k:"Dónde encontrarme",hub_h:"Un hub para todo lo que construyo.",c_linkedin:"Networking ejecutivo, Brasil y Europa",c_podcast:"IA, tecnología y el futuro del trabajo, en Spotify",c_kollter:"Método de orquestación humano + agentes de IA",c_ig1:"Autoridad en IA: negocios, productividad y noticias",c_ig2:"Bastidores del trabajo y de la vida detrás de la IA",c_cv_t:"CV a petición",c_cv:"Versión completa, enviada a petición por email",exp_k:"Trayectoria",exp_h:"Transformación en grandes organizaciones.",exp_p:"Del discovery de procesos a la operación con IA: estrategia de TI, PMO, Agile, gestión del cambio, cloud y automatización.",ch1:"Estrategia de TI",ch2:"PMO Empresarial",ch4:"Gobernanza de IA",ch6:"Cloud y Automatización",t1w:"NOV 2025 · HOY · LISBOA",t1h:"Senior Agile Transformation Consultant · MIGSO-PCUBED",t1p:"Transformación Agile en servicios financieros: marco de gobernanza PMO empresarial, adopción Scrum y Kanban y alineación entre estrategia y entrega.",t2w:"ABR 2022 · NOV 2025 · PORTUGAL",t2h:"Account e IT Delivery Manager · Deal Technology",t2p:"Portafolio de transformación digital por encima de 20 millones de euros, 8 programas simultáneos y liderazgo de más de 67 profesionales en Europa y América Latina, con ganancias de eficiencia de hasta el 30 por ciento.",t3w:"ENE 2021 · ABR 2022 · BRASIL",t3h:"Software Project Manager y Agile Lead · Blue Advisory",t3p:"Programas de transformación para clientes Fortune 500 en entornos regulados, automatización y RPA con ahorros superiores a 1,2 millones de euros y adopción del cambio mejorada en un 25 por ciento.",t4w:"MAY 2011 · MAR 2020 · BRASIL",t4h:"IT Manager y Head de Innovación · ESSE Engineering",t4p:"Construcción de la función de TI para más de 3.000 empleados y operaciones por encima de 50 millones de euros al año: roadmap de transformación digital, estrategia cloud-first y gobernanza reportada al consejo.",t5w:"SEP 2008 · MAY 2011 · BRASIL",t5h:"IT Head y Fundador del PMO · Dampecas Autoparts",t5p:"Fundación del PMO interno, migraciones de ERP y CRM y modernización de la infraestructura y la estrategia de TI.",kol_h:"Método Kollter",kol_p:"Mi metodología para equipos híbridos, en los que personas y agentes de IA trabajan como un solo sistema, con las personas manteniendo la responsabilidad de las decisiones.",kol_b:"CONOCER EL MÉTODO",cta_h:"¿Construimos el próximo paso?",cta_p:"Consultoría, conferencias, podcast o alianzas. Lisboa · Europa · remoto.",cta_b:"ENVIAR EMAIL",f_name:"Su nombre",f_email:"Su email",f_subj:"Asunto",f_msg:"Su mensaje",f_send:"ENVIAR MENSAJE",foot:"Lisboa, Portugal"}};
+en:{nav_about:"ABOUT",nav_exp:"EXPERIENCE",nav_kol:"KOLLTER METHOD",nav_cta:"TALK TO ME",eyebrow:"Technology and AI Governance Leader",h1:"I orchestrate people and AI agents to transform organizations.",lede:"A career built since 2008 leading IT strategy, enterprise PMO and Agile transformation across Europe and Latin America. Creator of the Kollter Method.",b_linkedin:"VIEW LINKEDIN",b_podcast:"LISTEN TO THE PODCAST",badge:"EXECUTIVE NETWORK · LINKEDIN",s1:"years of international experience",s2:"continents: Europe and Latin America",s3:"pillars of the Kollter Method",s4:"full EU work authorisation",hub_k:"Where to find me",hub_h:"One hub for everything I build.",c_linkedin:"Executive networking, Brazil and Europe",c_podcast:"AI, technology and the future of work, on Spotify",c_kollter:"Orchestration method for humans + AI agents",c_ig1:"AI authority: business, productivity and news",c_ig2:"Behind the scenes of the work and life behind AI",c_cv_t:"CV on request",c_cv:"Full version, sent on request by email",exp_k:"Track record",exp_h:"Transformation in large organizations.",exp_p:"From process discovery to AI-enabled operations: IT strategy, PMO, Agile, change management, cloud and automation.",ch1:"IT Strategy",ch2:"Enterprise PMO",ch4:"AI Governance",ch6:"Cloud and Automation",t1w:"NOV 2025 · PRESENT · LISBON",t1h:"Senior Agile Transformation Consultant · MIGSO-PCUBED",t1p:"Agile transformation in financial services: enterprise PMO governance framework, Scrum and Kanban adoption and strategy-to-delivery alignment.",t2w:"APR 2022 · NOV 2025 · PORTUGAL",t2h:"Account and IT Delivery Manager · Deal Technology",t2p:"Digital transformation portfolio above 20 million euros, 8 concurrent programs and leadership of 67+ professionals across Europe and Latin America, with efficiency gains up to 30 percent.",t3w:"JAN 2021 · APR 2022 · BRAZIL",t3h:"Software Project Manager and Agile Lead · Blue Advisory",t3p:"Transformation programs for Fortune 500 clients in regulated environments, automation and RPA with savings above 1.2 million euros and change adoption improved by 25 percent.",t4w:"MAY 2011 · MAR 2020 · BRAZIL",t4h:"IT Manager and Head of Innovation · ESSE Engineering",t4p:"Built the IT function for 3,000+ employees and operations above 50 million euros a year: digital transformation roadmap, cloud-first strategy and governance reported to the board.",t5w:"SEP 2008 · MAY 2011 · BRAZIL",t5h:"IT Head and PMO Founder · Dampecas Autoparts",t5p:"Founded the internal PMO, ERP and CRM migrations and modernization of IT infrastructure and strategy.",kol_h:"Kollter Method",kol_p:"My methodology for hybrid teams, where people and AI agents work as one system, with people keeping responsibility for decisions.",kol_b:"EXPLORE THE METHOD",cta_h:"Shall we build the next step?",cta_p:"Consulting, talks, podcast or partnerships. Lisbon · Europe · remote.",cta_b:"SEND EMAIL",f_name:"Your name",f_email:"Your email",f_subj:"Subject",f_msg:"Your message",f_send:"SEND MESSAGE",foot:"Lisbon, Portugal"},
+es:{nav_about:"SOBRE MÍ",nav_exp:"EXPERIENCIA",nav_kol:"MÉTODO KOLLTER",nav_cta:"HABLAR CONMIGO",eyebrow:"Líder de Tecnología y Gobernanza de IA",h1:"Orquesto personas y agentes de IA para transformar organizaciones.",lede:"Carrera construida desde 2008 liderando estrategia de TI, PMO empresarial y transformación Agile en Europa y América Latina. Creador del Método Kollter.",b_linkedin:"VER LINKEDIN",b_podcast:"ESCUCHAR EL PODCAST",badge:"RED EJECUTIVA · LINKEDIN",s1:"años de experiencia internacional",s2:"continentes: Europa y América Latina",s3:"pilares del Método Kollter",s4:"autorización de trabajo plena en la UE",hub_k:"Dónde encontrarme",hub_h:"Un hub para todo lo que construyo.",c_linkedin:"Networking ejecutivo, Brasil y Europa",c_podcast:"IA, tecnología y el futuro del trabajo, en Spotify",c_kollter:"Método de orquestación humano + agentes de IA",c_ig1:"Autoridad en IA: negocios, productividad y noticias",c_ig2:"Bastidores del trabajo y de la vida detrás de la IA",c_cv_t:"CV a petición",c_cv:"Versión completa, enviada a petición por email",exp_k:"Trayectoria",exp_h:"Transformación en grandes organizaciones.",exp_p:"Del discovery de procesos a la operación con IA: estrategia de TI, PMO, Agile, gestión del cambio, cloud y automatización.",ch1:"Estrategia de TI",ch2:"PMO Empresarial",ch4:"Gobernanza de IA",ch6:"Cloud y Automatización",t1w:"NOV 2025 · HOY · LISBOA",t1h:"Senior Agile Transformation Consultant · MIGSO-PCUBED",t1p:"Transformación Agile en servicios financieros: marco de gobernanza PMO empresarial, adopción Scrum y Kanban y alineación entre estrategia y entrega.",t2w:"ABR 2022 · NOV 2025 · PORTUGAL",t2h:"Account e IT Delivery Manager · Deal Technology",t2p:"Portafolio de transformación digital por encima de 20 millones de euros, 8 programas simultáneos y liderazgo de más de 67 profesionales en Europa y América Latina, con ganancias de eficiencia de hasta el 30 por ciento.",t3w:"ENE 2021 · ABR 2022 · BRASIL",t3h:"Software Project Manager y Agile Lead · Blue Advisory",t3p:"Programas de transformación para clientes Fortune 500 en entornos regulados, automatización y RPA con ahorros superiores a 1,2 millones de euros y adopción del cambio mejorada en un 25 por ciento.",t4w:"MAY 2011 · MAR 2020 · BRASIL",t4h:"IT Manager y Head de Innovación · ESSE Engineering",t4p:"Construcción de la función de TI para más de 3.000 empleados y operaciones por encima de 50 millones de euros al año: roadmap de transformación digital, estrategia cloud-first y gobernanza reportada al consejo.",t5w:"SEP 2008 · MAY 2011 · BRASIL",t5h:"IT Head y Fundador del PMO · Dampecas Autoparts",t5p:"Fundación del PMO interno, migraciones de ERP y CRM y modernización de la infraestructura y la estrategia de TI.",kol_h:"Método Kollter",kol_p:"Mi metodología para equipos híbridos, en los que personas y agentes de IA trabajan como un solo sistema, con las personas manteniendo la responsabilidad de las decisiones.",kol_b:"CONOCER EL MÉTODO",cta_h:"¿Construimos el próximo paso?",cta_p:"Consultoría, conferencias, podcast o alianzas. Lisboa · Europa · remoto.",cta_b:"ENVIAR EMAIL",f_name:"Su nombre",f_email:"Su email",f_subj:"Asunto",f_msg:"Su mensaje",f_send:"ENVIAR MENSAJE",foot:"Lisboa, Portugal"}};
 function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-ph]").forEach(e=>{const k=e.getAttribute("data-i-ph");if(T[l]&&T[l][k])e.placeholder=T[l][k]});document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
 const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
