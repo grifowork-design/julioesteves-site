@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentes de IA nas empresas: riscos, limites e supervisão | Julio Esteves</title>
+<meta name="description" content="Agentes de IA executam tarefas e ligam-se a outros sistemas. Conheça os 5 riscos principais e como desenhar limites, supervisão humana e responsabilidade antes de escalar.">
+<link rel="canonical" href="https://julioesteves.com/artigos/agentes-de-ia-riscos-limites-supervisao/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#041210;--bg2:#061a17;--line:rgba(94,234,212,.16);--teal:#1fc2cf;--teal2:#2dd4bf;--txt:#f2f7f6;--mut:#9db8b3;--rad:22px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--teal2)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:26px 0}
+.logo{font-family:Anton,sans-serif;font-size:24px;letter-spacing:.04em;color:var(--txt);text-decoration:none}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--teal);text-transform:uppercase}
+h1{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(32px,4.6vw,50px);line-height:1.1;margin:18px 0 26px}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:42px 0 16px;color:var(--txt)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--txt)}
+article p{color:#d7e6e2;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#d7e6e2;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:36px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--teal);color:#03211f;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.45);color:var(--txt)}
+.lede{font-size:19px;color:var(--mut);margin-bottom:22px}
+.card{display:block;background:linear-gradient(160deg,rgba(45,212,191,.10),rgba(255,255,255,.02) 55%);border:1px solid var(--line);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--txt);margin:8px 0 10px}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--teal2);text-transform:uppercase}
+main{padding:30px 0 70px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+iframe{max-width:100%}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="logo" href="/">JULIO ESTEVES</a></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/">← Todos os artigos</a></p>
+<article>
+<h1>Agentes de IA nas empresas: riscos, limites e supervisão</h1>
+<p>A inteligência artificial está a deixar de apenas responder a perguntas. Os agentes executam tarefas, encadeiam passos, tomam microdecisões e interagem com outros sistemas. É exatamente essa capacidade que os torna úteis, e é exatamente ela que muda a natureza do risco: o erro deixa de ser uma resposta errada num ecrã e passa a ser uma ação errada no mundo real da empresa. Dar autonomia sem desenhar controlo não é inovação rápida; é risco a escalar sem dono.</p>
+<h2>Os 5 riscos que aparecem em todas as empresas</h2>
+<h3>1. Exposição de dados sensíveis</h3>
+<p>Um agente só trabalha bem com contexto, e contexto empresarial inclui contratos, dados de clientes, valores, documentos internos. Cada ligação nova (email, drive, CRM, ferramentas) é mais uma superfície por onde a informação circula. O risco não é só fuga para fora: é também o agente usar dados num contexto onde não devia, por exemplo misturar informação de um cliente na resposta a outro.</p>
+<h3>2. Ações executadas sem supervisão</h3>
+<p>Responder é reversível; executar, muitas vezes, não é. Enviar, apagar, partilhar, alterar um registo, desencadear um processo: um agente que executa sem pontos de aprovação transforma cada desvio, erro de interpretação ou instrução maliciosa num facto consumado. O caso extremo deste risco é o <a href="/artigos/prompt-injection-risco-agentes-de-ia/">prompt injection</a>, em que a &quot;ordem&quot; nem sequer veio de dentro da empresa.</p>
+<h3>3. Decisões enviesadas ou incorretas</h3>
+<p>Agentes herdam os limites dos modelos e dos dados com que trabalham: respostas plausíveis mas erradas, critérios inconsistentes entre casos semelhantes, confiança igual no acerto e no erro. Em tarefas de baixo impacto, isto é ruído; em triagem de clientes, apoio a decisões de crédito, seleção ou atendimento, é um problema de qualidade e, em alguns contextos, de conformidade.</p>
+<h3>4. Vulnerabilidades de segurança</h3>
+<p>Cada integração é uma credencial, cada credencial é uma porta. Agentes ligados a muitos sistemas com permissões largas concentram acesso de uma forma que nenhum colaborador humano concentra. Sem inventário e sem permissões mínimas, a empresa nem sequer sabe dizer que sistemas um agente comprometido consegue alcançar.</p>
+<h3>5. Falta de responsabilidade definida</h3>
+<p>Se um agente errar hoje, quem responde? Se a resposta demora, o problema não é o agente: é a governação que não existe. Sem um dono interno nomeado, sem registo de ações e sem um procedimento de paragem, a empresa tem autonomia a correr e accountability a zero. É o risco que transforma todos os outros de incidentes geríveis em crises.</p>
+<h2>Limites: a autonomia desenha-se, não se concede</h2>
+<p>A pergunta útil não é &quot;agentes sim ou não&quot;, mas &quot;que nível de autonomia, para que tarefa, com que limites&quot;. Na prática, três níveis cobrem a maioria dos casos:</p>
+<ul><li><strong>Sugerir:</strong> o agente analisa e propõe; o humano decide e executa. Adequado para tarefas novas, sensíveis ou mal compreendidas.</li><li><strong>Executar com aprovação:</strong> o agente prepara tudo e executa depois de um humano aprovar o passo concreto. Adequado para ações com impacto externo ou irreversível.</li><li><strong>Executar com auditoria:</strong> o agente executa dentro de um perímetro estreito e registado, com revisão posterior por amostragem ou por exceção. Adequado apenas para tarefas repetitivas, de baixo impacto e com histórico limpo.</li></ul>
+<p>A maturidade de uma empresa neste tema mede-se pela disciplina com que move tarefas entre níveis: sobe de nível com evidência, desce ao primeiro incidente, e nunca começa pelo terceiro nível &quot;para testar&quot;.</p>
+<h2>Supervisão humana: requisito, não travão</h2>
+<p>A supervisão humana é frequentemente apresentada como o preço da prudência. É o contrário: é o mecanismo que permite dar mais autonomia com segurança. O Regulamento (UE) 2024/1689 (EU AI Act) consagra a supervisão humana como requisito para os sistemas de IA de risco elevado, exigindo que quem supervisiona consiga compreender, intervir e interromper o sistema. Mesmo fora do âmbito legal direto, o princípio é boa engenharia de gestão: quem não consegue parar um agente não o está a governar, está a observá-lo.</p>
+<p>Supervisão que funciona tem três componentes concretos: <strong>pontos de aprovação</strong> desenhados nas ações sensíveis, <strong>registo completo</strong> do que o agente leu, decidiu e fez, e <strong>uma pessoa nomeada</strong> que revê, responde e tem autoridade para desligar. Frameworks de gestão de risco como o NIST AI RMF organizam exatamente este trabalho nas suas funções de governação e gestão do risco (Govern e Manage): papéis claros, risco identificado, resposta definida e monitorização contínua.</p>
+<h2>Quem decide, quem supervisiona, quem desliga</h2>
+<p>A forma mais simples de tornar isto operacional é uma matriz de responsabilidades por agente ou por família de agentes: quem aprova a entrada em produção, quem supervisiona no dia a dia, quem é consultado em caso de dúvida, quem é informado dos incidentes e quem tem a autoridade de paragem. É a lógica de uma matriz RACI aplicada a agentes, que desenvolvo na página de framework desta frente: <a href="/frameworks/ai-governance-raci/">AI Governance RACI, vista de agentes</a>. Combinada com uma avaliação de risco por caso de uso (<a href="/frameworks/ai-risk-assessment/">AI Risk Assessment</a>), é o mínimo que separa &quot;temos agentes&quot; de &quot;governamos agentes&quot;.</p>
+<h2>Fontes</h2>
+<ul><li>Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024 (EU AI Act), em especial o artigo 14.º, supervisão humana, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado a 22-12-2026).</li><li>National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 22-12-2026).</li></ul>
+<hr>
+<p><strong>Avalie a maturidade de IA da sua empresa.</strong> O AI Maturity Assessment inclui a forma como a sua organização inventaria, limita e supervisiona agentes, e indica o próximo passo certo para o seu nível: <a href="/avaliacao/">fazer a avaliação gratuita</a>.</p>
+<p><em>Versão curta deste tema, publicada no Instagram: <a href="https://www.instagram.com/p/DgxyqOuNlmq/">Agentes de IA: quais são os riscos?</a></em></p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · Lisboa, Portugal</small>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prompt injection: o risco de segurança que a sua empresa ainda não está a tratar | Julio Esteves</title>
+<meta name="description" content="Prompt injection é dar ordens ao seu agente de IA através de texto de terceiros. Saiba como funciona, onde entra e que controlos aplicar antes de dar autonomia a agentes.">
+<link rel="canonical" href="https://julioesteves.com/artigos/prompt-injection-risco-agentes-de-ia/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#041210;--bg2:#061a17;--line:rgba(94,234,212,.16);--teal:#1fc2cf;--teal2:#2dd4bf;--txt:#f2f7f6;--mut:#9db8b3;--rad:22px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--teal2)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:26px 0}
+.logo{font-family:Anton,sans-serif;font-size:24px;letter-spacing:.04em;color:var(--txt);text-decoration:none}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--teal);text-transform:uppercase}
+h1{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(32px,4.6vw,50px);line-height:1.1;margin:18px 0 26px}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:42px 0 16px;color:var(--txt)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--txt)}
+article p{color:#d7e6e2;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#d7e6e2;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:36px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--teal);color:#03211f;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.45);color:var(--txt)}
+.lede{font-size:19px;color:var(--mut);margin-bottom:22px}
+.card{display:block;background:linear-gradient(160deg,rgba(45,212,191,.10),rgba(255,255,255,.02) 55%);border:1px solid var(--line);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--txt);margin:8px 0 10px}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--teal2);text-transform:uppercase}
+main{padding:30px 0 70px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+iframe{max-width:100%}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="logo" href="/">JULIO ESTEVES</a></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/">← Todos os artigos</a></p>
+<article>
+<h1>Prompt injection: o risco de segurança que a sua empresa ainda não está a tratar</h1>
+<p>Um agente de IA lê tudo o que lhe chega: os seus pedidos, mas também emails, PDFs, páginas web e documentos partilhados. Se um desses textos trouxer uma instrução escondida, o agente pode segui-la como se fosse sua. Não é um cenário teórico nem uma falha exótica: chama-se prompt injection, e é hoje o risco mais invisível de quem já usa agentes no trabalho real.</p>
+<h2>O que é prompt injection, em linguagem de gestão</h2>
+<p>Prompt injection é a manipulação de um modelo ou agente de IA através de instruções inseridas no conteúdo que ele processa. O OWASP, no seu Top 10 de riscos para aplicações com modelos de linguagem, coloca o prompt injection no primeiro lugar da lista (LLM01) e distingue duas formas:</p>
+<ul><li><strong>Direta:</strong> o próprio utilizador escreve instruções para contornar as regras do sistema, por exemplo para extrair informação que não devia ver.</li><li><strong>Indireta:</strong> a instrução vem de fora, escondida num email, num documento, numa página web ou até numa imagem que o agente é chamado a processar. É esta a forma que interessa às empresas, porque não exige um atacante dentro de casa: basta o agente ler o sítio errado.</li></ul>
+<p>A diferença para uma vulnerabilidade clássica é incómoda: não há um &quot;bug&quot; para corrigir com uma atualização. O agente foi desenhado para seguir instruções em linguagem natural, e a instrução maliciosa chega exatamente nesse formato. A defesa, por isso, não é um produto que se compra: é um conjunto de decisões de desenho e de governação.</p>
+<h2>Porque é que isto é um problema de empresa, e não de informática</h2>
+<p>Um agente com permissões reais pode fazer dano real. Pense no que um agente típico de escritório já consegue fazer hoje: ler e resumir emails, consultar documentos internos, criar e mover ficheiros, preparar respostas, executar fluxos noutras ferramentas. Se uma instrução escondida o desviar, as consequências possíveis são da mesma ordem: expor dados que leu, enviar o que não devia, apagar ou alterar registos, executar uma ação sensível sem que ninguém tenha pedido.</p>
+<p>O ponto que costuma falhar nas conversas internas é a atribuição de responsabilidade. Quando um colaborador segue uma instrução de um email fraudulento, a empresa trata isso como um problema de formação e de processo. Quando um agente segue uma instrução escondida num documento, a tentação é tratar como &quot;erro da IA&quot;. Não é: é uma falha de desenho do sistema que a empresa decidiu operar, com permissões que a empresa concedeu. A pergunta certa não é &quot;porque é que o agente obedeceu?&quot;, mas &quot;porque é que o agente tinha poder para obedecer àquilo?&quot;.</p>
+<h2>Onde o risco entra, na prática</h2>
+<p>Os pontos de entrada são os canais normais de trabalho de um agente:</p>
+<ul><li><strong>Email e mensagens</strong> que o agente resume, classifica ou responde.</li><li><strong>Documentos de terceiros</strong>: propostas, contratos, relatórios, currículos, anexos em geral.</li><li><strong>Páginas web e resultados de pesquisa</strong> que o agente consulta para responder ou investigar.</li><li><strong>Conteúdo colado pelo próprio utilizador</strong>: texto copiado de um site ou de outro chat e colado na conversa, que pode trazer instruções embutidas sem o utilizador saber.</li><li><strong>Sistemas ligados</strong>: registos, tickets e notas em ferramentas que o agente lê como contexto.</li></ul>
+<p>Regra prática que decorre disto: <strong>todo o conteúdo que não foi escrito por si nem pela sua equipa é entrada não confiável</strong>, mesmo quando parece inofensivo. O agente não distingue tipografia de intenções; quem tem de fazer essa distinção é o desenho do processo à volta dele.</p>
+<h2>Os controlos que funcionam (e os que só parecem funcionar)</h2>
+<p>Não existe um filtro que elimine o prompt injection. Existe uma combinação de controlos que reduz a probabilidade e, sobretudo, limita o estrago quando acontece:</p>
+<ol><li><strong>Permissões mínimas por tarefa.</strong> O agente recebe acesso apenas ao que a tarefa exige: ler aqueles documentos, escrever naquela pasta, preparar (não enviar) aquela resposta. Agente com acesso a tudo é um incidente à espera de instrução.</li><li><strong>Separação entre propor e executar.</strong> O agente prepara; um humano aprova as ações sensíveis: enviar para fora, apagar, partilhar, pagar, alterar registos de clientes. A aprovação humana nos pontos certos não trava a produtividade: trava exatamente as ações irreversíveis.</li><li><strong>Conteúdo externo marcado como não confiável.</strong> No desenho do processo, documentos e páginas de terceiros entram como dados a analisar, nunca como ordens a seguir. As instruções válidas são as do pedido original e das políticas da empresa.</li><li><strong>Registo de ações.</strong> Tudo o que o agente faz fica registado e pode ser revisto: o que leu, o que decidiu, o que executou. Sem registo, não há auditoria; sem auditoria, não há governação, há confiança cega.</li><li><strong>Limites de alcance e de volume.</strong> Tarefas com fronteiras explícitas (este cliente, este período, este número máximo de registos) contêm o impacto de qualquer desvio.</li><li><strong>Testes com conteúdo hostil.</strong> Antes de colocar um agente em produção, testar com documentos preparados para o desviar. Se a equipa nunca tentou atacar o próprio agente, não sabe onde ele cede.</li></ol>
+<p>O que não chega: confiar que &quot;o modelo é inteligente e vai perceber&quot;, ou proibir agentes e empurrar o uso para a sombra, onde ninguém desenha controlo nenhum. A proibição sem alternativa produz exatamente o ambiente sem governação que se queria evitar.</p>
+<h2>Checklist: antes de dar autonomia a um agente</h2>
+<ul><li>O agente tem inventário? Sabemos que ele existe, para que serve e quem é o dono interno.</li><li>As permissões são as mínimas para a tarefa, revistas e com prazo?</li><li>As ações sensíveis exigem aprovação humana antes de executar?</li><li>O conteúdo externo é tratado como dado, nunca como instrução?</li><li>Há registo completo de ações, revisto por alguém com nome?</li><li>Alguém testou o agente com conteúdo hostil antes da entrada em produção?</li><li>Se o agente errar hoje, quem responde e quem o desliga?</li></ul>
+<p>Esta checklist é a versão curta do instrumento completo de avaliação de risco que uso nesta frente: <a href="/frameworks/ai-risk-assessment/">AI Risk Assessment</a>. Para o desenho de quem aprova, quem supervisiona e quem desliga agentes na sua organização, veja também o artigo sobre <a href="/artigos/agentes-de-ia-riscos-limites-supervisao/">riscos, limites e supervisão de agentes de IA</a>.</p>
+<h2>Fontes</h2>
+<ul><li>OWASP GenAI Security Project, <em>LLM Top 10: LLM01 Prompt Injection</em>, https://genai.owasp.org/llmrisk/llm01-prompt-injection/ (consultado a 22-12-2026).</li><li>National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 22-12-2026).</li></ul>
+<hr>
+<p><strong>Avalie a maturidade de IA da sua empresa.</strong> O AI Maturity Assessment mostra em que nível a sua organização está, incluindo a forma como trata riscos como este, e qual é o próximo passo certo: <a href="/avaliacao/">fazer a avaliação gratuita</a>.</p>
+<p><em>Versão curta deste tema, publicada no Instagram: <a href="https://www.instagram.com/p/DgzouwnD8DI/">Cuidados com os agentes, Ep. 3: prompt injection</a></em></p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · Lisboa, Portugal</small>
+</div></footer>
+</body>
+</html>
