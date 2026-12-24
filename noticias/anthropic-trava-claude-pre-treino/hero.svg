@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Núcleo de modelo de IA com cadeado">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/></linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".28"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+<g stroke="rgba(94,234,212,.22)" stroke-width="1"><path d="M0 120 H1200M0 555 H1200"/></g>
+
+<circle cx="520" cy="337" r="255" fill="url(#glow)"/>
+<g fill="none" stroke="#1fc2cf" stroke-width="4">
+<circle cx="520" cy="337" r="185"/><circle cx="520" cy="337" r="125" stroke="#2dd4bf"/><circle cx="520" cy="337" r="62"/>
+</g>
+<g stroke="rgba(94,234,212,.45)" stroke-width="3"><path d="M520 152 V215M520 459 V522M335 337 H398M642 337 H705M390 207 L435 252M605 422 L650 467M650 207 L605 252M435 422 L390 467"/></g>
+<g><rect x="690" y="380" width="230" height="180" rx="24" fill="#061a17" stroke="#2dd4bf" stroke-width="5"/>
+<path d="M745 380 V320 a60 60 0 0 1 120 0 V380" fill="none" stroke="#2dd4bf" stroke-width="5"/>
+<circle cx="805" cy="450" r="17" fill="#f2f7f6"/><rect x="798" y="450" width="14" height="42" rx="7" fill="#f2f7f6"/></g>
+<g stroke="#1fc2cf" stroke-width="4" opacity=".6"><path d="M880 180 L985 285M985 180 L880 285"/></g>
+</svg>

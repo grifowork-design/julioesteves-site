@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Robô humanoide sobre rodas">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/></linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".28"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+<g stroke="rgba(94,234,212,.22)" stroke-width="1"><path d="M0 120 H1200M0 555 H1200"/></g>
+
+<circle cx="600" cy="330" r="255" fill="url(#glow)"/>
+<g fill="none" stroke="#1fc2cf" stroke-width="5" stroke-linecap="round">
+<rect x="490" y="120" width="220" height="150" rx="60"/>
+<path d="M600 120 V70"/><circle cx="600" cy="58" r="12" stroke="#2dd4bf"/>
+<path d="M455 300 L745 300 L775 470 L425 470 Z"/>
+<path d="M455 320 C380 350 360 420 385 480"/>
+<path d="M745 320 C820 350 840 420 815 480"/>
+</g>
+<rect x="520" y="175" width="160" height="34" rx="17" fill="rgba(31,194,207,.3)"/>
+<circle cx="565" cy="192" r="8" fill="#f2f7f6"/><circle cx="635" cy="192" r="8" fill="#f2f7f6"/>
+<rect x="545" y="345" width="110" height="70" rx="12" fill="none" stroke="#2dd4bf" stroke-width="4"/>
+<circle cx="600" cy="540" r="52" fill="none" stroke="#1fc2cf" stroke-width="5"/>
+<circle cx="600" cy="540" r="16" fill="none" stroke="#2dd4bf" stroke-width="4"/>
+<path d="M480 540 H548M652 540 H720" stroke="#1fc2cf" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Escudo de cibersegurança com ondas de alerta">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/></linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".28"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+<g stroke="rgba(94,234,212,.22)" stroke-width="1"><path d="M0 120 H1200M0 555 H1200"/></g>
+
+<circle cx="820" cy="330" r="250" fill="url(#glow)"/>
+<polyline points="60,360 300,360 350,290 420,430 470,360 700,360" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linejoin="round" opacity=".85"/>
+<g fill="none" stroke="#1fc2cf" stroke-width="5">
+<path d="M820 130 L985 195 V330 C985 440 915 520 820 555 C725 520 655 440 655 330 V195 Z"/>
+</g>
+<g fill="none" stroke="#2dd4bf" stroke-width="3" opacity=".8">
+<path d="M820 185 L930 228 V330 C930 405 885 465 820 492 C755 465 710 405 710 330 V228 Z"/>
+</g>
+<path d="M820 265 V360" stroke="#f2f7f6" stroke-width="12" stroke-linecap="round"/>
+<circle cx="820" cy="415" r="9" fill="#f2f7f6"/>
+<g fill="none" stroke="#1fc2cf" stroke-width="3" opacity=".55">
+<path d="M985 240 A150 150 0 0 1 1015 330"/><path d="M1010 200 A215 215 0 0 1 1060 330"/>
+<path d="M655 240 A150 150 0 0 0 625 330"/><path d="M630 200 A215 215 0 0 0 580 330"/>
+</g>
+</svg>

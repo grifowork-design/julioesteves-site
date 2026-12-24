@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Documento legislativo com barra a 81 por cento">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/></linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".28"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+<g stroke="rgba(94,234,212,.22)" stroke-width="1"><path d="M0 120 H1200M0 555 H1200"/></g>
+
+<circle cx="560" cy="330" r="250" fill="url(#glow)"/>
+<g><path d="M380 110 H760 L850 200 V565 H380 Z" fill="none" stroke="#1fc2cf" stroke-width="5" stroke-linejoin="round"/>
+<path d="M760 110 V200 H850" fill="none" stroke="#1fc2cf" stroke-width="5" stroke-linejoin="round"/></g>
+<g stroke="rgba(94,234,212,.45)" stroke-width="4" stroke-linecap="round"><path d="M440 260 H790M440 310 H790"/></g>
+<rect x="440" y="370" width="350" height="34" rx="17" fill="none" stroke="#1fc2cf" stroke-width="4"/>
+<rect x="446" y="376" width="278" height="22" rx="11" fill="#2dd4bf"/>
+<g stroke="rgba(94,234,212,.45)" stroke-width="4" stroke-linecap="round"><path d="M440 455 H700M440 500 H640"/></g>
+<g fill="none" stroke="#2dd4bf" stroke-width="4"><circle cx="905" cy="420" r="42"/><path d="M880 420 L898 438 L932 402"/></g>
+</svg>

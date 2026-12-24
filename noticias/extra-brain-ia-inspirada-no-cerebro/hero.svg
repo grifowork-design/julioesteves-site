@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Cérebro com circuitos integrados">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/></linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".28"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+<g stroke="rgba(94,234,212,.22)" stroke-width="1"><path d="M0 120 H1200M0 555 H1200"/></g>
+
+<circle cx="600" cy="330" r="255" fill="url(#glow)"/>
+<g fill="none" stroke="#1fc2cf" stroke-width="5" stroke-linecap="round">
+<path d="M600 130 C520 90 400 140 395 235 C330 265 330 370 385 405 C385 495 500 545 600 505 C700 545 815 495 815 405 C870 370 870 265 805 235 C800 140 680 90 600 130 Z"/>
+<path d="M600 130 V505" stroke="rgba(94,234,212,.45)" stroke-width="3"/>
+<path d="M470 240 C520 210 560 250 600 235 M640 235 C690 215 740 250 745 300 M450 360 C500 340 545 375 600 360 M655 360 C705 345 745 370 760 400" stroke="#2dd4bf" stroke-width="3.5"/>
+</g>
+<g fill="#2dd4bf"><circle cx="500" cy="300" r="9"/><circle cx="690" cy="300" r="9"/><circle cx="600" cy="420" r="9"/><circle cx="520" cy="440" r="7"/><circle cx="700" cy="440" r="7"/></g>
+<g stroke="#2dd4bf" stroke-width="3"><path d="M500 300 H600 M690 300 H600 M600 420 V300 M520 440 L600 420 M700 440 L600 420"/></g>
+</svg>

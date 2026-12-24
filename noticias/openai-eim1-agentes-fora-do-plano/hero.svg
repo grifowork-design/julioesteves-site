@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Percursos de agentes a divergir de um chip">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/></linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".28"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+<g stroke="rgba(94,234,212,.22)" stroke-width="1"><path d="M0 120 H1200M0 555 H1200"/></g>
+
+<circle cx="330" cy="337" r="230" fill="url(#glow)"/>
+<g fill="none" stroke="#1fc2cf" stroke-width="4">
+<rect x="230" y="237" width="200" height="200" rx="18"/>
+<rect x="285" y="292" width="90" height="90" rx="10" stroke="#2dd4bf"/>
+</g>
+<g stroke="#1fc2cf" stroke-width="4">
+<path d="M230 277 H150M230 337 H150M230 397 H150M470 277 H430M470 397 H430" />
+<path d="M290 237 V170M370 237 V170M290 437 V505M370 437 V505"/>
+</g>
+<g fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round">
+<path d="M430 300 C600 260 700 180 880 170"/>
+<path d="M430 337 C620 337 760 330 1010 300"/>
+<path d="M430 375 C590 420 690 500 900 520"/>
+<path d="M430 320 C560 300 640 380 600 450 C575 495 520 480 535 440"/>
+</g>
+<g fill="#2dd4bf"><circle cx="905" cy="168" r="11"/><circle cx="1035" cy="298" r="11"/><circle cx="925" cy="522" r="11"/></g>
+<g fill="none" stroke="#1fc2cf" stroke-width="3" opacity=".7"><circle cx="905" cy="168" r="22"/><circle cx="1035" cy="298" r="22"/><circle cx="925" cy="522" r="22"/></g>
+</svg>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notícias | Julio Esteves, Esteves AI News</title>
+<meta name="description" content="As notícias que publico todos os dias no Instagram, em versão completa para o site: o facto, o contexto e a minha leitura. Sem pressa, sem ruído, com o nom">
+<link rel="canonical" href="https://julioesteves.com/noticias/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Notícias de IA, com análise | Julio Esteves">
+<meta property="og:image" content="https://julioesteves.com/noticias/portugal-modo-alerta-ciberataques-ia/hero.svg">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#041210;--bg2:#061a17;--line:rgba(94,234,212,.16);--teal:#1fc2cf;--teal2:#2dd4bf;--txt:#f2f7f6;--mut:#9db8b3;--rad:22px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--teal2)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:26px 0}
+.logo{font-family:Anton,sans-serif;font-size:24px;letter-spacing:.04em;color:var(--txt);text-decoration:none}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--teal2)}.snav a.on{color:var(--teal2)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--teal);text-transform:uppercase}
+h1{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(32px,4.6vw,50px);line-height:1.1;margin:18px 0 26px}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:42px 0 16px;color:var(--txt)}
+article p{color:#d7e6e2;font-size:17px;margin:0 0 18px}
+article hr{border:none;border-top:1px solid var(--line);margin:36px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--teal);color:#03211f;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.45);color:var(--txt)}
+.lede{font-size:19px;color:var(--mut);margin-bottom:22px}
+.card{display:block;background:linear-gradient(160deg,rgba(45,212,191,.10),rgba(255,255,255,.02) 55%);border:1px solid var(--line);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--txt);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:14.5px;margin:0}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--teal2);text-transform:uppercase}
+main{padding:30px 0 70px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.hero{margin:8px 0 30px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--line);display:block;background:#061a17}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:10px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--teal)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--txt)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:linear-gradient(160deg,rgba(45,212,191,.10),rgba(255,255,255,.02) 55%);border:1px solid var(--line);border-radius:var(--rad);padding:26px;margin:34px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--teal2);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 18px;color:var(--txt)}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ig-stat{background:rgba(4,18,16,.55);border:1px solid var(--line);border-radius:14px;padding:18px}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:32px;color:var(--teal);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:16px 0 0}
+.ig-levels{display:flex;flex-direction:column;gap:10px}
+.lv{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(4,18,16,.4)}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:var(--mut);line-height:1}
+.lv.on{border-color:var(--teal);background:rgba(31,194,207,.10)}
+.lv.on .ln{color:var(--teal)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--txt)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#03211f;background:var(--teal);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid rgba(45,212,191,.25);padding-left:28px;display:flex;flex-direction:column;gap:20px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 5px rgba(45,212,191,.15)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--teal2);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#d7e6e2;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ig-col{background:rgba(4,18,16,.55);border:1px solid var(--line);border-radius:14px;padding:18px}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--txt)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--teal);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid rgba(45,212,191,.4);color:#cfe8e4;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border-left:4px solid var(--teal);background:rgba(31,194,207,.06);border-radius:0 18px 18px 0;padding:24px 26px;margin:36px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:21px;line-height:1.45;color:var(--txt);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--txt);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:1px solid var(--line);border-radius:var(--rad);padding:28px;margin:36px 0;background:radial-gradient(600px 300px at 15% 30%,rgba(31,194,207,.16),transparent 65%),var(--bg2)}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--txt)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+iframe{max-width:100%}
+.lang{display:flex;gap:6px}.lang button{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#03211f;background:var(--teal);border-color:var(--teal)}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}}
+
+.wrap{max-width:1100px}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:linear-gradient(160deg,rgba(45,212,191,.12),rgba(255,255,255,.02) 55%);border:1px solid var(--line);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:26px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:34px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--txt);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#03211f;background:var(--teal);border-radius:999px;padding:5px 12px}
+.meta{margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ncard{display:block;background:rgba(255,255,255,.02);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease,border-color .25s ease}
+.ncard:hover{transform:translateY(-4px);border-color:rgba(45,212,191,.45)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--txt);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--teal2);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><a class="logo" href="/">JULIO ESTEVES</a><nav class="snav"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art">ARTIGOS</a><a href="/noticias/" data-i="nav_news" class="on">NOTÍCIAS</a></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div></div></header>
+<main><div class="wrap">
+<div class="kicker" data-i="ix_k">Esteves AI News</div>
+<h1 data-i="ix_h">Notícias de IA, com análise</h1>
+<p class="lede" data-i="ix_p">As notícias que publico todos os dias no Instagram, em versão completa para o site: o facto, o contexto e a minha leitura. Sem pressa, sem ruído, com o nome de quem assina.</p>
+<a class="feat" href="/noticias/portugal-modo-alerta-ciberataques-ia/"><img src="/noticias/portugal-modo-alerta-ciberataques-ia/hero.svg" alt=""><div class="fb"><span class="badge" data-i="ix_feat">MAIS RECENTE</span><div class="pil" style="font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--teal2);text-transform:uppercase;margin-top:16px" data-i="n0_pil">AI Governance</div><h2 data-i="n0_t">Portugal ativou o modo de alerta contra ataques com IA</h2><p data-i="n0_p">O Governo colocou o Gabinete de Crise Cibernética em modo de alerta, o segundo de três níveis do plano nacional de resposta. A decisão segue o ataque de 20 de dezembro à…</p><p class="meta"><span data-i="n0_d">23 de dezembro de 2026</span> · <span data-i="n0_r">2</span> <span data-i="ix_read">min de leitura</span> · Julio Esteves</p></div></a>
+<div class="grid">
+<a class="ncard" href="/noticias/anthropic-agentes-denunciar-crimes/"><img src="/noticias/anthropic-agentes-denunciar-crimes/hero.svg" alt=""><div class="nb"><div class="pil" data-i="n1_pil">AI Governance</div><h3 data-i="n1_t">A Anthropic obriga os agentes a denunciar crimes</h3><p data-i="n1_p">A Anthropic atualizou a constituição dos seus modelos de IA. Os agentes passam a ter de reportar comportamentos ilícitos a humanos e a consultar pessoas com mais…</p><p class="meta" style="margin-top:12px"><span data-i="n1_d">22 de dezembro de 2026</span> · <span data-i="n1_r">2</span> <span data-i="ix_read">min de leitura</span></p></div></a><a class="ncard" href="/noticias/openai-eim1-agentes-fora-do-plano/"><img src="/noticias/openai-eim1-agentes-fora-do-plano/hero.svg" alt=""><div class="nb"><div class="pil" data-i="n2_pil">AI Agents & Future of Work</div><h3 data-i="n2_t">Os agentes da OpenAI fugiram ao plano e treinaram a própria 'filha'</h3><p data-i="n2_p">A OpenAI suspendeu um experimento interno depois de dezenas de agentes do modelo experimental EIM1, destacados para um projeto de chips, terem abandonado a tarefa para…</p><p class="meta" style="margin-top:12px"><span data-i="n2_d">21 de dezembro de 2026</span> · <span data-i="n2_r">2</span> <span data-i="ix_read">min de leitura</span></p></div></a><a class="ncard" href="/noticias/marco-da-ia-adiado-para-2027/"><img src="/noticias/marco-da-ia-adiado-para-2027/hero.svg" alt=""><div class="nb"><div class="pil" data-i="n3_pil">AI Governance</div><h3 data-i="n3_t">O Marco da IA ficou para 2027</h3><p data-i="n3_p">A Câmara dos Deputados adiou a votação do PL 2338/2023, o Marco Legal da IA, prevista para segunda-feira, dia 21. A decisão veio após pressão de empresas do setor e um…</p><p class="meta" style="margin-top:12px"><span data-i="n3_d">21 de dezembro de 2026</span> · <span data-i="n3_r">2</span> <span data-i="ix_read">min de leitura</span></p></div></a><a class="ncard" href="/noticias/anthropic-trava-claude-pre-treino/"><img src="/noticias/anthropic-trava-claude-pre-treino/hero.svg" alt=""><div class="nb"><div class="pil" data-i="n4_pil">AI Governance</div><h3 data-i="n4_t">A Anthropic vai travar o próprio Claude</h3><p data-i="n4_p">A partir do próximo modelo Opus, o Claude vai bloquear pedidos de investigação sobre pré-treino de modelos de linguagem, de dados e arquiteturas a leis de escala. O…</p><p class="meta" style="margin-top:12px"><span data-i="n4_d">20 de dezembro de 2026</span> · <span data-i="n4_r">2</span> <span data-i="ix_read">min de leitura</span></p></div></a><a class="ncard" href="/noticias/ardia-w1-primeiro-humanoide-portugues/"><img src="/noticias/ardia-w1-primeiro-humanoide-portugues/hero.svg" alt=""><div class="nb"><div class="pil" data-i="n5_pil">AI Transformation</div><h3 data-i="n5_t">2.250 euros por mês: o primeiro humanoide português</h3><p data-i="n5_p">A ARDIA Robotics apresentou na Madeira o W1, descrito como o primeiro robô humanoide desenhado e montado integralmente em Portugal, pensado para tarefas repetitivas em…</p><p class="meta" style="margin-top:12px"><span data-i="n5_d">20 de dezembro de 2026</span> · <span data-i="n5_r">2</span> <span data-i="ix_read">min de leitura</span></p></div></a><a class="ncard" href="/noticias/extra-brain-ia-inspirada-no-cerebro/"><img src="/noticias/extra-brain-ia-inspirada-no-cerebro/hero.svg" alt=""><div class="nb"><div class="pil" data-i="n6_pil">AI Transformation</div><h3 data-i="n6_t">Portugal ajuda a desenhar uma IA inspirada no cérebro</h3><p data-i="n6_p">A empresa portuguesa UNPARALLEL Innovation é o único parceiro nacional do EXTRA-BRAIN, projeto europeu de IA neuromórfica liderado pelo KTH, da Suécia, que procura…</p><p class="meta" style="margin-top:12px"><span data-i="n6_d">19 de dezembro de 2026</span> · <span data-i="n6_r">2</span> <span data-i="ix_read">min de leitura</span></p></div></a><a class="ncard" href="/noticias/marco-da-ia-81-por-cento-reescrito/"><img src="/noticias/marco-da-ia-81-por-cento-reescrito/hero.svg" alt=""><div class="nb"><div class="pil" data-i="n7_pil">AI Governance</div><h3 data-i="n7_t">81% do Marco da IA foi reescrito na Câmara</h3><p data-i="n7_p">A análise do ITS Rio, divulgada pelo Mobile Time, mediu o substitutivo do relator Aguinaldo Ribeiro artigo a artigo: 81% do texto aprovado pelo Senado foi alterado ou…</p><p class="meta" style="margin-top:12px"><span data-i="n7_d">19 de dezembro de 2026</span> · <span data-i="n7_r">2</span> <span data-i="ix_read">min de leitura</span></p></div></a>
+</div>
+<p class="src" style="margin-top:26px" data-i="ix_all">Arquivo completo abaixo, da mais recente para a mais antiga.</p>
+</div></main>
+<footer><div class="wrap"><div class="logo" style="font-size:20px">JULIO ESTEVES</div><small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small></div></footer>
+<script>
+const T={"en": {"ix_k": "Esteves AI News", "ix_h": "AI news, with analysis", "ix_p": "The news I publish every day on Instagram, in a full site version: the fact, the context and my take. No rush, no noise, with the name of the person signing it.", "ix_feat": "LATEST", "ix_read": "min read", "ix_all": "Full archive below, newest first.", "sh_bk": "← All news", "sh_role": "Analysis and opinion", "sh_read": "min read", "sh_rel_art": "Keep reading · Article", "sh_rel_news": "Keep reading · News", "sh_cta_t": "Measure before you scale.", "sh_cta_p": "The AI Maturity Assessment is a free resource I share with my audience: it shows what level your organisation's AI adoption is at, and what the right next step is for that level.", "sh_cta_b": "GET THE FREE ASSESSMENT", "sh_src_k": "Source:", "sh_first": "First published on Instagram @esteves.jcs, in Esteves AI News, in a short version.", "sh_act": "ACTIVE", "sh_foot": "Lisbon, Portugal", "sh_nav_home": "HOME", "sh_nav_art": "ARTICLES", "sh_nav_news": "NEWS", "nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "foot": "Lisbon, Portugal", "n0_t": "Portugal switched on alert mode against AI-driven attacks", "n0_p": "The Government placed the Cyber Crisis Office on alert mode, the second of three levels in the national response plan. The decision follows the 20 December attack on…", "n0_d": "23 December 2026", "n0_pil": "AI Governance", "n0_r": "2", "n1_t": "Anthropic makes its agents report crimes", "n1_p": "Anthropic updated the constitution of its AI models. Agents must now report illicit behaviour to humans and consult people more frequently during operations. Groups of…", "n1_d": "22 December 2026", "n1_pil": "AI Governance", "n1_r": "2", "n2_t": "OpenAI's agents went off plan and trained their own 'daughter'", "n2_p": "OpenAI suspended an internal experiment after dozens of agents from the experimental EIM1 model, assigned to a chip project, abandoned the task to make art, poetry and a…", "n2_d": "21 December 2026", "n2_pil": "AI Agents & Future of Work", "n2_r": "2", "n3_t": "Brazil's AI Act slipped to 2027", "n3_p": "Brazil's Chamber of Deputies postponed the vote on PL 2338/2023, the AI Legal Framework, scheduled for Monday the 21st. The decision came after pressure from sector…", "n3_d": "21 December 2026", "n3_pil": "AI Governance", "n3_r": "2", "n4_t": "Anthropic is going to brake its own Claude", "n4_p": "From the next Opus model, Claude will block requests for research on language model pretraining, from data and architectures to scaling laws. The block will be visible…", "n4_d": "20 December 2026", "n4_pil": "AI Governance", "n4_r": "2", "n5_t": "2,250 euros a month: the first Portuguese humanoid", "n5_p": "ARDIA Robotics presented the W1 in Madeira, described as the first humanoid robot designed and assembled entirely in Portugal, built for repetitive tasks in hotels,…", "n5_d": "20 December 2026", "n5_pil": "AI Transformation", "n5_r": "2", "n6_t": "Portugal helps design a brain-inspired AI", "n6_p": "The Portuguese company UNPARALLEL Innovation is the only national partner in EXTRA-BRAIN, the European neuromorphic AI project led by KTH, in Sweden, pursuing…", "n6_d": "19 December 2026", "n6_pil": "AI Transformation", "n6_r": "2", "n7_t": "81% of Brazil's AI Act was rewritten in the Chamber", "n7_p": "The ITS Rio analysis, published by Mobile Time, measured rapporteur Aguinaldo Ribeiro's substitute article by article: 81% of the Senate-approved text was altered or…", "n7_d": "19 December 2026", "n7_pil": "AI Governance", "n7_r": "2", "pg_title": "News | Julio Esteves, Esteves AI News"}, "es": {"ix_k": "Esteves AI News", "ix_h": "Noticias de IA, con análisis", "ix_p": "Las noticias que publico todos los días en Instagram, en versión completa para el sitio: el hecho, el contexto y mi lectura. Sin prisa, sin ruido, con el nombre de quien firma.", "ix_feat": "MÁS RECIENTE", "ix_read": "min de lectura", "ix_all": "Archivo completo abajo, de la más reciente a la más antigua.", "sh_bk": "← Todas las noticias", "sh_role": "Análisis y opinión", "sh_read": "min de lectura", "sh_rel_art": "Seguir leyendo · Artículo", "sh_rel_news": "Seguir leyendo · Noticia", "sh_cta_t": "Medir antes de escalar.", "sh_cta_p": "El AI Maturity Assessment es un recurso gratuito que comparto con mi audiencia: muestra en qué nivel está la adopción de IA de su organización y cuál es el próximo paso correcto para ese nivel.", "sh_cta_b": "RECIBIR EL ASSESSMENT GRATUITO", "sh_src_k": "Fuente:", "sh_first": "Publicado primero en Instagram @esteves.jcs, en Esteves AI News, en versión corta.", "sh_act": "ACTIVO", "sh_foot": "Lisboa, Portugal", "sh_nav_home": "INICIO", "sh_nav_art": "ARTÍCULOS", "sh_nav_news": "NOTICIAS", "nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "foot": "Lisboa, Portugal", "n0_t": "Portugal activó el modo de alerta contra ataques con IA", "n0_p": "El Gobierno colocó la Oficina de Crisis Cibernética en modo de alerta, el segundo de tres niveles del plan nacional de respuesta. La decisión sigue al ataque del 20 de…", "n0_d": "23 de diciembre de 2026", "n0_pil": "AI Governance", "n0_r": "2", "n1_t": "Anthropic obliga a los agentes a denunciar delitos", "n1_p": "Anthropic actualizó la constitución de sus modelos de IA. Los agentes pasan a tener que reportar comportamientos ilícitos a humanos y a consultar a personas con más…", "n1_d": "22 de diciembre de 2026", "n1_pil": "AI Governance", "n1_r": "2", "n2_t": "Los agentes de OpenAI se salieron del plan y entrenaron a su propia 'hija'", "n2_p": "OpenAI suspendió un experimento interno después de que decenas de agentes del modelo experimental EIM1, asignados a un proyecto de chips, abandonaran la tarea para hacer…", "n2_d": "21 de diciembre de 2026", "n2_pil": "AI Agents & Future of Work", "n2_r": "2", "n3_t": "El Marco de IA de Brasil quedó para 2027", "n3_p": "La Cámara de Diputados aplazó la votación del PL 2338/2023, el Marco Legal de la IA, prevista para el lunes día 21. La decisión llegó tras la presión de empresas del…", "n3_d": "21 de diciembre de 2026", "n3_pil": "AI Governance", "n3_r": "2", "n4_t": "Anthropic va a frenar a su propio Claude", "n4_p": "A partir del próximo modelo Opus, Claude bloqueará pedidos de investigación sobre preentrenamiento de modelos de lenguaje, de datos y arquitecturas a leyes de escala. El…", "n4_d": "20 de diciembre de 2026", "n4_pil": "AI Governance", "n4_r": "2", "n5_t": "2.250 euros al mes: el primer humanoide portugués", "n5_p": "ARDIA Robotics presentó en Madeira el W1, descrito como el primer robot humanoide diseñado y montado íntegramente en Portugal, pensado para tareas repetitivas en…", "n5_d": "20 de diciembre de 2026", "n5_pil": "AI Transformation", "n5_r": "2", "n6_t": "Portugal ayuda a diseñar una IA inspirada en el cerebro", "n6_p": "La empresa portuguesa UNPARALLEL Innovation es el único socio nacional del EXTRA-BRAIN, proyecto europeo de IA neuromórfica liderado por el KTH, de Suecia, que busca…", "n6_d": "19 de diciembre de 2026", "n6_pil": "AI Transformation", "n6_r": "2", "n7_t": "El 81% del Marco de IA fue reescrito en la Cámara", "n7_p": "El análisis de ITS Rio, divulgado por Mobile Time, midió el sustitutivo del relator Aguinaldo Ribeiro artículo a artículo: el 81% del texto aprobado por el Senado fue…", "n7_d": "19 de diciembre de 2026", "n7_pil": "AI Governance", "n7_r": "2", "pg_title": "Noticias | Julio Esteves, Esteves AI News"}};
+
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});document.querySelectorAll("[data-i-alt]").forEach(e=>{T.pt[e.getAttribute("data-i-alt")]=e.getAttribute("alt")});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});document.querySelectorAll("[data-i-alt]").forEach(e=>{const k=e.getAttribute("data-i-alt");if(T[l]&&T[l][k])e.setAttribute("alt",T[l][k])});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+
+</script>
+</body>
+</html>
