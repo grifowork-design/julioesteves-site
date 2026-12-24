@@ -40,26 +40,35 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;paddi
 footer small{color:var(--mut)}
 .backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
 iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#eff2f7;border-radius:8px}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#03211f;background:var(--teal);border-color:var(--teal)}
 </style>
 </head>
 <body>
-<header class="site"><div class="wrap"><a class="logo" href="/">JULIO ESTEVES</a></div></header>
+<header class="site"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><a class="logo" href="/">JULIO ESTEVES</a><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div></div></header>
 <main><div class="wrap">
-<div class="kicker">Ferramenta gratuita · AI Adoption &amp; Governance</div>
+<div class="kicker" data-i="av_k">Recurso gratuito · AI Adoption &amp; Governance</div>
 <h1>AI Maturity Assessment</h1>
-<p class="lede">Em poucos minutos, descubra se a sua empresa está a experimentar Inteligência Artificial ou a construir capacidade de IA.</p>
+<p class="lede" data-i="av_lede">Em poucos minutos, descubra se a sua empresa está a experimentar Inteligência Artificial ou a construir capacidade de IA.</p>
 <article>
-<p>A maioria das empresas não tem um problema de ferramentas de IA. Tem pilotos que ninguém sabe se resultaram, ferramentas contratadas por equipas sem critério comum e agentes a trabalhar sem inventário nem supervisão definida. Antes de acelerar, é preciso saber onde a empresa está.</p>
-<p>Deixe o seu nome e o seu email e recebe a versão resumida e gratuita do <strong>AI Maturity Assessment</strong>: os cinco níveis de maturidade em linguagem de conselho, um questionário de 10 perguntas para responder com a prática real da sua empresa, e a leitura do seu resultado, com o risco típico do seu nível e o próximo passo certo. A entrega é automática, depois de confirmar a subscrição.</p>
+<p data-i="av_p1">A maioria das empresas não tem um problema de ferramentas de IA. Tem pilotos que ninguém sabe se resultaram, ferramentas contratadas por equipas sem critério comum e agentes a trabalhar sem inventário nem supervisão definida. Antes de acelerar, é preciso saber onde a empresa está.</p>
+<p data-i-html="av_p2">Deixe o seu nome e o seu email e recebe a versão resumida e gratuita do <strong>AI Maturity Assessment</strong>: os cinco níveis de maturidade em linguagem de conselho, um questionário de 10 perguntas para responder com a prática real da sua empresa, e a leitura do seu resultado, com o risco típico do seu nível e o próximo passo certo. A entrega é automática, depois de confirmar a subscrição.</p>
 </article>
-<div style="margin:36px 0">
-<iframe width="540" height="305" src="https://b2a757c3.sibforms.com/v2/serve/MUIFAEX3IsVoBAH0WDwU2qke-5S-rVQG3bmi2fwJgUJnTlR5Z1UTcWF_b1RdgxNae6wWRuSC7JuF-9orcLce1USwQI87Q9O46sE3UJ9uRiZQqiJfr0U5bfcWut-tUO_b4LXNunRrbVxxc1VI6XjfdmeA1qqb82Cd9VFlq7DSYRIo9Uw72kmGVWD1H2w2LPJ0ykv5SkWB5q0c6XVfeg==" frameborder="0" scrolling="auto" allowfullscreen style="display: block;margin-left: auto;margin-right: auto;max-width: 100%;"></iframe>
-</div>
-<p style="color:var(--mut);font-size:14px">Sem spam. Comunicações ocasionais sobre adoção e governação de IA. Pode cancelar a qualquer momento.</p>
+<div class="form-embed"><iframe src="https://b2a757c3.sibforms.com/v2/serve/MUIFAEX3IsVoBAH0WDwU2qke-5S-rVQG3bmi2fwJgUJnTlR5Z1UTcWF_b1RdgxNae6wWRuSC7JuF-9orcLce1USwQI87Q9O46sE3UJ9uRiZQqiJfr0U5bfcWut-tUO_b4LXNunRrbVxxc1VI6XjfdmeA1qqb82Cd9VFlq7DSYRIo9Uw72kmGVWD1H2w2LPJ0ykv5SkWB5q0c6XVfeg==" title="AI Maturity Assessment" frameborder="0" scrolling="no" allowfullscreen></iframe></div>
+<p style="color:var(--mut);font-size:14px" data-i="av_note">Sem spam. Comunicações ocasionais sobre adoção e governação de IA. Pode cancelar a qualquer momento.</p>
 </div></main>
 <footer><div class="wrap">
   <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
-  <small>© 2026 Julio Esteves · Lisboa, Portugal</small>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
 </div></footer>
+<script>
+const T={en:{av_k:"Free resource · AI Adoption & Governance",av_lede:"In a few minutes, find out whether your company is experimenting with Artificial Intelligence or building real AI capability.",av_p1:"Most companies do not have an AI tools problem. They have pilots nobody knows whether they worked, tools bought by teams with no common criteria, and agents working with no inventory or defined supervision. Before accelerating, you need to know where the company stands.",av_p2:"Leave your name and email and receive the free summary version of the <strong>AI Maturity Assessment</strong>: the five maturity levels in boardroom language, a 10-question questionnaire to answer with your company's real practice, and the reading of your result, with the typical risk of your level and the right next step. Delivery is automatic, after you confirm the subscription.",av_note:"No spam. Occasional content on AI adoption and governance. You can unsubscribe at any time.",foot:"Lisbon, Portugal",pg_title:"Free AI Maturity Assessment | Julio Esteves"},es:{av_k:"Recurso gratuito · AI Adoption & Governance",av_lede:"En pocos minutos, descubre si tu empresa está experimentando con Inteligencia Artificial o construyendo capacidad real de IA.",av_p1:"La mayoría de las empresas no tiene un problema de herramientas de IA. Tiene pilotos que nadie sabe si funcionaron, herramientas contratadas por equipos sin un criterio común y agentes trabajando sin inventario ni supervisión definida. Antes de acelerar, hay que saber dónde está la empresa.",av_p2:"Deja tu nombre y tu email y recibe la versión resumida y gratuita del <strong>AI Maturity Assessment</strong>: los cinco niveles de madurez en lenguaje de consejo, un cuestionario de 10 preguntas para responder con la práctica real de tu empresa, y la lectura de tu resultado, con el riesgo típico de tu nivel y el próximo paso correcto. La entrega es automática, tras confirmar la suscripción.",av_note:"Sin spam. Contenido ocasional sobre adopción y gobernanza de IA. Puedes cancelar en cualquier momento.",foot:"Lisboa, Portugal",pg_title:"AI Maturity Assessment gratuito | Julio Esteves"}};
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
 </body>
 </html>

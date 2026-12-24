@@ -40,25 +40,32 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;paddi
 footer small{color:var(--mut)}
 .backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
 iframe{max-width:100%}
+.lang{display:flex;gap:6px}.lang button{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#03211f;background:var(--teal);border-color:var(--teal)}
 </style>
 </head>
 <body>
-<header class="site"><div class="wrap"><a class="logo" href="/">JULIO ESTEVES</a></div></header>
+<header class="site"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><a class="logo" href="/">JULIO ESTEVES</a><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div></div></header>
 <main><div class="wrap">
 <div class="kicker">AI Maturity Assessment</div>
-<h1>Obrigado. Subscrição confirmada.</h1>
-<p class="lede">O seu AI Maturity Assessment está a caminho do seu email.</p>
+<h1 data-i="ob_h">Obrigado. Subscrição confirmada.</h1>
+<p class="lede" data-i="ob_lede">O seu AI Maturity Assessment está a caminho do seu email.</p>
 <article>
-<p>Enquanto ele chega, o próximo passo é continuar a leitura: os artigos desta frente desenvolvem, com instrumentos e fontes, os temas que o assessment resume, da adoção ao risco de agentes.</p>
+<p data-i="ob_p">Enquanto ele chega, o próximo passo é continuar a leitura: os meus artigos desenvolvem, com instrumentos e fontes, os temas que o assessment resume, da adoção ao risco de agentes.</p>
 </article>
 <div class="cta-row" style="display:flex;gap:16px;margin-top:30px;flex-wrap:wrap">
-<a class="btn" href="/artigos/">LER OS ARTIGOS</a>
-<a class="btn btn-ghost" href="/">VOLTAR AO INÍCIO</a>
+<a class="btn" href="/artigos/" data-i="ob_b1">LER OS ARTIGOS</a>
+<a class="btn btn-ghost" href="/" data-i="ob_b2">VOLTAR AO INÍCIO</a>
 </div>
 </div></main>
 <footer><div class="wrap">
   <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
-  <small>© 2026 Julio Esteves · Lisboa, Portugal</small>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
 </div></footer>
+<script>
+const T={en:{ob_h:"Thank you. Subscription confirmed.",ob_lede:"Your AI Maturity Assessment is on its way to your email.",ob_p:"While it arrives, the next step is to keep reading: my articles develop, with instruments and sources, the themes the assessment summarises, from adoption to agent risk.",ob_b1:"READ THE ARTICLES",ob_b2:"BACK TO HOME",foot:"Lisbon, Portugal",pg_title:"Thank you | Julio Esteves"},es:{ob_h:"Gracias. Suscripción confirmada.",ob_lede:"Tu AI Maturity Assessment está de camino a tu email.",ob_p:"Mientras llega, el próximo paso es seguir leyendo: mis artículos desarrollan, con instrumentos y fuentes, los temas que el assessment resume, de la adopción al riesgo de agentes.",ob_b1:"LEER LOS ARTÍCULOS",ob_b2:"VOLVER AL INICIO",foot:"Lisboa, Portugal",pg_title:"Gracias | Julio Esteves"}};
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
 </body>
 </html>
