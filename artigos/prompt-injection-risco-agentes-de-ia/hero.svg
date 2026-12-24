@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Documento com instrução escondida a fluir para um agente de IA">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/>
+</linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+
+<g stroke="rgba(94,234,212,.28)" stroke-width="1"><path d="M0 120 H1200M0 555 H1200"/></g>
+<!-- source chips -->
+<g font-family='Poppins, Arial, sans-serif' font-size="17" font-weight="600" letter-spacing="3">
+<g><rect x="70" y="150" width="150" height="46" rx="23" fill="none" stroke="#1fc2cf"/><text x="145" y="180" fill="#2dd4bf" text-anchor="middle">EMAIL</text></g>
+<g><rect x="70" y="225" width="150" height="46" rx="23" fill="none" stroke="#1fc2cf"/><text x="145" y="255" fill="#2dd4bf" text-anchor="middle">PDF</text></g>
+<g><rect x="70" y="300" width="150" height="46" rx="23" fill="none" stroke="#1fc2cf"/><text x="145" y="330" fill="#2dd4bf" text-anchor="middle">WEB</text></g>
+</g>
+<g stroke="#1fc2cf" stroke-width="2" fill="none" opacity=".65"><path d="M220 173 C 300 173 300 260 380 260"/><path d="M220 248 H380"/><path d="M220 323 C 300 323 300 260 380 260"/></g>
+<!-- document -->
+<g>
+<rect x="390" y="120" width="330" height="330" rx="18" fill="#07231e" stroke="rgba(94,234,212,.28)"/>
+<path d="M640 120 h62 a18 18 0 0 1 18 18 v62 z" fill="#0b352d"/>
+<g fill="#9db8b3" opacity=".8"><rect x="425" y="165" width="240" height="13" rx="6"/><rect x="425" y="195" width="260" height="13" rx="6"/><rect x="425" y="225" width="200" height="13" rx="6"/></g>
+<rect x="418" y="262" width="264" height="86" rx="12" fill="none" stroke="#1fc2cf" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="438" y="300" font-family='Poppins, Arial, sans-serif' font-size="16" font-weight="700" letter-spacing="2" fill="#2dd4bf">INSTRUÇÃO ESCONDIDA</text>
+<rect x="438" y="316" width="180" height="11" rx="5" fill="#1fc2cf" opacity=".75"/>
+<rect x="438" y="336" width="130" height="11" rx="5" fill="#1fc2cf" opacity=".45"/>
+<g fill="#9db8b3" opacity=".55"><rect x="425" y="378" width="250" height="13" rx="6"/><rect x="425" y="406" width="170" height="13" rx="6"/></g>
+</g>
+<!-- arrow to agent -->
+<g stroke="#1fc2cf" stroke-width="3" fill="none"><path d="M735 285 H815"/><path d="M800 270 l22 15 -22 15" fill="none"/></g>
+<!-- agent node -->
+<g>
+<rect x="838" y="195" width="180" height="180" rx="26" fill="#0b352d" stroke="#1fc2cf" stroke-width="2.5"/>
+<circle cx="928" cy="262" r="34" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<circle cx="928" cy="262" r="12" fill="#2dd4bf"/>
+<g stroke="#2dd4bf" stroke-width="3"><path d="M928 205 v-22M885 232 l-16 -16M971 232 l16 -16"/></g>
+<text x="928" y="345" font-family='Anton, Arial, sans-serif' font-size="30" letter-spacing="4" fill="#f2f7f6" text-anchor="middle">AGENTE</text>
+</g>
+<!-- action outputs -->
+<g font-family='Poppins, Arial, sans-serif' font-size="16" font-weight="600" letter-spacing="2" fill="#9db8b3">
+<text x="928" y="470" text-anchor="middle">ENVIA · APAGA · PARTILHA</text>
+</g>
+<g><path d="M928 375 v55" stroke="#1fc2cf" stroke-width="3"/><path d="M915 418 l13 16 13 -16" fill="none" stroke="#1fc2cf" stroke-width="3"/></g>
+<text x="70" y="620" font-family='Poppins, Arial, sans-serif' font-size="19" fill="#9db8b3">O agente lê ordens e texto de terceiros exatamente no mesmo formato.</text>
+</svg>

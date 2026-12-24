@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Quatro passos ascendentes: problema, processo, métrica, ferramenta">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/>
+</linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+<g stroke="#1fc2cf" stroke-width="3" fill="none" opacity=".8"><path d="M120 430 L400 350 L680 270 L960 190"/><path d="M925 178 l38 8 -28 28" /></g>
+<g><rect x="50" y="372" width="140" height="116" rx="18" fill="#0b352d" stroke="#1fc2cf" stroke-width="2.5"/><text x="120" y="452" font-family='Anton, Arial, sans-serif' font-size="58" fill="#2dd4bf" text-anchor="middle">1</text></g>
+<g><rect x="330" y="292" width="140" height="116" rx="18" fill="#0b352d" stroke="#1fc2cf" stroke-width="2.5"/><text x="400" y="372" font-family='Anton, Arial, sans-serif' font-size="58" fill="#2dd4bf" text-anchor="middle">2</text></g>
+<g><rect x="610" y="212" width="140" height="116" rx="18" fill="#0b352d" stroke="#1fc2cf" stroke-width="2.5"/><text x="680" y="292" font-family='Anton, Arial, sans-serif' font-size="58" fill="#2dd4bf" text-anchor="middle">3</text></g>
+<g><rect x="890" y="132" width="140" height="116" rx="18" fill="#1fc2cf" stroke="#1fc2cf" stroke-width="2.5"/><text x="960" y="212" font-family='Anton, Arial, sans-serif' font-size="58" fill="#03211f" text-anchor="middle">4</text></g>
+<g font-family='Poppins, Arial, sans-serif' font-size="19" font-weight="700" letter-spacing="3" fill="#f2f7f6"><text x="120" y="600" text-anchor="middle">PROBLEMA</text><text x="400" y="520" text-anchor="middle">PROCESSO</text><text x="680" y="440" text-anchor="middle">MÉTRICA</text><text x="960" y="360" text-anchor="middle">FERRAMENTA</text></g><text x="70" y="120" font-family='Poppins, Arial, sans-serif' font-size="20" fill="#9db8b3">A ferramenta entra por último. A ordem é a estratégia.</text></svg>

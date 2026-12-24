@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Agente de IA ligado a vários sistemas, sob supervisão humana">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/>
+</linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+
+<g stroke="#1fc2cf" stroke-width="2" opacity=".55">
+<path d="M600 337 L250 140"/><path d="M600 337 L950 140"/><path d="M600 337 L150 470"/><path d="M600 337 L1050 470"/><path d="M600 337 L600 110"/>
+</g>
+<g><circle cx="250" cy="140" r="40" fill="#07231e" stroke="rgba(94,234,212,.28)"/><circle cx="250" cy="140" r="13" fill="none" stroke="#9db8b3" stroke-width="2.5"/><text x="250" y="208" font-family='Poppins, Arial, sans-serif' font-size="15" font-weight="600" letter-spacing="3" fill="#9db8b3" text-anchor="middle">EMAIL</text></g>
+<g><circle cx="950" cy="140" r="40" fill="#07231e" stroke="rgba(94,234,212,.28)"/><circle cx="950" cy="140" r="13" fill="none" stroke="#9db8b3" stroke-width="2.5"/><text x="950" y="208" font-family='Poppins, Arial, sans-serif' font-size="15" font-weight="600" letter-spacing="3" fill="#9db8b3" text-anchor="middle">CRM</text></g>
+<g><circle cx="150" cy="470" r="40" fill="#07231e" stroke="rgba(94,234,212,.28)"/><circle cx="150" cy="470" r="13" fill="none" stroke="#9db8b3" stroke-width="2.5"/><text x="150" y="538" font-family='Poppins, Arial, sans-serif' font-size="15" font-weight="600" letter-spacing="3" fill="#9db8b3" text-anchor="middle">DRIVE</text></g>
+<g><circle cx="1050" cy="470" r="40" fill="#07231e" stroke="rgba(94,234,212,.28)"/><circle cx="1050" cy="470" r="13" fill="none" stroke="#9db8b3" stroke-width="2.5"/><text x="1050" y="538" font-family='Poppins, Arial, sans-serif' font-size="15" font-weight="600" letter-spacing="3" fill="#9db8b3" text-anchor="middle">DADOS</text></g>
+<g><circle cx="600" cy="110" r="40" fill="#07231e" stroke="rgba(94,234,212,.28)"/><circle cx="600" cy="110" r="13" fill="none" stroke="#9db8b3" stroke-width="2.5"/><text x="600" y="178" font-family='Poppins, Arial, sans-serif' font-size="15" font-weight="600" letter-spacing="3" fill="#9db8b3" text-anchor="middle">TAREFAS</text></g>
+
+<!-- pause gate on one link -->
+<g><circle cx="375" cy="238" r="24" fill="#041210" stroke="#2dd4bf" stroke-width="3"/><rect x="366" y="226" width="6" height="24" fill="#2dd4bf"/><rect x="380" y="226" width="6" height="24" fill="#2dd4bf"/></g>
+<!-- central agent -->
+<g>
+<rect x="490" y="227" width="220" height="220" rx="30" fill="#0b352d" stroke="#1fc2cf" stroke-width="3"/>
+<circle cx="600" cy="312" r="42" fill="none" stroke="#2dd4bf" stroke-width="3.5"/>
+<circle cx="600" cy="312" r="15" fill="#2dd4bf"/>
+<path d="M545 312 a55 55 0 0 1 110 0" fill="none" stroke="#1fc2cf" stroke-width="2.5" opacity=".7"/>
+<text x="600" y="408" font-family='Anton, Arial, sans-serif' font-size="30" letter-spacing="4" fill="#f2f7f6" text-anchor="middle">AGENTE</text>
+</g>
+<!-- eye of supervision -->
+<g transform="translate(600,545)">
+<path d="M-70 0 C -35 -34 35 -34 70 0 C 35 34 -35 34 -70 0 Z" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+<circle r="17" fill="none" stroke="#2dd4bf" stroke-width="3"/><circle r="6" fill="#2dd4bf"/>
+</g>
+<text x="600" y="640" font-family='Poppins, Arial, sans-serif' font-size="18" fill="#9db8b3" text-anchor="middle">SUPERVISÃO HUMANA</text>
+</svg>
