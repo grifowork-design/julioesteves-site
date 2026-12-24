@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Cupula do Capitolio com linha de limite">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/></linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".28"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+<circle cx="600" cy="330" r="260" fill="url(#glow)"/>
+<g fill="none" stroke="#1fc2cf" stroke-width="5">
+<path d="M600 92 V138"/>
+<path d="M600 138 C520 150 470 205 462 268 H738 C730 205 680 150 600 138 Z"/>
+<path d="M448 268 H752"/>
+<path d="M462 268 V318 M510 268 V318 M558 268 V318 M642 268 V318 M690 268 V318 M738 268 V318"/>
+<path d="M430 318 H770"/>
+<path d="M470 318 V430 M545 318 V430 M655 318 V430 M730 318 V430"/>
+<path d="M410 430 H790"/>
+<path d="M380 452 H820"/>
+</g>
+<g fill="none" stroke="#2dd4bf" stroke-width="3" opacity=".8">
+<path d="M485 268 C492 218 540 178 600 168 C660 178 708 218 715 268"/>
+</g>
+<path d="M120 452 H1080" stroke="#f2f7f6" stroke-width="3" stroke-dasharray="14 12" opacity=".65"/>
+<circle cx="600" cy="452" r="10" fill="#1fc2cf"/>
+<path d="M600 470 V540" stroke="#1fc2cf" stroke-width="4"/>
+<path d="M520 540 H680" stroke="#1fc2cf" stroke-width="4"/>
+</svg>
