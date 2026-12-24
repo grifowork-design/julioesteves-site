@@ -9,90 +9,153 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Portugal ajuda a desenhar uma IA inspirada no cérebro | Julio Esteves">
 <meta property="og:description" content="A empresa portuguesa UNPARALLEL Innovation é o único parceiro nacional do EXTRA-BRAIN, projeto europeu de IA neuromórfica liderado pelo KTH, da Suécia, que">
-<meta property="og:image" content="https://julioesteves.com/noticias/extra-brain-ia-inspirada-no-cerebro/hero.svg">
+<meta property="og:image" content="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?q=80&w=1200&h=675&auto=format&fit=crop">
 <link rel="icon" href="/foto-principal-oculos.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#041210;--bg2:#061a17;--line:rgba(94,234,212,.16);--teal:#1fc2cf;--teal2:#2dd4bf;--txt:#f2f7f6;--mut:#9db8b3;--rad:22px}
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
-a{color:var(--teal2)}
+a{color:var(--acc)}
 .wrap{max-width:860px;margin:0 auto;padding:0 28px}
-header.site{padding:26px 0}
-.logo{font-family:Anton,sans-serif;font-size:24px;letter-spacing:.04em;color:var(--txt);text-decoration:none}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
 .snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
-.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--teal2)}.snav a.on{color:var(--teal2)}
-.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--teal);text-transform:uppercase}
-h1{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(32px,4.6vw,50px);line-height:1.1;margin:18px 0 26px}
-article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:42px 0 16px;color:var(--txt)}
-article p{color:#d7e6e2;font-size:17px;margin:0 0 18px}
-article hr{border:none;border-top:1px solid var(--line);margin:36px 0}
-.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--teal);color:#03211f;text-decoration:none}
-.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.45);color:var(--txt)}
-.lede{font-size:19px;color:var(--mut);margin-bottom:22px}
-.card{display:block;background:linear-gradient(160deg,rgba(45,212,191,.10),rgba(255,255,255,.02) 55%);border:1px solid var(--line);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
-.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--txt);margin:8px 0 8px;line-height:1.3}
-.card p{color:var(--mut);font-size:14.5px;margin:0}
-.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--teal2);text-transform:uppercase}
-main{padding:30px 0 70px}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
 footer{border-top:1px solid var(--line);margin-top:40px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
 footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
 .backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
-.hero{margin:8px 0 30px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:1px solid var(--line);display:block;background:#061a17}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:10px}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
 .byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
-.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--teal)}
-.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--txt)}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
 .byline .bm{color:var(--mut);font-size:13px}
 .meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
-.infog{background:linear-gradient(160deg,rgba(45,212,191,.10),rgba(255,255,255,.02) 55%);border:1px solid var(--line);border-radius:var(--rad);padding:26px;margin:34px 0}
-.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--teal2);text-transform:uppercase;margin-bottom:8px}
-.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 18px;color:var(--txt)}
-.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.ig-stat{background:rgba(4,18,16,.55);border:1px solid var(--line);border-radius:14px;padding:18px}
-.ig-stat .n{font-family:Anton,sans-serif;font-size:32px;color:var(--teal);line-height:1.05}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
 .ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
-.ig-note{color:var(--mut);font-size:14px;margin:16px 0 0}
-.ig-levels{display:flex;flex-direction:column;gap:10px}
-.lv{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(4,18,16,.4)}
-.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:var(--mut);line-height:1}
-.lv.on{border-color:var(--teal);background:rgba(31,194,207,.10)}
-.lv.on .ln{color:var(--teal)}
-.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--txt)}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
 .lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
-.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#03211f;background:var(--teal);border-radius:999px;padding:4px 10px;white-space:nowrap}
-.ig-tl{border-left:2px solid rgba(45,212,191,.25);padding-left:28px;display:flex;flex-direction:column;gap:20px;margin-top:6px}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
 .ig-tl .st{position:relative}
-.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 5px rgba(45,212,191,.15)}
-.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--teal2);text-transform:uppercase}
-.ig-tl p{font-size:15px;color:#d7e6e2;margin:4px 0 0}
-.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.ig-col{background:rgba(4,18,16,.55);border:1px solid var(--line);border-radius:14px;padding:18px}
-.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--txt)}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
 .ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
 .ig-col p:last-child{margin-bottom:0}
-.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--teal);line-height:1}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
 .price-per{color:var(--mut);font-size:15px;margin-top:6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.chip{border:1px solid rgba(45,212,191,.4);color:#cfe8e4;border-radius:999px;padding:7px 14px;font-size:13px}
-.pullq{border-left:4px solid var(--teal);background:rgba(31,194,207,.06);border-radius:0 18px 18px 0;padding:24px 26px;margin:36px 0}
-.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:21px;line-height:1.45;color:var(--txt);margin:0}
-.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--txt);margin:28px 0 6px}
-.rel{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 6px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
 .rel .card{margin-bottom:0}
-.cta-soft{border:1px solid var(--line);border-radius:var(--rad);padding:28px;margin:36px 0;background:radial-gradient(600px 300px at 15% 30%,rgba(31,194,207,.16),transparent 65%),var(--bg2)}
-.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--txt)}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
 .cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
 .src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
 iframe{max-width:100%}
-.lang{display:flex;gap:6px}.lang button{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#03211f;background:var(--teal);border-color:var(--teal)}
-@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
 </style>
 </head>
 <body>
-<header class="site"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><a class="logo" href="/">JULIO ESTEVES</a><nav class="snav"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art">ARTIGOS</a><a href="/noticias/" data-i="nav_news" class="on">NOTÍCIAS</a></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div></div></header>
+<header class="site"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><a class="logo" href="/">ESTEVES</a><nav class="snav"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art">ARTIGOS</a><a href="/noticias/" data-i="nav_news" class="on">NOTÍCIAS</a></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div></div></header>
 <main><div class="wrap">
 <p class="backlink"><a href="/noticias/" data-i="sh_bk">← Todas as notícias</a></p>
 <article>
@@ -100,7 +163,7 @@ iframe{max-width:100%}
 <h1 data-i="title">Portugal ajuda a desenhar uma IA inspirada no cérebro</h1>
 <div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm" data-i="sh_role">Análise e opinião</div></div></div>
 <p class="meta"><span data-i="date">19 de dezembro de 2026</span> · <span data-i="readn">2</span> <span data-i="sh_read">min de leitura</span></p>
-<figure class="hero"><img src="hero.svg" data-i-alt="hero_alt" alt="Ilustração: cérebro com circuitos e nós de rede integrados" width="1200" height="675"><figcaption data-i="cap">IA neuromórfica com uma conclusão escrita pelos especialistas: apoiar a decisão humana, não a substituir.</figcaption></figure>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?q=80&w=1200&h=675&auto=format&fit=crop" data-i-alt="hero_alt" alt="Fotografia: modelo anatómico de um cérebro humano" width="1200" height="675"><figcaption data-i="cap">IA neuromórfica com uma conclusão escrita pelos especialistas: apoiar a decisão humana, não a substituir.</figcaption></figure>
 <p class="lede" data-i="lede">A empresa portuguesa UNPARALLEL Innovation é o único parceiro nacional do EXTRA-BRAIN, projeto europeu de IA neuromórfica liderado pelo KTH, da Suécia, que procura computação inspirada no cérebro. Nos workshops em três países, os especialistas concluíram o mesmo: a IA deve apoiar as decisões humanas, sem as substituir.</p>
 <h2 data-i="hh">O que aconteceu</h2>
 <p data-i="p1">O EXTRA-BRAIN junta 12 organizações de 8 países, com financiamento de 4,99 milhões de euros do Horizonte Europa, dos quais 374 mil euros para o parceiro português, segundo o CORDIS. A liderança científica é do KTH, da Suécia.</p>
@@ -122,7 +185,7 @@ iframe{max-width:100%}
 </div></main>
 <footer><div class="wrap"><div class="logo" style="font-size:20px">JULIO ESTEVES</div><small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small></div></footer>
 <script>
-const T={"en": {"title": "Portugal helps design a brain-inspired AI", "hero_alt": "Illustration: brain with integrated circuits and network nodes", "cap": "Neuromorphic AI with a conclusion written by the specialists: support human decisions, do not replace them.", "lede": "The Portuguese company UNPARALLEL Innovation is the only national partner in EXTRA-BRAIN, the European neuromorphic AI project led by KTH, in Sweden, pursuing brain-inspired computing. In workshops across three countries, the specialists reached the same conclusion: AI should support human decisions, without replacing them.", "hh": "What happened", "p1": "EXTRA-BRAIN brings together 12 organisations from 8 countries, with 4.99 million euros of Horizon Europe funding, of which 374 thousand euros go to the Portuguese partner, according to CORDIS. Scientific leadership sits with KTH, in Sweden.", "p2": "Neuromorphic AI imitates the brain's architecture to compute with far less energy. In workshops held in three countries, specialists tested two fields, rescue robots and financial systems, and converged on the same conclusion: support whoever decides, do not replace whoever decides.", "vk": "Panel", "vt": "EXTRA-BRAIN in numbers", "s1n": "12", "s1k": "partner organisations in the project", "s2n": "8", "s2k": "European countries involved", "s3n": "€4.99M", "s3k": "from Horizon Europe, 374 thousand euros to the Portuguese partner", "vnote": "Led by KTH (Sweden). Portuguese partner: UNPARALLEL Innovation, the only national partner in the consortium.", "th": "My take", "t1": "My opinion: this is the right direction. Imitating the brain to spend less energy makes full technical sense, but the project's decisive point is another one, and it is written in the workshop conclusions: the critical decision stays human.", "t2": "Good AI amplifies the judgement of whoever decides, it does not retire it. That is the line separating useful automation from dangerous automation, and it is good to see a European project, with a Portuguese partner inside, writing it without ambiguity.", "pq": "Good AI amplifies the judgement of whoever decides, it does not retire it.", "q": "Would you trust an AI that explains the decision but leaves the final word to a person?", "sh_bk": "← All news", "sh_role": "Analysis and opinion", "sh_read": "min read", "sh_rel_art": "Keep reading · Article", "sh_rel_news": "Keep reading · News", "sh_cta_t": "Measure before you scale.", "sh_cta_p": "The AI Maturity Assessment is a free resource I share with my audience: it shows what level your organisation's AI adoption is at, and what the right next step is for that level.", "sh_cta_b": "GET THE FREE ASSESSMENT", "sh_src_k": "Source:", "sh_first": "First published on Instagram @esteves.jcs, in Esteves AI News, in a short version.", "sh_act": "ACTIVE", "sh_foot": "Lisbon, Portugal", "sh_nav_home": "HOME", "sh_nav_art": "ARTICLES", "sh_nav_news": "NEWS", "pil": "AI Transformation", "date": "19 December 2026", "source": "MEGAzine, 19 December 2026", "ra_t": "AI adoption in companies: the value is in the right problem, not the tool", "ra_p": "Companies buy AI tools before knowing which process is holding back growth. Learn to reverse the order: problem, process, metric, and only then the tool.", "rn_t": "2,250 euros a month: the first Portuguese humanoid", "rn_p": "ARDIA Robotics presented the W1 in Madeira, described as the first humanoid robot designed and assembled entirely in Portugal, built for repetitive…", "rn_pil": "AI Transformation", "readn": "2", "act": "ACTIVE", "nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "foot": "Lisbon, Portugal", "pg_title": "Portugal helps design a brain-inspired AI | Julio Esteves"}, "es": {"title": "Portugal ayuda a diseñar una IA inspirada en el cerebro", "hero_alt": "Ilustración: cerebro con circuitos y nodos de red integrados", "cap": "IA neuromórfica con una conclusión escrita por los especialistas: apoyar la decisión humana, no sustituirla.", "lede": "La empresa portuguesa UNPARALLEL Innovation es el único socio nacional del EXTRA-BRAIN, proyecto europeo de IA neuromórfica liderado por el KTH, de Suecia, que busca computación inspirada en el cerebro. En los workshops en tres países, los especialistas concluyeron lo mismo: la IA debe apoyar las decisiones humanas, sin sustituirlas.", "hh": "Lo que pasó", "p1": "El EXTRA-BRAIN reúne 12 organizaciones de 8 países, con financiación de 4,99 millones de euros de Horizonte Europa, de los cuales 374 mil euros para el socio portugués, según CORDIS. El liderazgo científico es del KTH, de Suecia.", "p2": "La IA neuromórfica imita la arquitectura del cerebro para computar con mucha menos energía. En los workshops realizados en tres países, los especialistas probaron dos terrenos, robots de rescate y sistemas financieros, y convergieron en la misma conclusión: apoyar a quien decide, no sustituir a quien decide.", "vk": "Panel", "vt": "El EXTRA-BRAIN en números", "s1n": "12", "s1k": "organizaciones socias en el proyecto", "s2n": "8", "s2k": "países europeos involucrados", "s3n": "4,99 M€", "s3k": "de Horizonte Europa, 374 mil euros para el socio portugués", "vnote": "Liderado por el KTH (Suecia). Socio portugués: UNPARALLEL Innovation, el único nacional en el consorcio.", "th": "Mi lectura", "t1": "Mi opinión: esta es la dirección correcta. Imitar el cerebro para gastar menos energía tiene todo el sentido técnico, pero el punto decisivo del proyecto es otro, y está escrito en las conclusiones de los workshops: la decisión crítica sigue siendo humana.", "t2": "La IA buena amplía el juicio de quien decide, no lo jubila. Esa es la línea que separa la automatización útil de la automatización peligrosa, y es bueno ver a un proyecto europeo, con un socio portugués dentro, escribirla sin ambigüedad.", "pq": "La IA buena amplía el juicio de quien decide, no lo jubila.", "q": "¿Confiarías en una IA que explica la decisión, pero deja la palabra final a una persona?", "sh_bk": "← Todas las noticias", "sh_role": "Análisis y opinión", "sh_read": "min de lectura", "sh_rel_art": "Seguir leyendo · Artículo", "sh_rel_news": "Seguir leyendo · Noticia", "sh_cta_t": "Medir antes de escalar.", "sh_cta_p": "El AI Maturity Assessment es un recurso gratuito que comparto con mi audiencia: muestra en qué nivel está la adopción de IA de su organización y cuál es el próximo paso correcto para ese nivel.", "sh_cta_b": "RECIBIR EL ASSESSMENT GRATUITO", "sh_src_k": "Fuente:", "sh_first": "Publicado primero en Instagram @esteves.jcs, en Esteves AI News, en versión corta.", "sh_act": "ACTIVO", "sh_foot": "Lisboa, Portugal", "sh_nav_home": "INICIO", "sh_nav_art": "ARTÍCULOS", "sh_nav_news": "NOTICIAS", "pil": "AI Transformation", "date": "19 de diciembre de 2026", "source": "MEGAzine, 19 de diciembre de 2026", "ra_t": "Adopción de IA en las empresas: el valor está en el problema correcto, no en la herramienta", "ra_p": "Las empresas compran herramientas de IA antes de saber qué proceso está frenando el crecimiento. Aprende a invertir el orden: problema, proceso, métrica y solo después la herramienta.", "rn_t": "2.250 euros al mes: el primer humanoide portugués", "rn_p": "ARDIA Robotics presentó en Madeira el W1, descrito como el primer robot humanoide diseñado y montado íntegramente en Portugal, pensado para tareas…", "rn_pil": "AI Transformation", "readn": "2", "act": "ACTIVO", "nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "foot": "Lisboa, Portugal", "pg_title": "Portugal ayuda a diseñar una IA inspirada en el cerebro | Julio Esteves"}};
+const T={"en": {"title": "Portugal helps design a brain-inspired AI", "hero_alt": "Photograph: anatomical model of a human brain", "cap": "Neuromorphic AI with a conclusion written by the specialists: support human decisions, do not replace them.", "lede": "The Portuguese company UNPARALLEL Innovation is the only national partner in EXTRA-BRAIN, the European neuromorphic AI project led by KTH, in Sweden, pursuing brain-inspired computing. In workshops across three countries, the specialists reached the same conclusion: AI should support human decisions, without replacing them.", "hh": "What happened", "p1": "EXTRA-BRAIN brings together 12 organisations from 8 countries, with 4.99 million euros of Horizon Europe funding, of which 374 thousand euros go to the Portuguese partner, according to CORDIS. Scientific leadership sits with KTH, in Sweden.", "p2": "Neuromorphic AI imitates the brain's architecture to compute with far less energy. In workshops held in three countries, specialists tested two fields, rescue robots and financial systems, and converged on the same conclusion: support whoever decides, do not replace whoever decides.", "vk": "Panel", "vt": "EXTRA-BRAIN in numbers", "s1n": "12", "s1k": "partner organisations in the project", "s2n": "8", "s2k": "European countries involved", "s3n": "€4.99M", "s3k": "from Horizon Europe, 374 thousand euros to the Portuguese partner", "vnote": "Led by KTH (Sweden). Portuguese partner: UNPARALLEL Innovation, the only national partner in the consortium.", "th": "My take", "t1": "My opinion: this is the right direction. Imitating the brain to spend less energy makes full technical sense, but the project's decisive point is another one, and it is written in the workshop conclusions: the critical decision stays human.", "t2": "Good AI amplifies the judgement of whoever decides, it does not retire it. That is the line separating useful automation from dangerous automation, and it is good to see a European project, with a Portuguese partner inside, writing it without ambiguity.", "pq": "Good AI amplifies the judgement of whoever decides, it does not retire it.", "q": "Would you trust an AI that explains the decision but leaves the final word to a person?", "sh_bk": "← All news", "sh_role": "Analysis and opinion", "sh_read": "min read", "sh_rel_art": "Keep reading · Article", "sh_rel_news": "Keep reading · News", "sh_cta_t": "Measure before you scale.", "sh_cta_p": "The AI Maturity Assessment is a free resource I share with my audience: it shows what level your organisation's AI adoption is at, and what the right next step is for that level.", "sh_cta_b": "GET THE FREE ASSESSMENT", "sh_src_k": "Source:", "sh_first": "First published on Instagram @esteves.jcs, in Esteves AI News, in a short version.", "sh_act": "ACTIVE", "sh_foot": "Lisbon, Portugal", "sh_nav_home": "HOME", "sh_nav_art": "ARTICLES", "sh_nav_news": "NEWS", "pil": "AI Transformation", "date": "19 December 2026", "source": "MEGAzine, 19 December 2026", "ra_t": "AI adoption in companies: the value is in the right problem, not the tool", "ra_p": "Companies buy AI tools before knowing which process is holding back growth. Learn to reverse the order: problem, process, metric, and only then the tool.", "rn_t": "2,250 euros a month: the first Portuguese humanoid", "rn_p": "ARDIA Robotics presented the W1 in Madeira, described as the first humanoid robot designed and assembled entirely in Portugal, built for repetitive…", "rn_pil": "AI Transformation", "readn": "2", "act": "ACTIVE", "nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "foot": "Lisbon, Portugal", "pg_title": "Portugal helps design a brain-inspired AI | Julio Esteves"}, "es": {"title": "Portugal ayuda a diseñar una IA inspirada en el cerebro", "hero_alt": "Fotografía: modelo anatómico de un cerebro humano", "cap": "IA neuromórfica con una conclusión escrita por los especialistas: apoyar la decisión humana, no sustituirla.", "lede": "La empresa portuguesa UNPARALLEL Innovation es el único socio nacional del EXTRA-BRAIN, proyecto europeo de IA neuromórfica liderado por el KTH, de Suecia, que busca computación inspirada en el cerebro. En los workshops en tres países, los especialistas concluyeron lo mismo: la IA debe apoyar las decisiones humanas, sin sustituirlas.", "hh": "Lo que pasó", "p1": "El EXTRA-BRAIN reúne 12 organizaciones de 8 países, con financiación de 4,99 millones de euros de Horizonte Europa, de los cuales 374 mil euros para el socio portugués, según CORDIS. El liderazgo científico es del KTH, de Suecia.", "p2": "La IA neuromórfica imita la arquitectura del cerebro para computar con mucha menos energía. En los workshops realizados en tres países, los especialistas probaron dos terrenos, robots de rescate y sistemas financieros, y convergieron en la misma conclusión: apoyar a quien decide, no sustituir a quien decide.", "vk": "Panel", "vt": "El EXTRA-BRAIN en números", "s1n": "12", "s1k": "organizaciones socias en el proyecto", "s2n": "8", "s2k": "países europeos involucrados", "s3n": "4,99 M€", "s3k": "de Horizonte Europa, 374 mil euros para el socio portugués", "vnote": "Liderado por el KTH (Suecia). Socio portugués: UNPARALLEL Innovation, el único nacional en el consorcio.", "th": "Mi lectura", "t1": "Mi opinión: esta es la dirección correcta. Imitar el cerebro para gastar menos energía tiene todo el sentido técnico, pero el punto decisivo del proyecto es otro, y está escrito en las conclusiones de los workshops: la decisión crítica sigue siendo humana.", "t2": "La IA buena amplía el juicio de quien decide, no lo jubila. Esa es la línea que separa la automatización útil de la automatización peligrosa, y es bueno ver a un proyecto europeo, con un socio portugués dentro, escribirla sin ambigüedad.", "pq": "La IA buena amplía el juicio de quien decide, no lo jubila.", "q": "¿Confiarías en una IA que explica la decisión, pero deja la palabra final a una persona?", "sh_bk": "← Todas las noticias", "sh_role": "Análisis y opinión", "sh_read": "min de lectura", "sh_rel_art": "Seguir leyendo · Artículo", "sh_rel_news": "Seguir leyendo · Noticia", "sh_cta_t": "Medir antes de escalar.", "sh_cta_p": "El AI Maturity Assessment es un recurso gratuito que comparto con mi audiencia: muestra en qué nivel está la adopción de IA de su organización y cuál es el próximo paso correcto para ese nivel.", "sh_cta_b": "RECIBIR EL ASSESSMENT GRATUITO", "sh_src_k": "Fuente:", "sh_first": "Publicado primero en Instagram @esteves.jcs, en Esteves AI News, en versión corta.", "sh_act": "ACTIVO", "sh_foot": "Lisboa, Portugal", "sh_nav_home": "INICIO", "sh_nav_art": "ARTÍCULOS", "sh_nav_news": "NOTICIAS", "pil": "AI Transformation", "date": "19 de diciembre de 2026", "source": "MEGAzine, 19 de diciembre de 2026", "ra_t": "Adopción de IA en las empresas: el valor está en el problema correcto, no en la herramienta", "ra_p": "Las empresas compran herramientas de IA antes de saber qué proceso está frenando el crecimiento. Aprende a invertir el orden: problema, proceso, métrica y solo después la herramienta.", "rn_t": "2.250 euros al mes: el primer humanoide portugués", "rn_p": "ARDIA Robotics presentó en Madeira el W1, descrito como el primer robot humanoide diseñado y montado íntegramente en Portugal, pensado para tareas…", "rn_pil": "AI Transformation", "readn": "2", "act": "ACTIVO", "nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "foot": "Lisboa, Portugal", "pg_title": "Portugal ayuda a diseñar una IA inspirada en el cerebro | Julio Esteves"}};
 
 T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});document.querySelectorAll("[data-i-alt]").forEach(e=>{T.pt[e.getAttribute("data-i-alt")]=e.getAttribute("alt")});
 function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});document.querySelectorAll("[data-i-alt]").forEach(e=>{const k=e.getAttribute("data-i-alt");if(T[l]&&T[l][k])e.setAttribute("alt",T[l][k])});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
