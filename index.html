@@ -66,6 +66,9 @@ h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(32px,4vw,50px)
 .ic{flex:0 0 auto;width:52px;height:52px;border-radius:14px;background:#e9f2f2;color:var(--acc);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-weight:800;font-size:15px}
 .ic.white{background:#fff}
 .pod-logo{flex:0 0 auto;width:84px;height:84px;border-radius:16px;display:block}
+.pod-card{flex-direction:column;align-items:stretch;gap:18px}
+.pod-head{display:flex;gap:16px;align-items:flex-start}
+.pod-card .spreaker-player{display:block;width:100%;max-width:100%}
 .card h3{font-family:Poppins,sans-serif;font-size:19px;font-weight:700;line-height:1.25;color:var(--ink)}
 .card p{color:var(--mut);font-size:14px;margin-top:4px}
 .card .arr{margin-left:auto;color:var(--acc);font-size:18px}
@@ -256,7 +259,7 @@ html,body{overflow-x:hidden;overflow-x:clip}
   <h2 data-i="hub_h">Um hub para tudo o que construo.</h2>
   <div class="cards">
     <a class="card" href="https://www.linkedin.com/in/jcsar" target="_blank" rel="noopener"><div class="ic brand"><img src="https://cdn.jsdelivr.net/npm/simple-icons/icons/linkedin.svg" alt="LinkedIn" width="26" height="26"></div><div><h3>LinkedIn</h3><p data-i="c_linkedin">Networking executivo, Brasil e Europa</p></div><div class="arr">↗</div></a>
-    <a class="card" href="https://open.spotify.com/show/3vu8RaYFzSOmpifGha90PH" target="_blank" rel="noopener"><img class="pod-logo" src="assets/podcast/the-great-reset-logo.svg" alt="The Great Reset" width="84" height="84"><div><h3>Grande Reset Podcast</h3><p data-i="c_podcast">IA, tecnologia e o futuro do trabalho, no Spotify</p></div><div class="arr">▶</div></a>
+    <div class="card pod-card"><a class="pod-head" href="https://open.spotify.com/show/3vu8RaYFzSOmpifGha90PH" target="_blank" rel="noopener"><img class="pod-logo" src="assets/podcast/the-great-reset-logo.svg" alt="The Great Reset" width="84" height="84"><div><h3>Grande Reset Podcast</h3><p data-i="c_podcast">IA, tecnologia e o futuro do trabalho, no Spotify</p></div><div class="arr">▶</div></a><a class="spreaker-player" href="https://www.spreaker.com/podcast/the-great-reset--4447570" data-resource="show_id=4447570" data-width="100%" data-height="200px" data-theme="light" data-playlist="false" data-playlist-continuous="false" data-chapters-image="true" data-episode-image-position="right" data-hide-logo="false" data-hide-likes="false" data-hide-comments="false" data-hide-sharing="false" data-hide-download="true" data-title="The Great Reset">Listen to "The Great Reset" on Spreaker.</a></div>
     <a class="card" href="https://kollter.org" target="_blank" rel="noopener"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#03211f" stroke-width="2"><circle cx="12" cy="12" r="3.2" fill="#03211f"/><circle cx="4" cy="5" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="4" cy="19" r="2"/><circle cx="20" cy="19" r="2"/><path d="M5.5 6.5 9.5 10M18.5 6.5 14.5 10M5.5 17.5 9.5 14M18.5 17.5 14.5 14"/></svg></div><div><h3>kollter.org</h3><p data-i="c_kollter">Método de orquestração humano + agentes de IA</p></div><div class="arr">↗</div></a>
     <a class="card" href="https://www.instagram.com/esteves.jcs" target="_blank" rel="noopener"><div class="ic brand"><img src="https://cdn.jsdelivr.net/npm/simple-icons/icons/instagram.svg" alt="Instagram" width="26" height="26"></div><div><h3>Instagram · @esteves.jcs</h3><p data-i="c_ig1">Autoridade em IA: negócios, produtividade e notícias</p></div><div class="arr">↗</div></a>
     <a class="card" href="https://www.instagram.com/julioestvs" target="_blank" rel="noopener"><div class="ic brand"><img src="https://cdn.jsdelivr.net/npm/simple-icons/icons/instagram.svg" alt="Instagram" width="26" height="26"></div><div><h3>Instagram · @julioestvs</h3><p data-i="c_ig2">Bastidores do trabalho e da vida por trás da IA</p></div><div class="arr">↗</div></a>
@@ -370,5 +373,6 @@ sync();})();
 /* JE-NAV-2026: mobile menu toggle */
 (function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
 </script>
+<script async src="https://widget.spreaker.com/widgets.js"></script>
 </body>
 </html>
