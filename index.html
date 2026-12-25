@@ -219,8 +219,52 @@ section[id]{scroll-margin-top:86px}
 html,body{overflow-x:hidden;overflow-x:clip}
 @media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
 </style>
+<style>
+/* ===== JE-MOTION-2026: homepage motion layer (test, 2026-12-25) =====
+   Hand-written CSS + vanilla JS only. Progressive enhancement: the hidden
+   pre-reveal state exists only under html.je-motion, a class added by JS
+   solely when the visitor has not asked for reduced motion. With JS off
+   or reduced motion on, every element keeps its natural, visible state. */
+/* Micro-interactions: smoother hover and focus on cards, buttons, links */
+.card,.car-card,.ncard{transition:transform .3s ease,box-shadow .3s ease}
+.card:hover,.car-card:hover,.ncard:hover{box-shadow:0 18px 38px rgba(16,28,38,.13)}
+.feat-card{transition:transform .35s ease,box-shadow .35s ease}
+.feat-card:hover{transform:translateY(-3px);box-shadow:0 22px 48px rgba(16,28,38,.14)}
+.btn{transition:transform .25s ease,background .25s ease,box-shadow .25s ease}
+.btn:hover{box-shadow:0 10px 22px rgba(16,28,38,.15)}
+.je-cta{transition:background .25s ease,box-shadow .25s ease}
+.je-cta:hover{box-shadow:0 10px 22px rgba(16,28,38,.16)}
+.je-links a{transition:color .2s ease,background .2s ease}
+.lang button{transition:background .2s ease,color .2s ease,border-color .2s ease}
+.mid-row{transition:background .25s ease}
+.mid-row:hover{background:rgba(13,122,135,.045)}
+form input,form textarea{transition:border-color .2s ease,box-shadow .2s ease}
+form input:focus,form textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(13,122,135,.15);outline:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+/* Hero ambience: one soft, static turquoise glow (identity colour, 8% alpha) */
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(640px 320px at 88% -40px,rgba(13,122,135,.08),rgba(13,122,135,0) 70%);pointer-events:none}
+@media (prefers-reduced-motion: no-preference){
+html.je-motion .hero::before{animation:jeGlow 16s ease-in-out infinite alternate}
+html.je-motion .hero .name-title{animation:jeRise .7s cubic-bezier(.22,.61,.21,1) .05s both}
+html.je-motion .hero .eyebrow{animation:jeRise .7s cubic-bezier(.22,.61,.21,1) .16s both}
+html.je-motion .hero h1{animation:jeRise .8s cubic-bezier(.22,.61,.21,1) .27s both}
+html.je-motion .hero .lede{animation:jeRise .8s cubic-bezier(.22,.61,.21,1) .4s both}
+html.je-motion .hero .cta-row{animation:jeRise .8s cubic-bezier(.22,.61,.21,1) .52s both}
+html.je-motion .hero .cta-row + p{animation:jeRise .8s cubic-bezier(.22,.61,.21,1) .62s both}
+html.je-motion .hero .arch{animation:jeHeroImg .9s cubic-bezier(.22,.61,.21,1) .3s both}
+html.je-motion .hero .badge{animation:jeFade .7s ease .85s both}
+/* Scroll reveal: fade and rise 14px, staggered via --rd set from JS */
+html.je-motion [data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .7s cubic-bezier(.22,.61,.21,1),transform .7s cubic-bezier(.22,.61,.21,1);transition-delay:var(--rd,0ms)}
+html.je-motion [data-reveal].rv-in{opacity:1;transform:translateY(0)}
+}
+@keyframes jeRise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes jeHeroImg{from{opacity:0;transform:scale(1.035)}to{opacity:1;transform:scale(1)}}
+@keyframes jeFade{from{opacity:0}to{opacity:1}}
+@keyframes jeGlow{from{transform:translate3d(0,0,0)}to{transform:translate3d(-26px,12px,0)}}
+</style>
 </head>
 <body>
+<script>if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('je-motion')}</script>
 <header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="#sobre" data-i="nav_about">SOBRE</a><a href="#kollter" data-i="nav_kol">MÉTODO KOLLTER</a><a href="/artigos/" data-i="nav_art">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div><a class="je-cta" href="#contacto" data-i="nav_cta">FALAR COMIGO</a></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
 
 <div class="hero wrap">
@@ -372,6 +416,52 @@ sync();})();
 <script>
 /* JE-NAV-2026: mobile menu toggle */
 (function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+<script>
+/* JE-MOTION-2026: scroll reveal for the homepage. Elements are only marked
+   (and therefore only pre-hidden) from here, when motion is allowed and
+   IntersectionObserver exists; a 3.5s sweep force-reveals anything left, so
+   no content can stay hidden. After each reveal the marker is removed, which
+   hands transform and transition back to each element's own hover rules. */
+(function(){
+if(!document.documentElement.classList.contains('je-motion'))return;
+if(!('IntersectionObserver' in window))return;
+var groups=[
+'.tagline .big,.tagline .areas',
+'.stats .stat',
+'#sobre .kicker,#sobre h2',
+'#sobre .card',
+'#artigos .car-head,#artigos .feat-card',
+'#noticias .kicker,#noticias h2,#noticias .lede',
+'#noticias .ncard',
+'#noticias .cta-row',
+'#na-midia .kicker,#na-midia h2,#na-midia .lede',
+'#na-midia .mid-row',
+'#na-midia .cta-row',
+'#kollter .display,#kollter .wrap>p',
+'#kollter .pillar',
+'#kollter .cta-row',
+'#contacto .display,#contacto p,#contacto .btn,#contacto form'
+];
+var els=[];
+groups.forEach(function(sel){
+var list=document.querySelectorAll(sel);
+for(var i=0;i<list.length;i++){
+var el=list[i];
+if(el.hasAttribute('data-reveal'))continue;
+el.setAttribute('data-reveal','');
+el.style.setProperty('--rd',Math.min(i*70,350)+'ms');
+els.push(el);
+}
+});
+function finish(el){el.removeAttribute('data-reveal');el.style.removeProperty('--rd')}
+function show(el){el.classList.add('rv-in');setTimeout(function(){finish(el)},1200)}
+var io=new IntersectionObserver(function(entries){
+entries.forEach(function(en){if(en.isIntersecting){io.unobserve(en.target);show(en.target)}});
+},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+els.forEach(function(el){io.observe(el)});
+setTimeout(function(){els.forEach(function(el){if(el.hasAttribute('data-reveal'))show(el)})},3500);
+})();
 </script>
 <script async src="https://widget.spreaker.com/widgets.js"></script>
 </body>
