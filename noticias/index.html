@@ -154,9 +154,44 @@ iframe{max-width:100%}
 
 .wrap{max-width:1100px}
 </style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
 </head>
 <body>
-<header class="site"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><a class="logo" href="/">ESTEVES</a><nav class="snav"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art">ARTIGOS</a><a href="/noticias/" data-i="nav_news" class="on">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div></div></header>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art">ARTIGOS</a><a href="/noticias/" data-i="nav_news" class="on">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
 <main><div class="wrap">
 <div class="kicker" data-i="ix_k">Esteves AI News</div>
 <h1 data-i="ix_h">Notícias de IA, com análise</h1>
@@ -176,6 +211,11 @@ function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
 const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
 
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
 </script>
 </body>
 </html>
