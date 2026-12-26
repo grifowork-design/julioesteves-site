@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Piloto sem dono: o erro silencioso da adoção de IA | Julio Esteves</title>
+<meta name="description" content="A sua empresa não tem um problema de ferramenta de IA. Tem piloto sem dono, sem critério e sem data para decidir. Três condições separam um piloto sério de uma coleção de experimentos.">
+<link rel="canonical" href="https://julioesteves.com/artigos/piloto-sem-dono-erro-silencioso-adocao-ia/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="e01">Piloto sem dono: o erro silencioso da adoção de IA</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1200&h=675&auto=format&fit=crop" alt="Fotografia: profissionais em reunião em torno de uma mesa, a decidir" width="1200" height="675"><figcaption data-i="cap">O piloto não falha na demonstração. Falha na reunião que nunca decide nada.</figcaption></figure>
+<p class="lede" data-i="e02">A sua empresa não tem um problema de ferramentas de IA. Tem piloto sem dono, sem critério e sem data para decidir. Vejo este padrão repetir-se: uma ferramenta é testada com entusiasmo, a demonstração corre bem, a reunião termina com um vamos acompanhar, e semanas depois ninguém sabe dizer o que aquele piloto resolve, que dados usa, nem que decisão devia sair dele. Isso não é adoção. É colecionar experimento.</p>
+<h2 data-i="e03">O sintoma: movimento sem decisão</h2><p data-i="e04">O piloto sem dono tem sinais fáceis de reconhecer. Ninguém consegue nomear, numa frase, o processo que ele devia melhorar. Os dados que usa nunca foram discutidos, foram apenas os que estavam à mão. E não existe uma data, nem um critério, para dizer se ele continua, muda ou para.</p><p data-i="e05">Quando estas três coisas faltam, o piloto não pode falhar nem ter sucesso, porque nunca foi definido o que sucesso significa. Ele apenas continua, a consumir atenção, licenças e boa vontade, até ser esquecido ou substituído pelo próximo teste. A empresa fica com a sensação de estar a fazer muito em IA e, ao mesmo tempo, sem nenhuma capacidade nova para mostrar.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i="igt">Um piloto sério, em três condições</h3><div class="ig-levels"><div class="lv"><div class="ln">1</div><div><b data-i="v1t">Problema ligado a um processo real</b><p data-i="v1p">O piloto nomeia o processo que melhora e a dor concreta que ataca, antes de nomear a ferramenta.</p></div></div><div class="lv"><div class="ln">2</div><div><b data-i="v2t">Dono que decide</b><p data-i="v2p">Uma pessoa nomeada responde pelo piloto, define limites e pode dizer não.</p></div></div><div class="lv"><div class="ln">3</div><div><b data-i="v3t">Critério e data para decidir</b><p data-i="v3p">Antes de começar, fica escrito como se julga o resultado e quando se decide continuar, ajustar ou parar.</p></div></div></div><p class="ig-note" data-i="ign">Sem uma destas condições, não há piloto. Há um experimento solto à espera de ser esquecido.</p></div>
+<h2 data-i="e07">Condição 1: um problema ligado a um processo real</h2><p data-i="e08">Adoção de verdade começa com um caso de uso ligado a um processo real. Não com uma categoria genérica como atendimento ou produtividade, mas com um processo que tem entrada, saída, responsável e um custo visível quando corre mal. É esse processo que diz que dados o piloto pode usar, onde a resposta da IA entra e quem é afetado quando ela erra.</p><p data-i="e09">Se o problema não cabe numa frase, o piloto ainda não está pronto para começar. Está pronto para uma conversa de clarificação, que é trabalho diferente e mais barato do que meses de teste sem direção.</p>
+<h2 data-i="e10">Condição 2: um dono que decide, não um entusiasta que promove</h2><p data-i="e11">Ter dono não é ter alguém que gosta da ferramenta. É ter uma pessoa nomeada que responde pela decisão: aprova o âmbito, define onde o piloto entra e onde não entra, e presta contas quando o resultado não aparece. O entusiasta promove. O dono decide, incluindo decidir parar.</p><p data-i="e12">Esta distinção importa porque, sem dono, cada problema vira problema de todos e, na prática, de ninguém. O fornecedor empurra funcionalidades, a área pede exceções, a tecnologia resolve o urgente, e ninguém guarda a pergunta original: que problema era este piloto suposto resolver?</p>
+<h2 data-i="e13">Condição 3: um critério e uma data para decidir</h2><p data-i="e14">Um piloto sério nasce com o fim marcado. Antes de começar, fica escrito o que vai ser observado, com que critério se julga o resultado e em que data alguém decide entre três saídas apenas: continuar, ajustar ou parar. A reunião que termina em vamos acompanhar não é uma decisão. É o adiamento dela, com custo.</p><p data-i="e15">Parar um piloto com critério não é um fracasso. É a prova de que o sistema funciona: a empresa aprendeu, com custo controlado, que aquela hipótese não se sustenta, e libertou atenção para a seguinte. O fracasso real é o piloto que nunca termina porque ninguém tem autoridade, nem critério, para o terminar.</p>
+<aside class="pullq"><p data-i="pq">Ferramenta compra-se num dia. Capacidade organizacional constrói-se com método.</p></aside>
+<h2 data-i="e22">O que muda quando o piloto ganha dono</h2><p data-i="e23">Quando as três condições existem, a conversa muda dentro da empresa. Deixa de ser sobre a ferramenta e passa a ser sobre o processo, a decisão e o resultado. O piloto passa a ter uma pergunta, um responsável e um prazo, e a adoção deixa de depender do entusiasmo de quem o lançou.</p><p data-i="e24">É essa a posição que sustento: a pergunta certa não é que ferramenta devemos testar a seguir. É quem é o dono dos pilotos de IA que já estão a correr hoje, e que decisão cada um deles deve produzir, e até quando. Adopt AI. Transform Business. Govern Responsibly. Scale Confidently.</p>
+<h2 data-i="e25">Fontes e referenciais</h2>
+<ul><li data-i-html="e26">National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, função Govern, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 26-12-2026).</li><li data-i-html="e27">ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado a 26-12-2026).</li></ul>
+<hr>
+<p data-i-html="e29"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment mostra em que nível a sua organização está na adoção de IA, incluindo se os seus pilotos têm dono, critério e decisão, e qual é o próximo passo certo: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "igk": "Infographic", "e01": "An ownerless pilot: the silent error of AI adoption", "cap": "The pilot does not fail in the demo. It fails in the meeting that never decides anything.", "e02": "Your company does not have an AI tool problem. It has pilots with no owner, no criteria and no date to decide. I see this pattern repeat: a tool is tested with enthusiasm, the demo goes well, the meeting ends with a let us keep an eye on it, and weeks later nobody can say what that pilot solves, which data it uses, or which decision should come out of it. That is not adoption. That is collecting experiments.", "e03": "The symptom: movement without a decision", "e04": "An ownerless pilot is easy to recognise. Nobody can name, in one sentence, the process it was supposed to improve. The data it uses was never discussed; it was simply what was at hand. And there is no date, and no criterion, to say whether it continues, changes or stops.", "e05": "When these three things are missing, the pilot can neither fail nor succeed, because success was never defined. It simply carries on, consuming attention, licences and goodwill, until it is forgotten or replaced by the next test. The company is left feeling it is doing a lot with AI and, at the same time, with no new capability to show for it.", "igt": "A serious pilot, in three conditions", "v1t": "A problem tied to a real process", "v1p": "The pilot names the process it improves and the concrete pain it addresses, before naming the tool.", "v2t": "An owner who decides", "v2p": "A named person answers for the pilot, sets its limits and can say no.", "v3t": "A criterion and a date to decide", "v3p": "Before it starts, how the result will be judged and when someone will decide to continue, adjust or stop is written down.", "ign": "Without one of these conditions, there is no pilot. There is a loose experiment waiting to be forgotten.", "e07": "Condition 1: a problem tied to a real process", "e08": "Real adoption starts with a use case tied to a real process. Not with a generic category such as support or productivity, but with a process that has an input, an output, an owner and a visible cost when it goes wrong. That process is what says which data the pilot may use, where the AI answer enters and who is affected when it is wrong.", "e09": "If the problem does not fit in one sentence, the pilot is not ready to start. It is ready for a clarification conversation, which is different work, and cheaper than months of directionless testing.", "e10": "Condition 2: an owner who decides, not an enthusiast who promotes", "e11": "Having an owner is not having someone who likes the tool. It is having a named person who answers for the decision: approves the scope, defines where the pilot belongs and where it does not, and accounts for it when the result does not appear. The enthusiast promotes. The owner decides, including deciding to stop.", "e12": "This distinction matters because, without an owner, every problem becomes everyone's problem and, in practice, nobody's. The vendor pushes features, the business area asks for exceptions, technology fixes the urgent, and nobody keeps the original question: what problem was this pilot supposed to solve?", "e13": "Condition 3: a criterion and a date to decide", "e14": "A serious pilot is born with its end scheduled. Before it starts, what will be observed, by which criterion the result will be judged and on which date someone decides between only three outcomes is written down: continue, adjust or stop. A meeting that ends in let us keep an eye on it is not a decision. It is the postponement of one, at a cost.", "e15": "Stopping a pilot with criteria is not a failure. It is proof the system works: the company learned, at controlled cost, that the hypothesis does not hold, and freed attention for the next one. The real failure is the pilot that never ends because nobody has the authority, or the criterion, to end it.", "pq": "A tool is bought in a day. Organisational capability is built with method.", "e22": "What changes when the pilot gains an owner", "e23": "When the three conditions exist, the conversation inside the company changes. It stops being about the tool and becomes about the process, the decision and the result. The pilot gains a question, an owner and a deadline, and adoption stops depending on the enthusiasm of whoever launched it.", "e24": "That is the position I hold: the right question is not which tool we should test next. It is who owns the AI pilots already running today, which decision each of them must produce, and by when. Adopt AI. Transform Business. Govern Responsibly. Scale Confidently.", "e25": "Sources and references", "e26": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, Govern function, 2023, https://www.nist.gov/itl/ai-risk-management-framework (accessed 26-12-2026).", "e27": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (accessed 26-12-2026).", "e29": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment shows which level your organisation is at in AI adoption, including whether your pilots have an owner, criteria and a decision, and what the right next step is: <a href=\"/avaliacao/\">get the free assessment</a>.", "pg_title": "An ownerless pilot: the silent error of AI adoption | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "igk": "Infografía", "e01": "Piloto sin dueño: el error silencioso de la adopción de IA", "cap": "El piloto no fracasa en la demostración. Fracasa en la reunión que nunca decide nada.", "e02": "Tu empresa no tiene un problema de herramientas de IA. Tiene pilotos sin dueño, sin criterio y sin fecha para decidir. Veo este patrón repetirse: se prueba una herramienta con entusiasmo, la demostración sale bien, la reunión termina con un vamos a seguirlo, y semanas después nadie sabe decir qué resuelve ese piloto, qué datos usa ni qué decisión debía salir de él. Eso no es adopción. Es coleccionar experimentos.", "e03": "El síntoma: movimiento sin decisión", "e04": "El piloto sin dueño se reconoce fácil. Nadie puede nombrar, en una frase, el proceso que debía mejorar. Los datos que usa nunca se discutieron; eran simplemente los que estaban a mano. Y no hay fecha, ni criterio, para decir si continúa, cambia o se detiene.", "e05": "Cuando faltan estas tres cosas, el piloto no puede fracasar ni tener éxito, porque nunca se definió qué significa éxito. Simplemente continúa, consumiendo atención, licencias y buena voluntad, hasta que se olvida o lo sustituye la siguiente prueba. La empresa se queda con la sensación de estar haciendo mucho en IA y, al mismo tiempo, sin ninguna capacidad nueva que mostrar.", "igt": "Un piloto serio, en tres condiciones", "v1t": "Problema ligado a un proceso real", "v1p": "El piloto nombra el proceso que mejora y el dolor concreto que ataca, antes de nombrar la herramienta.", "v2t": "Dueño que decide", "v2p": "Una persona nombrada responde por el piloto, define límites y puede decir no.", "v3t": "Criterio y fecha para decidir", "v3p": "Antes de empezar, queda escrito cómo se juzga el resultado y cuándo se decide continuar, ajustar o parar.", "ign": "Sin una de estas condiciones, no hay piloto. Hay un experimento suelto esperando ser olvidado.", "e07": "Condición 1: un problema ligado a un proceso real", "e08": "La adopción de verdad empieza con un caso de uso ligado a un proceso real. No con una categoría genérica como atención o productividad, sino con un proceso que tiene entrada, salida, responsable y un coste visible cuando sale mal. Ese proceso es el que dice qué datos puede usar el piloto, dónde entra la respuesta de la IA y quién se ve afectado cuando se equivoca.", "e09": "Si el problema no cabe en una frase, el piloto aún no está listo para empezar. Está listo para una conversación de aclaración, que es un trabajo distinto y más barato que meses de prueba sin dirección.", "e10": "Condición 2: un dueño que decide, no un entusiasta que promueve", "e11": "Tener dueño no es tener a alguien a quien le gusta la herramienta. Es tener a una persona nombrada que responde por la decisión: aprueba el alcance, define dónde entra el piloto y dónde no, y rinde cuentas cuando el resultado no aparece. El entusiasta promueve. El dueño decide, incluso decidir parar.", "e12": "Esta distinción importa porque, sin dueño, cada problema se convierte en problema de todos y, en la práctica, de nadie. El proveedor empuja funcionalidades, el área pide excepciones, tecnología resuelve lo urgente, y nadie guarda la pregunta original: ¿qué problema debía resolver este piloto?", "e13": "Condición 3: un criterio y una fecha para decidir", "e14": "Un piloto serio nace con el final marcado. Antes de empezar, queda escrito qué se va a observar, con qué criterio se juzga el resultado y en qué fecha alguien decide entre solo tres salidas: continuar, ajustar o parar. La reunión que termina en vamos a seguirlo no es una decisión. Es su aplazamiento, con coste.", "e15": "Parar un piloto con criterio no es un fracaso. Es la prueba de que el sistema funciona: la empresa aprendió, con coste controlado, que esa hipótesis no se sostiene, y liberó atención para la siguiente. El fracaso real es el piloto que nunca termina porque nadie tiene autoridad, ni criterio, para terminarlo.", "pq": "La herramienta se compra en un día. La capacidad organizacional se construye con método.", "e22": "Qué cambia cuando el piloto gana dueño", "e23": "Cuando existen las tres condiciones, la conversación dentro de la empresa cambia. Deja de ser sobre la herramienta y pasa a ser sobre el proceso, la decisión y el resultado. El piloto gana una pregunta, un responsable y un plazo, y la adopción deja de depender del entusiasmo de quien lo lanzó.", "e24": "Esa es la posición que defiendo: la pregunta correcta no es qué herramienta debemos probar a continuación. Es quién es el dueño de los pilotos de IA que ya están en marcha hoy, qué decisión debe producir cada uno y hasta cuándo. Adopt AI. Transform Business. Govern Responsibly. Scale Confidently.", "e25": "Fuentes y referencias", "e26": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, función Govern, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado el 26-12-2026).", "e27": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado el 26-12-2026).", "e29": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment muestra en qué nivel está tu organización en la adopción de IA, incluido si tus pilotos tienen dueño, criterio y decisión, y cuál es el próximo paso correcto: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "pg_title": "Piloto sin dueño: el error silencioso de la adopción de IA | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
+</body>
+</html>
