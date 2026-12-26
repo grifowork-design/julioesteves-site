@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Rede de tokens de linguagem em português a convergir para um núcleo">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#041210"/><stop offset="1" stop-color="#0a2a25"/></linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".16"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1fc2cf" stop-opacity=".30"/><stop offset="1" stop-color="#1fc2cf" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="240" fill="url(#veil)"/>
+<circle cx="600" cy="337" r="260" fill="url(#glow)"/>
+<g stroke="#1fc2cf" stroke-width="2" opacity=".45">
+<path d="M120 140 L600 337"/><path d="M140 520 L600 337"/><path d="M340 90 L600 337"/><path d="M860 90 L600 337"/>
+<path d="M1080 150 L600 337"/><path d="M1060 520 L600 337"/><path d="M420 590 L600 337"/><path d="M790 590 L600 337"/>
+<path d="M90 330 L600 337"/><path d="M1110 330 L600 337"/>
+</g>
+<g fill="#2dd4bf">
+<circle cx="120" cy="140" r="10"/><circle cx="140" cy="520" r="12"/><circle cx="340" cy="90" r="9"/><circle cx="860" cy="90" r="11"/>
+<circle cx="1080" cy="150" r="10"/><circle cx="1060" cy="520" r="9"/><circle cx="420" cy="590" r="11"/><circle cx="790" cy="590" r="10"/>
+<circle cx="90" cy="330" r="9"/><circle cx="1110" cy="330" r="11"/>
+</g>
+<g fill="none" stroke="#1fc2cf"><circle cx="600" cy="337" r="86" stroke-width="5"/><circle cx="600" cy="337" r="118" stroke-width="2" opacity=".55"/></g>
+<circle cx="600" cy="337" r="34" fill="#f2f7f6"/>
+<circle cx="600" cy="337" r="52" fill="none" stroke="#2dd4bf" stroke-width="3" opacity=".8"/>
+</svg>
