@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IA como álibi: quando a demissão precisa de um culpado moderno | Julio Esteves</title>
+<meta name="description" content="A Amazon rejeitou que os seus cortes fossem causados por IA, enquanto o CEO da ServiceNow celebrou 9.500 contratações poupadas sem demitir. Entre o álibi e o troféu, aprenda a perguntar que tarefa, exatamente, a máquina passou a fazer.">
+<link rel="canonical" href="https://julioesteves.com/artigos/ia-como-alibi-cortes/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="IA como álibi: quando a demissão precisa de um culpado moderno | Julio Esteves">
+<meta property="og:description" content="A Amazon rejeitou que os seus cortes fossem causados por IA, enquanto o CEO da ServiceNow celebrou 9.500 contratações poupadas sem demitir. Entre o álibi e o troféu, aprenda a perguntar que tarefa, exatamente, a máquina passou a fazer.">
+<meta property="og:url" content="https://julioesteves.com/artigos/ia-como-alibi-cortes/">
+<meta property="og:image" content="https://julioesteves.com/artigos/ia-como-alibi-cortes/capa.jpg">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IA como álibi: quando a demissão precisa de um culpado moderno | Julio Esteves">
+<meta name="twitter:description" content="A Amazon rejeitou que os seus cortes fossem causados por IA, enquanto o CEO da ServiceNow celebrou 9.500 contratações poupadas sem demitir. Entre o álibi e o troféu, aprenda a perguntar que tarefa, exatamente, a máquina passou a fazer.">
+<meta name="twitter:image" content="https://julioesteves.com/artigos/ia-como-alibi-cortes/capa.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "IA como álibi: quando a demissão precisa de um culpado moderno",
+ "description": "A Amazon rejeitou que os seus cortes fossem causados por IA, enquanto o CEO da ServiceNow celebrou 9.500 contratações poupadas sem demitir. Entre o álibi e o troféu, aprenda a perguntar que tarefa, exatamente, a máquina passou a fazer.",
+ "image": [
+  "https://julioesteves.com/artigos/ia-como-alibi-cortes/capa.jpg"
+ ],
+ "datePublished": "2026-12-27",
+ "dateModified": "2026-12-27",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/ia-como-alibi-cortes/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "IA como álibi: quando a demissão precisa de um culpado moderno",
+   "item": "https://julioesteves.com/artigos/ia-como-alibi-cortes/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="g01">IA como álibi: quando a demissão precisa de um culpado moderno</h1>
+<figure class="hero"><img src="/artigos/ia-como-alibi-cortes/capa.jpg" alt="Fotografia: executivo diante de microfones numa coletiva de imprensa corporativa" width="1200" height="675"><figcaption data-i="cap">A mesma tecnologia, na mesma semana, foi álibi para uns e troféu para outros. Um dos dois usos é narrativa. Às vezes, os dois.</figcaption></figure>
+<div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm">27 de dezembro de 2026 · 7 min de leitura</div></div></div>
+<p class="lede" data-i="g02">No dia 1 de dezembro de 2026, a Amazon fez uma coisa rara: rejeitou publicamente a narrativa de que os seus cortes eram causados por IA, e falou em simplificação. No mesmo período, o CEO da ServiceNow afirmou o oposto com orgulho: a IA teria poupado à empresa 9.500 contratações no ano, e ele não precisou demitir ninguém por causa dela. Repare no espelho. Para uma empresa, a IA é a acusação da qual ela se defende. Para a outra, é o troféu que ela levanta. As duas frases podem até ser verdadeiras ao mesmo tempo. Mas as duas não podem ser lidas da mesma maneira, e é aí que quase todo mundo erra.</p>
+<h2 data-i="g03">O álibi perfeito não precisa ser mentira</h2>
+<p data-i="g04">Um álibi moderno não funciona como uma mentira grosseira. Ele funciona como uma seleção conveniente de causa. Empresas cortam por muitos motivos misturados: procura que caiu, estrutura que inchou, apostas que falharam, margens que apertaram. Dizer que foi a IA organiza essa confusão numa história limpa, tecnológica e virada para o futuro. Para o investidor, soa como eficiência. Para o público, soa como inevitabilidade: ninguém discute com o progresso. E para quem foi demitido, sobra a sensação amarga de ter sido substituído por uma máquina, mesmo quando a máquina, naquele posto específico, mal tinha chegado. O álibi não precisa inventar a IA. Precisa apenas colocá-la na frente das outras causas.</p>
+<p data-i="g05">É por isso que a declaração da Amazon me interessa tanto, e digo isso sem ingenuidade sobre comunicados corporativos. Quando uma empresa desse tamanho recusa o álibi fácil e diz que cortou para simplificar, ela está, no mínimo, devolvendo a conversa ao terreno verificável: simplificar o quê, que camadas, que processos? Pode ser narrativa também, claro que pode. Mas é uma narrativa que aceita ser interrogada sobre gestão, enquanto a narrativa da IA pede apenas que você aceite o futuro como desculpa. Entre as duas, eu prefiro a que pode ser cobrada.</p>
+<div class="infog"><div class="ig-k" data-i="g06">Duas frases, um espelho</div><h3 data-i="g07">A mesma IA, dois usos opostos</h3><div class="ig-cols"><div class="ig-col"><h4 data-i="g08">A defesa</h4><p data-i="g09">A Amazon rejeitou, a 1 de dezembro de 2026, que os seus cortes fossem causados por IA, e falou em simplificação.</p><p data-i="g10">Aqui, a IA é a acusação: aceitá-la seria admitir substituição em massa e atrair o debate que a empresa não quer ter.</p></div><div class="ig-col"><h4 data-i="g11">O troféu</h4><p data-i="g12">O CEO da ServiceNow afirmou que a IA poupou à empresa 9.500 contratações no ano e que não precisou demitir por causa dela.</p><p data-i="g13">Aqui, a IA é a medalha: prova de modernidade sem custo humano visível, contada por quem ganha com a história.</p></div></div><p class="ig-note" data-i="g14">As duas frases são dos factos públicos do período. A leitura crítica começa quando você pergunta o que cada uma delas está tentando produzir.</p></div>
+<h2 data-i="g15">O troféu também precisa de auditoria</h2>
+<p data-i="g16">Não se iluda com o lado simpático do espelho. Quando um CEO diz que a IA poupou 9.500 contratações sem demitir ninguém, a frase é melhor para as pessoas, e eu reconheço isso sem cinismo: evitar a contratação desnecessária é infinitamente mais humano do que demitir depois. Mas repare que o número também é uma construção. Contratações poupadas são contratações que não aconteceram, medidas contra um plano que só a empresa conhece. Não há como o leitor, o investidor ou o jornalista conferir se seriam mesmo 9.500, ou metade, ou o dobro. O troféu e o álibi têm isto em comum: os dois usam um número ou uma causa que o público não consegue verificar sozinho. Um serve para parecer inevitável; o outro, para parecer virtuoso.</p>
+<aside class="pullq"><p data-i="g17">A IA virou o álibi de quem corta por outras razões e o troféu de quem quer parecer moderno. Nos dois casos, quem paga a conta da narrativa é quem não pode conferi-la.</p></aside>
+<h2 data-i="g18">A pergunta que desmonta os dois lados</h2>
+<p data-i="g19">O meu conselho cabe numa frase, e serve para o trabalhador, para o investidor e para o jornalista: pergunte sempre que tarefa, exatamente, a máquina passou a fazer. Não aceite a resposta em nível de departamento, de área ou de futuro. Tarefa: quem fazia o quê, em que volume, e quem faz agora? Se houver automação real, a resposta existe e é concreta: uma fila que andou, um documento que passou a ser produzido pelo agente, uma análise que deixou de ser manual. Se a resposta for um nevoeiro de palavras como transformação, jornada e futuro do trabalho, você não está diante de automação. Está diante de narrativa com orçamento de comunicação.</p>
+<p data-i="g20">Essa pergunta também protege quem adota IA de verdade, e eu falo como alguém que defende a adoção com governança todos os dias. A empresa que automatizou de fato não teme a pergunta da tarefa: ela tem o antes e o depois, o processo redesenhado, a supervisão nomeada, na linha do que referenciais como o NIST AI RMF 1.0 e a ISO/IEC 42001:2023 pedem quando exigem responsabilidades claras sobre os sistemas. Quem documenta a automação não precisa de álibi nem de troféu. Precisa apenas de mostrar o trabalho. A diferença entre transformação real e encenação está exatamente aí: uma deixa rasto verificável, a outra deixa apenas um comunicado.</p>
+<p data-i="g21">E há um teste interno que qualquer trabalhador pode fazer antes de acreditar ou de se revoltar: peça o mapa da automação da sua própria área. Que sistemas entraram, que tarefas mudaram, que filas andaram, que horas foram libertadas e para onde elas foram. Se a empresa tiver esse mapa, a conversa sobre cortes ganha um chão comum, mesmo quando a conclusão dói. Se não tiver, desconfie dos dois discursos, o do corte inevitável e o da eficiência milagrosa, porque os dois estão sendo sustentados pelo mesmo vazio: ninguém mediu, mas alguém decidiu. Decisão sem medição, na era dos agentes, é só poder com vocabulário novo.</p>
+<h2 data-i="g22">A minha previsão</h2>
+<p data-i="g23">A minha previsão, registrada como aposta minha e não como dado: a expressão cortes por IA vai perder valor de mercado. De tanto ser usada como álibi por quem cortava por outros motivos e como troféu por quem queria parecer moderno sem custo, ela vai deixar de convencer investidores e jornalistas, e as perguntas vão ficar mais duras, tarefa a tarefa, número a número. As empresas que automatizaram de verdade vão agradecer: num mercado onde todos dizem que a IA fez tudo, só ganha credibilidade quem mostra exatamente o que ela fez. E quem foi demitido com a IA como culpada oficial merece, no mínimo, que um dia se saiba a verdade: se foi a máquina, que tarefa ela assumiu; se não foi, quem decidiu, e por quê. Culpado moderno, todos temos. O que falta é a autópsia honesta de cada corte.</p>
+<h2 data-i="g24">Fontes</h2><ul><li data-i-html="g25">Amazon, declaração de 1 de dezembro de 2026 rejeitando que os seus cortes fossem causados por IA e atribuindo-os a simplificação.</li><li data-i-html="g26">ServiceNow, declarações do CEO no mesmo período: a IA poupou à empresa 9.500 contratações no ano, sem necessidade de demitir por causa dela.</li><li data-i-html="g27">National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 27-12-2026).</li><li data-i-html="g28">ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado a 27-12-2026).</li></ul>
+<hr>
+<p data-i="sig"><strong>Julio Esteves</strong></p>
+<p data-i-html="g29"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment mostra em que nível a sua organização está, incluindo se a sua automação está documentada tarefa a tarefa ou apenas anunciada, e qual é o próximo passo certo: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "g01": "AI as an alibi: when layoffs need a modern culprit", "cap": "The same technology, in the same week, was an alibi for some and a trophy for others. One of those uses is narrative. Sometimes, both are.", "g02": "On 1 December 2026, Amazon did something rare: it publicly rejected the narrative that its cuts were caused by AI, and spoke instead of simplification. In the same period, ServiceNow's CEO proudly stated the opposite: AI had saved the company 9,500 hires that year, and he had not needed to lay anyone off because of it. Notice the mirror. For one company, AI is the accusation it defends itself against. For the other, it is the trophy it lifts. Both sentences may even be true at the same time. But they cannot be read in the same way, and that is where almost everyone gets it wrong.", "g03": "The perfect alibi does not need to be a lie", "g04": "A modern alibi does not work like a crude lie. It works like a convenient selection of cause. Companies cut for many mixed reasons: demand that fell, structures that bloated, bets that failed, margins that tightened. Saying it was AI organises that mess into a clean, technological, future-facing story. To the investor, it sounds like efficiency. To the public, it sounds like inevitability: nobody argues with progress. And to those laid off, it leaves the bitter feeling of having been replaced by a machine, even when the machine, in that specific post, had barely arrived. The alibi does not need to invent AI. It only needs to place it in front of the other causes.", "g05": "That is why Amazon's statement interests me so much, and I say this with no naivety about corporate communications. When a company of that size refuses the easy alibi and says it cut to simplify, it is, at the very least, returning the conversation to verifiable ground: simplify what, which layers, which processes? It may be narrative too, of course it may. But it is a narrative that accepts being questioned about management, while the AI narrative asks only that you accept the future as an excuse. Between the two, I prefer the one that can be held to account.", "g06": "Two sentences, one mirror", "g07": "The same AI, two opposite uses", "g08": "The defence", "g09": "Amazon rejected, on 1 December 2026, that its cuts were caused by AI, and spoke of simplification.", "g10": "Here, AI is the accusation: accepting it would mean admitting mass replacement and inviting the debate the company does not want.", "g11": "The trophy", "g12": "ServiceNow's CEO stated that AI saved the company 9,500 hires that year and that he did not need to lay anyone off because of it.", "g13": "Here, AI is the medal: proof of modernity with no visible human cost, told by whoever gains from the story.", "g14": "Both sentences come from the public facts of the period. Critical reading begins when you ask what each of them is trying to produce.", "g15": "The trophy also needs auditing", "g16": "Do not be fooled by the likeable side of the mirror. When a CEO says AI saved 9,500 hires without laying anyone off, the sentence is better for people, and I acknowledge that without cynicism: avoiding unnecessary hiring is infinitely more humane than laying off afterwards. But notice that the number is also a construction. Saved hires are hires that did not happen, measured against a plan only the company knows. There is no way for the reader, the investor or the journalist to check whether it really was 9,500, or half, or double. Trophy and alibi have this in common: both use a number or a cause the public cannot verify on its own. One serves to look inevitable; the other, to look virtuous.", "g17": "AI became the alibi of those cutting for other reasons and the trophy of those wanting to look modern. In both cases, whoever pays for the narrative is whoever cannot check it.", "g18": "The question that dismantles both sides", "g19": "My advice fits in one sentence, and it serves the worker, the investor and the journalist alike: always ask which task, exactly, the machine now does. Do not accept the answer at the level of department, area or future. Task: who did what, in what volume, and who does it now? If there is real automation, the answer exists and is concrete: a queue that moved, a document the agent now produces, an analysis that is no longer manual. If the answer is a fog of words like transformation, journey and future of work, you are not looking at automation. You are looking at narrative with a communications budget.", "g20": "That question also protects those who adopt AI for real, and I say this as someone who defends adoption with governance every day. The company that truly automated does not fear the task question: it has the before and after, the redesigned process, the named supervision, along the lines of what frameworks such as the NIST AI RMF 1.0 and ISO/IEC 42001:2023 ask for when they require clear responsibilities over systems. Whoever documents automation needs neither alibi nor trophy. They only need to show the work. The difference between real transformation and theatre lies exactly there: one leaves a verifiable trail, the other leaves only a press release.", "g21": "And there is an internal test any worker can run before believing or revolting: ask for the automation map of your own area. Which systems came in, which tasks changed, which queues moved, which hours were freed and where they went. If the company has that map, the conversation about cuts gains common ground, even when the conclusion hurts. If it does not, distrust both speeches, the inevitable cut and the miraculous efficiency, because both are sustained by the same void: nobody measured, but somebody decided. Decision without measurement, in the age of agents, is just power with new vocabulary.", "g22": "My prediction", "g23": "My prediction, recorded as my bet and not as a fact: the expression AI layoffs will lose market value. Used so often as an alibi by those cutting for other reasons and as a trophy by those wanting to look modern at no cost, it will stop convincing investors and journalists, and the questions will get harder, task by task, number by number. Companies that automated for real will be grateful: in a market where everyone says AI did everything, credibility goes only to whoever shows exactly what it did. And those laid off with AI as the official culprit deserve, at the very least, for the truth to be known one day: if it was the machine, which task did it take over; if it was not, who decided, and why. A modern culprit, we all have one. What is missing is the honest autopsy of each cut.", "g24": "Sources", "g25": "Amazon, statement of 1 December 2026 rejecting that its cuts were caused by AI and attributing them to simplification.", "g26": "ServiceNow, CEO statements in the same period: AI saved the company 9,500 hires that year, with no need to lay anyone off because of it.", "g27": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (accessed 27-12-2026).", "g28": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (accessed 27-12-2026).", "g29": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment shows which level your organisation is at, including whether your automation is documented task by task or merely announced, and what the right next step is: <a href=\"/avaliacao/\">get the free assessment</a>.", "pg_title": "AI as an alibi: when layoffs need a modern culprit | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "g01": "La IA como coartada: cuando el despido necesita un culpable moderno", "cap": "La misma tecnología, en la misma semana, fue coartada para unos y trofeo para otros. Uno de los dos usos es narrativa. A veces, los dos.", "g02": "El 1 de diciembre de 2026, Amazon hizo algo raro: rechazó públicamente la narrativa de que sus recortes fueran causados por la IA, y habló de simplificación. En el mismo periodo, el CEO de ServiceNow afirmó lo contrario con orgullo: la IA habría ahorrado a la empresa 9.500 contrataciones en el año, y no necesitó despedir a nadie por su causa. Fíjate en el espejo. Para una empresa, la IA es la acusación de la que se defiende. Para la otra, es el trofeo que levanta. Las dos frases pueden incluso ser verdad al mismo tiempo. Pero no pueden leerse de la misma manera, y ahí es donde casi todo el mundo se equivoca.", "g03": "La coartada perfecta no necesita ser mentira", "g04": "Una coartada moderna no funciona como una mentira grosera. Funciona como una selección conveniente de causa. Las empresas recortan por muchos motivos mezclados: demanda que cayó, estructura que se hinchó, apuestas que fallaron, márgenes que se estrecharon. Decir que fue la IA organiza esa confusión en una historia limpia, tecnológica y orientada al futuro. Para el inversor, suena a eficiencia. Para el público, suena a inevitabilidad: nadie discute con el progreso. Y para quien fue despedido, queda la sensación amarga de haber sido sustituido por una máquina, incluso cuando la máquina, en ese puesto concreto, apenas había llegado. La coartada no necesita inventar la IA. Solo necesita ponerla delante de las demás causas.", "g05": "Por eso la declaración de Amazon me interesa tanto, y lo digo sin ingenuidad sobre los comunicados corporativos. Cuando una empresa de ese tamaño rechaza la coartada fácil y dice que recortó para simplificar, está, como mínimo, devolviendo la conversación al terreno verificable: simplificar qué, qué capas, qué procesos. Puede ser narrativa también, claro que puede. Pero es una narrativa que acepta ser interrogada sobre gestión, mientras que la narrativa de la IA solo pide que aceptes el futuro como excusa. Entre las dos, prefiero la que puede rendir cuentas.", "g06": "Dos frases, un espejo", "g07": "La misma IA, dos usos opuestos", "g08": "La defensa", "g09": "Amazon rechazó, el 1 de diciembre de 2026, que sus recortes fueran causados por la IA, y habló de simplificación.", "g10": "Aquí, la IA es la acusación: aceptarla sería admitir una sustitución en masa y atraer el debate que la empresa no quiere tener.", "g11": "El trofeo", "g12": "El CEO de ServiceNow afirmó que la IA ahorró a la empresa 9.500 contrataciones en el año y que no necesitó despedir por su causa.", "g13": "Aquí, la IA es la medalla: prueba de modernidad sin coste humano visible, contada por quien gana con la historia.", "g14": "Las dos frases son de los hechos públicos del periodo. La lectura crítica empieza cuando preguntas qué está tratando de producir cada una de ellas.", "g15": "El trofeo también necesita auditoría", "g16": "No te engañes con el lado simpático del espejo. Cuando un CEO dice que la IA ahorró 9.500 contrataciones sin despedir a nadie, la frase es mejor para las personas, y lo reconozco sin cinismo: evitar la contratación innecesaria es infinitamente más humano que despedir después. Pero fíjate en que el número también es una construcción. Las contrataciones ahorradas son contrataciones que no ocurrieron, medidas contra un plan que solo conoce la empresa. No hay forma de que el lector, el inversor o el periodista compruebe si fueron realmente 9.500, o la mitad, o el doble. El trofeo y la coartada tienen esto en común: los dos usan un número o una causa que el público no puede verificar por sí solo. Uno sirve para parecer inevitable; el otro, para parecer virtuoso.", "g17": "La IA se convirtió en la coartada de quien recorta por otras razones y en el trofeo de quien quiere parecer moderno. En los dos casos, quien paga la cuenta de la narrativa es quien no puede comprobarla.", "g18": "La pregunta que desmonta los dos lados", "g19": "Mi consejo cabe en una frase, y sirve para el trabajador, el inversor y el periodista: pregunta siempre qué tarea, exactamente, pasó a hacer la máquina. No aceptes la respuesta a nivel de departamento, área o futuro. Tarea: quién hacía qué, en qué volumen, y quién lo hace ahora. Si hay automatización real, la respuesta existe y es concreta: una fila que avanzó, un documento que pasó a producir el agente, un análisis que dejó de ser manual. Si la respuesta es una niebla de palabras como transformación, viaje y futuro del trabajo, no estás ante automatización. Estás ante narrativa con presupuesto de comunicación.", "g20": "Esa pregunta también protege a quien adopta la IA de verdad, y lo digo como alguien que defiende la adopción con gobernanza cada día. La empresa que automatizó de verdad no teme la pregunta de la tarea: tiene el antes y el después, el proceso rediseñado, la supervisión nombrada, en la línea de lo que marcos como el NIST AI RMF 1.0 y la ISO/IEC 42001:2023 piden cuando exigen responsabilidades claras sobre los sistemas. Quien documenta la automatización no necesita coartada ni trofeo. Solo necesita mostrar el trabajo. La diferencia entre transformación real y escenificación está exactamente ahí: una deja rastro verificable, la otra deja solo un comunicado.", "g21": "Y hay una prueba interna que cualquier trabajador puede hacer antes de creer o de rebelarse: pide el mapa de automatización de tu propia área. Qué sistemas entraron, qué tareas cambiaron, qué filas avanzaron, qué horas se liberaron y a dónde fueron. Si la empresa tiene ese mapa, la conversación sobre recortes gana un suelo común, aunque la conclusión duela. Si no lo tiene, desconfía de los dos discursos, el del recorte inevitable y el de la eficiencia milagrosa, porque los dos se sostienen en el mismo vacío: nadie midió, pero alguien decidió. Decisión sin medición, en la era de los agentes, es solo poder con vocabulario nuevo.", "g22": "Mi predicción", "g23": "Mi predicción, registrada como apuesta mía y no como dato: la expresión recortes por IA perderá valor de mercado. De tanto usarse como coartada por quien recortaba por otros motivos y como trofeo por quien quería parecer moderno sin coste, dejará de convencer a inversores y periodistas, y las preguntas se volverán más duras, tarea a tarea, número a número. Las empresas que automatizaron de verdad lo agradecerán: en un mercado donde todos dicen que la IA lo hizo todo, solo gana credibilidad quien muestra exactamente qué hizo. Y quien fue despedido con la IA como culpable oficial merece, como mínimo, que un día se sepa la verdad: si fue la máquina, qué tarea asumió; si no fue, quién decidió, y por qué. Culpable moderno, todos tenemos uno. Lo que falta es la autopsia honesta de cada recorte.", "g24": "Fuentes", "g25": "Amazon, declaración del 1 de diciembre de 2026 rechazando que sus recortes fueran causados por la IA y atribuyéndolos a simplificación.", "g26": "ServiceNow, declaraciones del CEO en el mismo periodo: la IA ahorró a la empresa 9.500 contrataciones en el año, sin necesidad de despedir por su causa.", "g27": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado el 27-12-2026).", "g28": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado el 27-12-2026).", "g29": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment muestra en qué nivel está tu organización, incluido si tu automatización está documentada tarea a tarea o solo anunciada, y cuál es el próximo paso correcto: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "pg_title": "La IA como coartada: cuando el despido necesita un culpable moderno | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>

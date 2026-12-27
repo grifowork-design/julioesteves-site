@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quem controla os modelos que falam português controla a conversa | Julio Esteves</title>
+<meta name="description" content="A língua virou infraestrutura estratégica: quem controla os modelos que falam português define vocabulário, referências e limites da conversa de 260 milhões de pessoas. Empresas lusófonas devem tratar a escolha do modelo como decisão de dependência, não de preço.">
+<link rel="canonical" href="https://julioesteves.com/artigos/modelos-que-falam-portugues-soberania/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Quem controla os modelos que falam português controla a conversa | Julio Esteves">
+<meta property="og:description" content="A língua virou infraestrutura estratégica: quem controla os modelos que falam português define vocabulário, referências e limites da conversa de 260 milhões de pessoas. Empresas lusófonas devem tratar a escolha do modelo como decisão de dependência, não de preço.">
+<meta property="og:url" content="https://julioesteves.com/artigos/modelos-que-falam-portugues-soberania/">
+<meta property="og:image" content="https://julioesteves.com/artigos/modelos-que-falam-portugues-soberania/capa.jpg">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quem controla os modelos que falam português controla a conversa | Julio Esteves">
+<meta name="twitter:description" content="A língua virou infraestrutura estratégica: quem controla os modelos que falam português define vocabulário, referências e limites da conversa de 260 milhões de pessoas. Empresas lusófonas devem tratar a escolha do modelo como decisão de dependência, não de preço.">
+<meta name="twitter:image" content="https://julioesteves.com/artigos/modelos-que-falam-portugues-soberania/capa.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Quem controla os modelos que falam português controla a conversa",
+ "description": "A língua virou infraestrutura estratégica: quem controla os modelos que falam português define vocabulário, referências e limites da conversa de 260 milhões de pessoas. Empresas lusófonas devem tratar a escolha do modelo como decisão de dependência, não de preço.",
+ "image": [
+  "https://julioesteves.com/artigos/modelos-que-falam-portugues-soberania/capa.jpg"
+ ],
+ "datePublished": "2026-12-27",
+ "dateModified": "2026-12-27",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/modelos-que-falam-portugues-soberania/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Quem controla os modelos que falam português controla a conversa",
+   "item": "https://julioesteves.com/artigos/modelos-que-falam-portugues-soberania/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="g01">Quem controla os modelos que falam português controla a conversa</h1>
+<figure class="hero"><img src="/artigos/modelos-que-falam-portugues-soberania/capa.jpg" alt="Modelos de linguagem em português como infraestrutura estratégica dos países lusófonos" width="1200" height="675"><figcaption data-i="cap">A língua deixou de ser detalhe de produto: virou infraestrutura estratégica para quem fala português.</figcaption></figure>
+<div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm">27 de dezembro de 2026 · 7 min de leitura</div></div></div>
+<p class="lede" data-i="g02">A sua empresa fala português com os clientes e presta contas, sem perceber, a modelos treinados noutra língua, noutra cultura e com outras prioridades. Cada resposta que os seus agentes dão, cada texto que eles escrevem e cada decisão que eles sugerem passam por uma infraestrutura linguística que você não controla, não audita por dentro e não consegue substituir de um dia para o outro. Em dezembro de 2026, uma conversa em Lisboa mostrou que os governos já perceberam o tamanho disto. A pergunta é se as empresas lusófonas vão perceber antes de a dependência ficar cara demais para desfazer.</p>
+<h2 data-i="g03">A conversa de dezembro em Lisboa</h2>
+<p data-i="g04">Em dezembro de 2026, a Mistral, o maior nome europeu em modelos de linguagem, discutiu com o governo português uma colaboração com a Amália, o modelo de linguagem português, para alargar o acesso à IA nos países lusófonos. Leia a frase outra vez, devagar. Um laboratório europeu e um governo nacional conversando sobre um modelo na nossa língua como quem conversa sobre energia, portos ou defesa. Não é uma notícia de produto. É uma notícia de infraestrutura, e ela marca o momento em que a língua entrou oficialmente na lista dos ativos estratégicos de um país.</p>
+<p data-i="g05">Enquanto isso, a realidade das empresas é outra. A generalidade das empresas brasileiras e portuguesas opera hoje sobre modelos de laboratórios norte-americanos, escolhidos por preço, por moda ou porque vinham integrados na ferramenta da moda. Não houve decisão estratégica: houve adesão por omissão. E omissão, em infraestrutura, é também uma decisão, só que tomada por outra pessoa, noutro país, com outros interesses. Quando o fornecedor muda preços, termos ou o próprio comportamento do modelo, a sua empresa descobre que alugou a própria voz e que o contrato de aluguel se renova sozinho.</p>
+<h2 data-i="g06">A língua virou infraestrutura estratégica</h2>
+<p data-i="g07">Um modelo de linguagem não é um dicionário com respostas. Ele carrega vocabulário, referências culturais, hierarquias do que é uma boa resposta e limites do que pode ser dito. Quando esse modelo fala português como tradução de um pensamento formado noutra língua, a conversa inteira fica inclinada: os exemplos vêm de fora, as normas implícitas vêm de fora, e o que é local vira exceção que precisa ser explicada. Para o atendimento ao cliente, isso é atrito. Para a educação, para a mídia e para o debate público, isso é formação de opinião em escala, feita por quem não vive a língua que está formando.</p>
+<p data-i="g08">É por isso que o título deste artigo não é metáfora. Quem controla os modelos que falam português controla as condições da conversa em português: o que o modelo sabe sobre o Brasil e sobre Portugal, que fontes ele trata como autoridade, que temas ele evita e com que confiança ele responde sobre realidades que nunca mediu. Nenhum governo lusófono aceitaria que a sua rede elétrica fosse operada sem regras próprias a partir de outro continente. Com a infraestrutura da conversa, a aceitação tem sido quase total, e quase sempre inconsciente.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i="igt">Duas formas de usar modelos em português</h3><div class="ig-cols"><div class="ig-col"><h4 data-i="i1t">Depender sem plano</h4><p data-i="i1p">Modelo escolhido por preço ou por moda, sem inventário de onde ele é usado. Ninguém avaliou o comportamento dele em português real, com clientes reais. Trocar de fornecedor seria uma crise, porque dados, históricos e configurações não saem da plataforma. Quando o modelo muda, a empresa descobre pela reclamação do cliente.</p></div><div class="ig-col"><h4 data-i="i2t">Escolher com critério</h4><p data-i="i2p">Inventário de modelos por processo e avaliação contínua na língua de trabalho. Uma rota alternativa, europeia ou aberta, testada e pronta para os processos críticos. Dados e configurações exportáveis por contrato, para que a troca seja um projeto. A escolha do modelo é revista como decisão de dependência, não como assinatura.</p></div></div></div>
+<h2 data-i="g09">260 milhões de falantes não são um nicho</h2>
+<p data-i="g10">O português é falado por cerca de 260 milhões de pessoas, e esse número costuma aparecer nos discursos como orgulho. Na economia dos modelos, ele aparece de outro jeito: como mercado de consumo. Os grandes laboratórios vendem acesso, as empresas lusófonas pagam a assinatura, e o valor estratégico, os dados, o treinamento, o controle das versões, fica onde o modelo nasceu. Ser 260 milhões a consumir modelos alheios e quase ninguém a produzi-los não é uma fatalidade técnica. É uma posição na cadeia de valor, e posições na cadeia de valor se escolhem ou se herdam por distração.</p>
+<p data-i="g11">A colaboração discutida entre a Mistral e o governo português em torno da Amália interessa exatamente porque aponta para a outra posição: capacidade própria, ainda que construída com parceiros. Não se trata de recusar modelos estrangeiros, que hoje são indispensáveis, nem de fingir autossuficiência. Trata-se de ter uma rota própria testada, dados da língua tratados como ativo e gente local capaz de avaliar o que os modelos fazem com o português. Soberania, aqui, não é bandeira. É poder de negociação e plano B.</p>
+<aside class="pullq"><p data-i="pq">Quem não controla o modelo que fala a sua língua aluga a própria voz, e o aluguel se renova sozinho.</p></aside>
+<h2 data-i="g12">Dependência não se mede no preço da assinatura</h2>
+<p data-i="g13">O conselho que deixo às empresas lusófonas é direto: trate a escolha do modelo como decisão de dependência, não de preço. Na prática, isso significa quatro movimentos. Primeiro, inventário: saber quais modelos sustentam quais processos, porque a maioria das empresas nem isso sabe. Segundo, avaliação na língua real de trabalho: testar o modelo com os seus textos, os seus clientes e os seus casos difíceis em português, não com demonstrações traduzidas. Terceiro, rota alternativa testada: pelo menos um segundo modelo, idealmente com uma opção europeia ou aberta, avaliado e pronto para os processos críticos. Quarto, cláusulas de saída: dados, históricos e configurações exportáveis, para que trocar de modelo seja um projeto, e não uma crise.</p>
+<p data-i="g14">Isto é governança aplicada, não nacionalismo de software. A ISO/IEC 42001:2023 pede gestão de riscos e de fornecedores dentro de um sistema de gestão de IA, o NIST AI RMF 1.0 trata a cadeia de fornecimento como parte do risco, e o Regulamento (UE) 2024/1689 impõe deveres a quem coloca sistemas no mercado europeu. Uma empresa que não sabe de que modelos depende não falha um teste de patriotismo: falha um teste básico de gestão de risco. E quando o modelo muda de comportamento a meio da noite, como os modelos mudam, é essa empresa que explica o estrago aos clientes, na língua dela.</p>
+<h2 data-i="g15">A minha previsão</h2>
+<p data-i="g16">A minha aposta: a conversa entre a Mistral e o governo português em torno da Amália não vai ficar isolada. Nos próximos anos, modelos na língua, dados da língua e capacidade de computação na região vão entrar nas pautas de governos e de conselhos de administração lusófonos como itens de estratégia, não de tecnologia. As empresas que tratarem o modelo como assinatura barata vão descobrir, na primeira mudança de preço, de termos ou de comportamento, que compraram dependência com desconto. As que construírem inventário, avaliação em português e rota alternativa vão negociar de igual para igual. A língua sempre foi poder. A novidade é que agora ela tem fornecedor, fatura e botão de desligar do outro lado do oceano.</p>
+<h2 data-i="g17">Fontes</h2>
+<ul><li data-i-html="g18">Cobertura de dezembro de 2026 das conversas entre a Mistral e o governo português sobre colaboração com a Amália, modelo de linguagem português, para alargar o acesso à IA nos países lusófonos (consultado a 27-12-2026).</li><li data-i-html="g19">Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024 (EU AI Act), https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado a 27-12-2026).</li><li data-i-html="g20">National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 27-12-2026).</li><li data-i-html="g21">ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado a 27-12-2026).</li></ul>
+<hr>
+<p data-i-html="g22"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> antes de discutir soberania, faça o inventário: quais modelos sustentam os processos da sua organização e o que acontece se um deles mudar amanhã? O AI Maturity Assessment ajuda a mapear esse nível de dependência e de governança: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+<p data-i="g23"><strong>Julio Esteves</strong></p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"g01": "Whoever controls the models that speak Portuguese controls the conversation", "cap": "Language stopped being a product detail: it became strategic infrastructure for those who speak Portuguese.", "igk": "Infographic", "igt": "Two ways of using models in Portuguese", "g02": "Your company speaks Portuguese with its customers and answers, without noticing, to models trained in another language, another culture and with other priorities. Every answer your agents give, every text they write and every decision they suggest passes through a linguistic infrastructure that you do not control, cannot audit from the inside and cannot replace from one day to the next. In December 2026, a conversation in Lisbon showed that governments have already grasped the size of this. The question is whether Lusophone companies will grasp it before the dependency becomes too expensive to undo.", "g03": "The December conversation in Lisbon", "g04": "In December 2026, Mistral, the biggest European name in language models, discussed with the Portuguese government a collaboration with Amália, the Portuguese language model, to widen access to AI in Lusophone countries. Read that sentence again, slowly. A European laboratory and a national government talking about a model in our language as one talks about energy, ports or defence. This is not product news. It is infrastructure news, and it marks the moment when language officially entered the list of a country's strategic assets.", "g05": "Meanwhile, the reality of companies is different. Most Brazilian and Portuguese companies today operate on models from North American laboratories, chosen by price, by fashion or because they came bundled with the fashionable tool. There was no strategic decision: there was adoption by omission. And omission, in infrastructure, is also a decision, except taken by someone else, in another country, with other interests. When the provider changes prices, terms or the very behaviour of the model, your company discovers that it rented its own voice and that the rental contract renews itself.", "g06": "Language became strategic infrastructure", "g07": "A language model is not a dictionary with answers. It carries vocabulary, cultural references, hierarchies of what counts as a good answer and limits on what can be said. When that model speaks Portuguese as a translation of thinking formed in another language, the whole conversation tilts: the examples come from outside, the implicit norms come from outside, and what is local becomes the exception that needs explaining. For customer support, that is friction. For education, for media and for public debate, that is opinion formation at scale, done by those who do not live the language they are shaping.", "g08": "That is why this article's title is not a metaphor. Whoever controls the models that speak Portuguese controls the conditions of the conversation in Portuguese: what the model knows about Brazil and about Portugal, which sources it treats as authority, which topics it avoids and with what confidence it answers about realities it never measured. No Lusophone government would accept its electricity grid being operated without its own rules from another continent. With the infrastructure of conversation, the acceptance has been almost total, and almost always unconscious.", "i1t": "Depending without a plan", "i1p": "A model chosen by price or fashion, with no inventory of where it is used. Nobody evaluated its behaviour in real Portuguese, with real customers. Switching providers would be a crisis, because data, histories and configurations do not leave the platform. When the model changes, the company finds out from the customer's complaint.", "i2t": "Choose with criteria", "i2p": "An inventory of models by process and continuous evaluation in the working language. An alternative route, European or open, tested and ready for critical processes. Exportable data and configurations by contract, so the switch is a project. The model choice is reviewed as a dependency decision, not as a subscription.", "g09": "260 million speakers are not a niche", "g10": "Portuguese is spoken by around 260 million people, and that number usually appears in speeches as pride. In the economics of models, it appears differently: as a consumer market. The large laboratories sell access, Lusophone companies pay the subscription, and the strategic value, the data, the training, the control of versions, stays where the model was born. Being 260 million consuming other people's models and almost nobody producing them is not a technical fatality. It is a position in the value chain, and positions in the value chain are chosen, or inherited by distraction.", "g11": "The collaboration discussed between Mistral and the Portuguese government around Amália matters exactly because it points to the other position: own capacity, even if built with partners. This is not about refusing foreign models, which are indispensable today, nor about pretending self-sufficiency. It is about having a tested route of one's own, the language's data treated as an asset and local people able to evaluate what models do with Portuguese. Sovereignty, here, is not a flag. It is negotiating power and a plan B.", "pq": "Whoever does not control the model that speaks their language rents their own voice, and the rent renews itself.", "g12": "Dependency is not measured by the subscription price", "g13": "The advice I leave to Lusophone companies is direct: treat model choice as a dependency decision, not a price decision. In practice, that means four moves. First, inventory: knowing which models support which processes, because most companies do not even know that. Second, evaluation in the real working language: testing the model with your texts, your customers and your hard cases in Portuguese, not with translated demos. Third, a tested alternative route: at least one second model, ideally with a European or open option, evaluated and ready for critical processes. Fourth, exit clauses: exportable data, histories and configurations, so that switching models is a project, not a crisis.", "g14": "This is applied governance, not software nationalism. ISO/IEC 42001:2023 asks for risk and supplier management inside an AI management system, the NIST AI RMF 1.0 treats the supply chain as part of the risk, and Regulation (EU) 2024/1689 imposes duties on those who place systems on the European market. A company that does not know which models it depends on does not fail a patriotism test: it fails a basic risk management test. And when the model changes behaviour overnight, as models do, it is that company that explains the damage to customers, in their language.", "g15": "My prediction", "g16": "My bet: the conversation between Mistral and the Portuguese government around Amália will not stay isolated. In the coming years, models in the language, data of the language and computing capacity in the region will enter the agendas of Lusophone governments and boards as strategy items, not technology items. Companies that treat the model as a cheap subscription will discover, at the first change of price, terms or behaviour, that they bought dependency at a discount. Those that build an inventory, evaluation in Portuguese and an alternative route will negotiate as equals. Language has always been power. The novelty is that it now has a provider, an invoice and an off switch on the other side of the ocean.", "g17": "Sources", "g18": "December 2026 coverage of the talks between Mistral and the Portuguese government on collaboration with Amália, the Portuguese language model, to widen access to AI in Lusophone countries (accessed 27-12-2026).", "g19": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 (EU AI Act), https://eur-lex.europa.eu/eli/reg/2024/1689/oj (accessed 27-12-2026).", "g20": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (accessed 27-12-2026).", "g21": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (accessed 27-12-2026).", "g22": "<strong>A free resource I share with my audience:</strong> before discussing sovereignty, make the inventory: which models support your organisation's processes and what happens if one of them changes tomorrow? The AI Maturity Assessment helps map that level of dependency and governance: <a href=\"/avaliacao/\">get the free assessment</a>.", "g23": "Julio Esteves", "pg_title": "Whoever controls the models that speak Portuguese controls the conversation | Julio Esteves", "nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal"}, "es": {"g01": "Quien controla los modelos que hablan portugués controla la conversación", "cap": "La lengua dejó de ser un detalle de producto: se volvió infraestructura estratégica para quien habla portugués.", "igk": "Infografía", "igt": "Dos formas de usar modelos en portugués", "g02": "Su empresa habla portugués con los clientes y rinde cuentas, sin percibirlo, a modelos entrenados en otra lengua, otra cultura y con otras prioridades. Cada respuesta que dan sus agentes, cada texto que escriben y cada decisión que sugieren pasa por una infraestructura lingüística que usted no controla, no audita por dentro y no puede sustituir de un día para otro. En diciembre de 2026, una conversación en Lisboa mostró que los gobiernos ya percibieron el tamaño de esto. La pregunta es si las empresas lusófonas lo percibirán antes de que la dependencia se vuelva demasiado cara de deshacer.", "g03": "La conversación de diciembre en Lisboa", "g04": "En diciembre de 2026, Mistral, el mayor nombre europeo en modelos de lenguaje, discutió con el gobierno portugués una colaboración con Amália, el modelo de lenguaje portugués, para ampliar el acceso a la IA en los países lusófonos. Lea la frase otra vez, despacio. Un laboratorio europeo y un gobierno nacional conversando sobre un modelo en nuestra lengua como quien conversa sobre energía, puertos o defensa. No es una noticia de producto. Es una noticia de infraestructura, y marca el momento en que la lengua entró oficialmente en la lista de los activos estratégicos de un país.", "g05": "Mientras tanto, la realidad de las empresas es otra. La generalidad de las empresas brasileñas y portuguesas opera hoy sobre modelos de laboratorios norteamericanos, elegidos por precio, por moda o porque venían integrados en la herramienta de moda. No hubo decisión estratégica: hubo adhesión por omisión. Y la omisión, en infraestructura, también es una decisión, solo que tomada por otra persona, en otro país, con otros intereses. Cuando el proveedor cambia precios, términos o el propio comportamiento del modelo, su empresa descubre que alquiló su propia voz y que el contrato de alquiler se renueva solo.", "g06": "La lengua se volvió infraestructura estratégica", "g07": "Un modelo de lenguaje no es un diccionario con respuestas. Carga vocabulario, referencias culturales, jerarquías de lo que es una buena respuesta y límites de lo que puede decirse. Cuando ese modelo habla portugués como traducción de un pensamiento formado en otra lengua, la conversación entera se inclina: los ejemplos vienen de fuera, las normas implícitas vienen de fuera, y lo local se vuelve la excepción que necesita ser explicada. Para la atención al cliente, eso es fricción. Para la educación, los medios y el debate público, eso es formación de opinión a escala, hecha por quien no vive la lengua que está formando.", "g08": "Por eso el título de este artículo no es metáfora. Quien controla los modelos que hablan portugués controla las condiciones de la conversación en portugués: lo que el modelo sabe sobre Brasil y sobre Portugal, qué fuentes trata como autoridad, qué temas evita y con qué confianza responde sobre realidades que nunca midió. Ningún gobierno lusófono aceptaría que su red eléctrica fuera operada sin reglas propias desde otro continente. Con la infraestructura de la conversación, la aceptación ha sido casi total, y casi siempre inconsciente.", "i1t": "Depender sin plan", "i1p": "Modelo elegido por precio o por moda, sin inventario de dónde se usa. Nadie evaluó su comportamiento en portugués real, con clientes reales. Cambiar de proveedor sería una crisis, porque los datos, historiales y configuraciones no salen de la plataforma. Cuando el modelo cambia, la empresa se entera por la reclamación del cliente.", "i2t": "Elegir con criterio", "i2p": "Inventario de modelos por proceso y evaluación continua en la lengua de trabajo. Una ruta alternativa, europea o abierta, probada y lista para los procesos críticos. Datos y configuraciones exportables por contrato, para que el cambio sea un proyecto. La elección del modelo se revisa como decisión de dependencia, no como suscripción.", "g09": "260 millones de hablantes no son un nicho", "g10": "El portugués es hablado por cerca de 260 millones de personas, y ese número suele aparecer en los discursos como orgullo. En la economía de los modelos, aparece de otro modo: como mercado de consumo. Los grandes laboratorios venden acceso, las empresas lusófonas pagan la suscripción, y el valor estratégico, los datos, el entrenamiento, el control de las versiones, queda donde nació el modelo. Ser 260 millones consumiendo modelos ajenos y casi nadie produciéndolos no es una fatalidad técnica. Es una posición en la cadena de valor, y las posiciones en la cadena de valor se eligen o se heredan por distracción.", "g11": "La colaboración discutida entre Mistral y el gobierno portugués en torno a Amália interesa exactamente porque apunta a la otra posición: capacidad propia, aunque construida con socios. No se trata de rechazar modelos extranjeros, que hoy son indispensables, ni de fingir autosuficiencia. Se trata de tener una ruta propia probada, los datos de la lengua tratados como activo y gente local capaz de evaluar lo que los modelos hacen con el portugués. Soberanía, aquí, no es bandera. Es poder de negociación y plan B.", "pq": "Quien no controla el modelo que habla su lengua alquila su propia voz, y el alquiler se renueva solo.", "g12": "La dependencia no se mide en el precio de la suscripción", "g13": "El consejo que dejo a las empresas lusófonas es directo: trate la elección del modelo como decisión de dependencia, no de precio. En la práctica, eso significa cuatro movimientos. Primero, inventario: saber qué modelos sustentan qué procesos, porque la mayoría de las empresas ni eso sabe. Segundo, evaluación en la lengua real de trabajo: probar el modelo con sus textos, sus clientes y sus casos difíciles en portugués, no con demostraciones traducidas. Tercero, ruta alternativa probada: al menos un segundo modelo, idealmente con una opción europea o abierta, evaluado y listo para los procesos críticos. Cuarto, cláusulas de salida: datos, historiales y configuraciones exportables, para que cambiar de modelo sea un proyecto, y no una crisis.", "g14": "Esto es gobernanza aplicada, no nacionalismo de software. La ISO/IEC 42001:2023 pide gestión de riesgos y de proveedores dentro de un sistema de gestión de IA, el NIST AI RMF 1.0 trata la cadena de suministro como parte del riesgo, y el Reglamento (UE) 2024/1689 impone deberes a quien coloca sistemas en el mercado europeo. Una empresa que no sabe de qué modelos depende no falla una prueba de patriotismo: falla una prueba básica de gestión de riesgo. Y cuando el modelo cambia de comportamiento a mitad de la noche, como los modelos cambian, es esa empresa la que explica el daño a los clientes, en su lengua.", "g15": "Mi predicción", "g16": "Mi apuesta: la conversación entre Mistral y el gobierno portugués en torno a Amália no quedará aislada. En los próximos años, los modelos en la lengua, los datos de la lengua y la capacidad de computación en la región entrarán en las agendas de gobiernos y consejos lusófonos como ítems de estrategia, no de tecnología. Las empresas que traten el modelo como suscripción barata descubrirán, en el primer cambio de precio, de términos o de comportamiento, que compraron dependencia con descuento. Las que construyan inventario, evaluación en portugués y ruta alternativa negociarán de igual a igual. La lengua siempre fue poder. La novedad es que ahora tiene proveedor, factura y botón de apagado al otro lado del océano.", "g17": "Fuentes", "g18": "Cobertura de diciembre de 2026 de las conversaciones entre Mistral y el gobierno portugués sobre colaboración con Amália, modelo de lenguaje portugués, para ampliar el acceso a la IA en los países lusófonos (consultado el 27-12-2026).", "g19": "Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024 (EU AI Act), https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado el 27-12-2026).", "g20": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado el 27-12-2026).", "g21": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado el 27-12-2026).", "g22": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> antes de discutir soberanía, haga el inventario: ¿qué modelos sustentan los procesos de su organización y qué ocurre si uno de ellos cambia mañana? El AI Maturity Assessment ayuda a mapear ese nivel de dependencia y de gobernanza: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "g23": "Julio Esteves", "pg_title": "Quien controla los modelos que hablan portugués controla la conversación | Julio Esteves", "nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
