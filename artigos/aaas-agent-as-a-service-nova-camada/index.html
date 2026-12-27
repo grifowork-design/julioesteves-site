@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AaaS: Agent as a Service, a camada que vem depois do SaaS | Julio Esteves</title>
+<meta name="description" content="Depois do SaaS vem o AaaS, Agent as a Service: em vez de software para a sua equipe operar, agentes que entregam o resultado. Muda a compra, o preço, a construção e a responsabilidade.">
+<link rel="canonical" href="https://julioesteves.com/artigos/aaas-agent-as-a-service-nova-camada/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta property="og:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta property="og:url" content="https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta name="twitter:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Se um agente de IA errar hoje, quem responde?",
+ "description": "Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.",
+ "image": [
+  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2026-12-24",
+ "dateModified": "2026-12-24",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Se um agente de IA errar hoje, quem responde?",
+   "item": "https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="g01">AaaS: Agent as a Service, a camada que vem depois do SaaS</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1200&h=675&auto=format&fit=crop" alt="Fotografia: mão robótica e mão humana, o agente que entrega o resultado" width="1200" height="675"><figcaption data-i="cap">A pergunta muda: sai o quanto a ferramenta ajuda, entra o que o agente entregou.</figcaption></figure>
+<div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm">26 de dezembro de 2026 · 6 min de leitura</div></div></div>
+<p class="lede" data-i="g02">Durante duas décadas, comprar tecnologia significou comprar ferramentas para as suas equipes trabalharem melhor. O SaaS organizou isso de forma brilhante: software na nuvem, assinatura mensal, atualização contínua. Mas repare no que o SaaS nunca eliminou: o trabalho de operar. Alguém abre a ferramenta, configura, alimenta, interpreta e executa, todos os dias. A camada que vem a seguir muda exatamente esse ponto. No AaaS, Agent as a Service, você não compra o software para a sua equipe operar. Você contrata um agente que executa o trabalho e entrega o resultado. É uma mudança de camada, não de fornecedor, e ela mexe na compra, no preço, na construção e na responsabilidade.</p>
+<h2 data-i="g03">Do software que você opera ao agente que entrega</h2>
+<p data-i="g04">A diferença parece sutil e é enorme. No modelo do software, o valor está na ferramenta e o resultado continua sendo problema seu: se a equipe não usar bem, o resultado não vem, e a assinatura continua sendo cobrada. No modelo do agente, o valor prometido é o resultado em si: a tarefa concluída, o processo executado, a entrega feita dentro das regras que você definiu. Você sai da posição de operador e entra na posição de quem define o mandato, supervisiona e recebe a entrega.</p>
+<p data-i="g05">Isso não significa que todo software vire agente, nem que deva virar. Há trabalho em que operar a ferramenta faz parte do julgamento humano e deve continuar assim. A minha leitura é outra: nas tarefas repetitivas, verificáveis e com critério claro de certo e errado, a pergunta que as empresas vão fazer muda. Sai o quanto esta ferramenta ajuda a minha equipe. Entra o que este agente entrega, com que qualidade, e quem responde quando ele falhar. E há um efeito prático imediato: a conversa deixa de ser sobre treinamento de ferramenta e passa a ser sobre desenho de mandato, critério de aceitação e supervisão, que são conversas de gestão, não de tecnologia.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i="igt">Três camadas, três relações com o trabalho</h3><div class="ig-flow"><div class="ig-step"><div class="n" data-i="s1n">1</div><b data-i="s1t">Ferramenta</b><span data-i="s1p">Você faz o trabalho. O software ajuda, registra e acelera partes dele.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n" data-i="s2n">2</div><b data-i="s2t">SaaS</b><span data-i="s2p">Você opera o trabalho. O software roda na nuvem e a sua equipe executa dentro dele.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n" data-i="s3n">3</div><b data-i="s3t">AaaS</b><span data-i="s3p">O agente executa o trabalho. Você define o mandato, supervisiona e responde pelo resultado.</span></div></div><p class="ig-note" data-i="ign">Cada camada desloca o esforço humano um degrau acima: de fazer, para operar, para supervisionar.</p></div>
+<h2 data-i="g06">O que muda na compra</h2>
+<p data-i="g07">Comprar software sempre foi, no fundo, comprar potencial: licenças, acessos, funcionalidades, a promessa de que a equipe vai transformar aquilo em resultado. Quem compra AaaS compra outra coisa: desempenho observável. A conversa de compra muda de lista de funcionalidades para critérios de entrega: o que conta como tarefa concluída, qual o padrão de qualidade, o que acontece quando o agente não consegue decidir, quanto da execução fica registrada para auditoria. Comprar agente sem definir esses critérios é como contratar alguém sem dizer o que se espera do trabalho dele.</p>
+<p data-i="g08">Muda também quem compra. Software era conversa da área de tecnologia com a área de negócio. Agente que entrega resultado é conversa de quem responde pelo resultado: o dono do processo passa para o centro da decisão, porque é ele quem vai supervisionar o agente e prestar contas pela entrega. Na prática, prevejo compras mais lentas no início, com mais perguntas de governança, e renovações muito mais rápidas quando o agente entrega bem: resultado demonstrado renova contrato melhor do que qualquer apresentação de funcionalidades.</p>
+<h2 data-i="g09">O que muda no preço: pagar por resultado</h2>
+<p data-i="g10">O preço do SaaS se consolidou na licença por usuário: paga-se pelo acesso, use-se muito ou pouco, entregue-se resultado ou não. É um modelo confortável para quem vende e frustrante para quem compra, porque o custo é certo e o resultado é uma esperança. No AaaS, a lógica que faz sentido é outra: pagar pela tarefa executada, pelo processo concluído, pelo resultado entregue e verificado. Não estou prometendo números nem dizendo que esse modelo já venceu. Estou dizendo onde o incentivo aponta: quando o cliente paga por resultado, o fornecedor é obrigado a se importar com o resultado, e essa é a conversa que faltava ao software.</p>
+<p data-i="g11">Há um risco nesse modelo que precisa ser dito em voz alta: pagar por resultado exige definir resultado com honestidade. Se a métrica for mal desenhada, o agente vai otimizar a métrica e não o seu negócio, com uma eficiência que nenhum humano teria. Volume de atividade não é resultado. Tarefa concluída dentro do padrão, com registro e sem retrabalho escondido, começa a se aproximar de resultado. Quem compra AaaS sem esse cuidado troca uma frustração conhecida, a licença que não entrega, por uma frustração nova e mais rápida.</p>
+<aside class="pullq"><p data-i="pq">No SaaS, você paga pelo acesso e torce pelo resultado. No AaaS, ou o preço segue o resultado, ou é só SaaS com outro nome.</p></aside>
+<h2 data-i="g12">O que muda na construção e na responsabilidade</h2>
+<p data-i="g13">Para quem constrói, a barra sobe. Um software que a equipe opera pode esconder suas fraquezas atrás do usuário humano, que compensa, corrige e improvisa. Um agente que entrega sozinho não tem esse amortecedor: ele precisa de mandato claro, limites explícitos, acesso mínimo ao que precisa, registro do que fez e um caminho de escalada para quando encontrar o que não sabe resolver. Construir agente é construir, ao mesmo tempo, o sistema de supervisão dele. Quem vender AaaS sem essa segunda metade estará vendendo autonomia sem governança, e o mercado vai cobrar isso no primeiro incidente. Na prática, isso significa testar o agente em ambiente controlado, medir a entrega contra o padrão combinado e só então ampliar o mandato, degrau a degrau, com evidência.</p>
+<p data-i="g14">E a responsabilidade não se terceiriza junto com a execução. Quando o agente de um fornecedor errar dentro da sua empresa, o fornecedor responde pelo produto, mas você responde pela decisão de delegar, pelo mandato que definiu e pela supervisão que fez ou deixou de fazer. É a mesma separação que vale para qualquer agente: aprova, supervisiona, interrompe, responde. O AaaS muda quem executa. Não muda quem, no fim, presta contas ao cliente, ao regulador e à própria consciência de gestão.</p>
+<h2 data-i="g15">A minha previsão</h2>
+<p data-i="g16">A minha aposta: o AaaS não mata o SaaS, ele se senta em cima dele. Os agentes vão operar o software que já existe, e uma parte crescente do que hoje se vende como licença por usuário será revendida como resultado entregue por agente. As empresas vão descobrir que têm menos paciência para ferramentas e mais apetite por entregas, e os fornecedores que entenderem isso primeiro vão trocar a conversa de funcionalidades pela conversa de desempenho, com preço acompanhando a entrega.</p>
+<p data-i="g17">Prevejo também uma correção de rota: depois da primeira onda de entusiasmo, haverá incidentes de agentes sem mandato claro, e o mercado vai separar quem vende agente governado de quem vende promessa. Quem compra vai aprender a perguntar por supervisão, registro e responsabilidade antes de perguntar por preço. É a minha aposta, feita com a convicção de quem acompanha essa camada se formando: a pergunta dos próximos anos não será qual software você usa. Será quais resultados você já delegou, e com que governança.</p>
+<hr>
+<p data-i="sig"><strong>Julio Esteves</strong></p>
+<p data-i-html="g18"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment mostra em que nível a sua organização está, incluindo se os seus processos já têm mandato e supervisão para delegar resultados a agentes, e qual é o próximo passo certo: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "g01": "AaaS: Agent as a Service, the layer that comes after SaaS", "cap": "The question changes: out goes how much the tool helps, in comes what the agent delivered.", "g02": "For two decades, buying technology meant buying tools for your teams to work better. SaaS organised that brilliantly: cloud software, a monthly subscription, continuous updates. But notice what SaaS never eliminated: the work of operating. Someone opens the tool, configures it, feeds it, interprets it and executes, every single day. The layer that comes next changes exactly that point. In AaaS, Agent as a Service, you do not buy software for your team to operate. You hire an agent that performs the work and delivers the result. It is a change of layer, not of vendor, and it touches purchasing, pricing, building and accountability.", "g03": "From software you operate to an agent that delivers", "g04": "The difference sounds subtle and it is enormous. In the software model, the value sits in the tool and the result remains your problem: if the team does not use it well, the result does not come, and the subscription is still charged. In the agent model, the promised value is the result itself: the completed task, the executed process, the delivery made within the rules you defined. You leave the position of operator and take the position of whoever defines the mandate, supervises and receives the delivery.", "g05": "That does not mean all software becomes an agent, nor that it should. There is work where operating the tool is part of human judgement and should stay that way. My reading is different: in repetitive, verifiable tasks with a clear criterion of right and wrong, the question companies will ask changes. Out goes how much this tool helps my team. In comes what this agent delivers, at what quality, and who answers when it fails. And there is an immediate practical effect: the conversation stops being about tool training and becomes about mandate design, acceptance criteria and supervision, which are management conversations, not technology ones.", "igk": "Infographic", "igt": "Three layers, three relationships with work", "s1n": "1", "s1t": "Tool", "s1p": "You do the work. The software helps, records and speeds up parts of it.", "s2n": "2", "s2t": "SaaS", "s2p": "You operate the work. The software runs in the cloud and your team executes inside it.", "s3n": "3", "s3t": "AaaS", "s3p": "The agent performs the work. You define the mandate, supervise and answer for the result.", "ign": "Each layer moves human effort one step up: from doing, to operating, to supervising.", "g06": "What changes in purchasing", "g07": "Buying software was always, deep down, buying potential: licences, access, features, the promise that the team would turn that into results. Whoever buys AaaS buys something else: observable performance. The buying conversation moves from feature lists to delivery criteria: what counts as a completed task, what the quality standard is, what happens when the agent cannot decide, how much of the execution is recorded for audit. Buying an agent without defining those criteria is like hiring someone without saying what you expect from their work.", "g08": "Who buys also changes. Software was a conversation between the technology area and the business area. An agent that delivers results is a conversation for whoever answers for the result: the process owner moves to the centre of the decision, because they are the one who will supervise the agent and account for the delivery. In practice, I predict slower purchases at first, with more governance questions, and much faster renewals when the agent delivers well: demonstrated results renew contracts better than any feature presentation.", "g09": "What changes in pricing: paying for results", "g10": "SaaS pricing consolidated around the per-user licence: you pay for access, whether you use it a lot or a little, whether it delivers results or not. It is a comfortable model for whoever sells and a frustrating one for whoever buys, because the cost is certain and the result is a hope. In AaaS, the logic that makes sense is different: paying for the executed task, the completed process, the result delivered and verified. I am not promising numbers, nor saying this model has already won. I am saying where the incentive points: when the customer pays for results, the vendor is forced to care about results, and that is the conversation software was missing.", "g11": "There is a risk in this model that needs to be said out loud: paying for results requires defining results honestly. If the metric is badly designed, the agent will optimise the metric and not your business, with an efficiency no human would have. Volume of activity is not a result. A task completed to standard, with a record and no hidden rework, starts to approach a result. Whoever buys AaaS without that care trades a known frustration, the licence that does not deliver, for a new and faster frustration.", "pq": "In SaaS, you pay for access and hope for the result. In AaaS, either the price follows the result, or it is just SaaS with another name.", "g12": "What changes in building and in accountability", "g13": "For builders, the bar rises. Software that a team operates can hide its weaknesses behind the human user, who compensates, corrects and improvises. An agent that delivers on its own has no such cushion: it needs a clear mandate, explicit limits, minimum access to what it needs, a record of what it did and an escalation path for when it meets what it cannot solve. Building an agent means building, at the same time, its supervision system. Whoever sells AaaS without that second half will be selling autonomy without governance, and the market will charge for it at the first incident. In practice, that means testing the agent in a controlled environment, measuring delivery against the agreed standard and only then widening the mandate, step by step, with evidence.", "g14": "And accountability is not outsourced together with execution. When a vendor's agent makes a mistake inside your company, the vendor answers for the product, but you answer for the decision to delegate, for the mandate you defined and for the supervision you did or failed to do. It is the same separation that holds for any agent: approves, supervises, interrupts, answers. AaaS changes who executes. It does not change who, in the end, accounts to the customer, the regulator and their own management conscience.", "g15": "My prediction", "g16": "My bet: AaaS does not kill SaaS, it sits on top of it. Agents will operate the software that already exists, and a growing share of what is sold today as a per-user licence will be resold as a result delivered by an agent. Companies will discover they have less patience for tools and more appetite for deliveries, and the vendors who understand this first will swap the feature conversation for the performance conversation, with pricing following delivery.", "g17": "I also predict a course correction: after the first wave of enthusiasm, there will be incidents involving agents with no clear mandate, and the market will separate whoever sells governed agents from whoever sells promises. Buyers will learn to ask about supervision, records and accountability before asking about price. It is my bet, made with the conviction of someone watching this layer take shape: the question of the coming years will not be which software you use. It will be which results you have already delegated, and with what governance.", "sig": "Julio Esteves", "g18": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment shows which level your organisation is at, including whether your processes already have the mandate and supervision to delegate results to agents, and what the right next step is: <a href=\"/avaliacao/\">get the free assessment</a>.", "pg_title": "AaaS: Agent as a Service, the layer that comes after SaaS | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "g01": "AaaS: Agent as a Service, la capa que viene después del SaaS", "cap": "La pregunta cambia: sale cuánto ayuda la herramienta, entra lo que el agente entregó.", "g02": "Durante dos décadas, comprar tecnología significó comprar herramientas para que tus equipos trabajaran mejor. El SaaS organizó eso de forma brillante: software en la nube, suscripción mensual, actualización continua. Pero fíjate en lo que el SaaS nunca eliminó: el trabajo de operar. Alguien abre la herramienta, la configura, la alimenta, la interpreta y ejecuta, todos los días. La capa que viene a continuación cambia exactamente ese punto. En el AaaS, Agent as a Service, no compras el software para que tu equipo lo opere. Contratas un agente que ejecuta el trabajo y entrega el resultado. Es un cambio de capa, no de proveedor, y toca la compra, el precio, la construcción y la responsabilidad.", "g03": "Del software que operas al agente que entrega", "g04": "La diferencia parece sutil y es enorme. En el modelo del software, el valor está en la herramienta y el resultado sigue siendo tu problema: si el equipo no la usa bien, el resultado no llega, y la suscripción se sigue cobrando. En el modelo del agente, el valor prometido es el resultado en sí: la tarea concluida, el proceso ejecutado, la entrega hecha dentro de las reglas que definiste. Sales de la posición de operador y entras en la posición de quien define el mandato, supervisa y recibe la entrega.", "g05": "Eso no significa que todo software se vuelva agente, ni que deba volverse. Hay trabajo en el que operar la herramienta forma parte del juicio humano y debe seguir así. Mi lectura es otra: en las tareas repetitivas, verificables y con criterio claro de acierto y error, la pregunta que harán las empresas cambia. Sale cuánto ayuda esta herramienta a mi equipo. Entra qué entrega este agente, con qué calidad, y quién responde cuando falle. Y hay un efecto práctico inmediato: la conversación deja de ser sobre formación en la herramienta y pasa a ser sobre diseño de mandato, criterio de aceptación y supervisión, que son conversaciones de gestión, no de tecnología.", "igk": "Infografía", "igt": "Tres capas, tres relaciones con el trabajo", "s1n": "1", "s1t": "Herramienta", "s1p": "Tú haces el trabajo. El software ayuda, registra y acelera partes de él.", "s2n": "2", "s2t": "SaaS", "s2p": "Tú operas el trabajo. El software corre en la nube y tu equipo ejecuta dentro de él.", "s3n": "3", "s3t": "AaaS", "s3p": "El agente ejecuta el trabajo. Tú defines el mandato, supervisas y respondes por el resultado.", "ign": "Cada capa desplaza el esfuerzo humano un escalón arriba: de hacer, a operar, a supervisar.", "g06": "Lo que cambia en la compra", "g07": "Comprar software siempre fue, en el fondo, comprar potencial: licencias, accesos, funcionalidades, la promesa de que el equipo convertiría eso en resultado. Quien compra AaaS compra otra cosa: desempeño observable. La conversación de compra pasa de la lista de funcionalidades a los criterios de entrega: qué cuenta como tarea concluida, cuál es el estándar de calidad, qué pasa cuando el agente no consigue decidir, cuánto de la ejecución queda registrado para auditoría. Comprar un agente sin definir esos criterios es como contratar a alguien sin decir qué se espera de su trabajo.", "g08": "También cambia quién compra. El software era conversación del área de tecnología con el área de negocio. Un agente que entrega resultados es conversación de quien responde por el resultado: el dueño del proceso pasa al centro de la decisión, porque es él quien supervisará al agente y rendirá cuentas por la entrega. En la práctica, predigo compras más lentas al principio, con más preguntas de gobernanza, y renovaciones mucho más rápidas cuando el agente entrega bien: el resultado demostrado renueva contratos mejor que cualquier presentación de funcionalidades.", "g09": "Lo que cambia en el precio: pagar por resultado", "g10": "El precio del SaaS se consolidó en la licencia por usuario: se paga por el acceso, se use mucho o poco, se entregue resultado o no. Es un modelo cómodo para quien vende y frustrante para quien compra, porque el costo es cierto y el resultado es una esperanza. En el AaaS, la lógica que tiene sentido es otra: pagar por la tarea ejecutada, por el proceso concluido, por el resultado entregado y verificado. No estoy prometiendo números ni diciendo que este modelo ya ganó. Estoy diciendo hacia dónde apunta el incentivo: cuando el cliente paga por resultado, el proveedor se ve obligado a importarle el resultado, y esa es la conversación que le faltaba al software.", "g11": "Hay un riesgo en este modelo que hay que decir en voz alta: pagar por resultado exige definir resultado con honestidad. Si la métrica está mal diseñada, el agente optimizará la métrica y no tu negocio, con una eficiencia que ningún humano tendría. Volumen de actividad no es resultado. Tarea concluida dentro del estándar, con registro y sin retrabajo escondido, empieza a acercarse a resultado. Quien compra AaaS sin ese cuidado cambia una frustración conocida, la licencia que no entrega, por una frustración nueva y más rápida.", "pq": "En el SaaS, pagas por el acceso y esperas el resultado. En el AaaS, o el precio sigue al resultado, o es solo SaaS con otro nombre.", "g12": "Lo que cambia en la construcción y en la responsabilidad", "g13": "Para quien construye, el listón sube. Un software que el equipo opera puede esconder sus debilidades detrás del usuario humano, que compensa, corrige e improvisa. Un agente que entrega solo no tiene ese amortiguador: necesita mandato claro, límites explícitos, acceso mínimo a lo que necesita, registro de lo que hizo y un camino de escalado para cuando encuentre lo que no sabe resolver. Construir un agente es construir, al mismo tiempo, su sistema de supervisión. Quien venda AaaS sin esa segunda mitad estará vendiendo autonomía sin gobernanza, y el mercado lo cobrará en el primer incidente. En la práctica, eso significa probar al agente en un entorno controlado, medir la entrega contra el estándar acordado y solo entonces ampliar el mandato, escalón a escalón, con evidencia.", "g14": "Y la responsabilidad no se externaliza junto con la ejecución. Cuando el agente de un proveedor se equivoca dentro de tu empresa, el proveedor responde por el producto, pero tú respondes por la decisión de delegar, por el mandato que definiste y por la supervisión que hiciste o dejaste de hacer. Es la misma separación que vale para cualquier agente: aprueba, supervisa, interrumpe, responde. El AaaS cambia quién ejecuta. No cambia quién, al final, rinde cuentas al cliente, al regulador y a su propia conciencia de gestión.", "g15": "Mi predicción", "g16": "Mi apuesta: el AaaS no mata al SaaS, se sienta encima de él. Los agentes operarán el software que ya existe, y una parte creciente de lo que hoy se vende como licencia por usuario será revendida como resultado entregado por un agente. Las empresas descubrirán que tienen menos paciencia para herramientas y más apetito por entregas, y los proveedores que lo entiendan primero cambiarán la conversación de funcionalidades por la conversación de desempeño, con el precio acompañando la entrega.", "g17": "También predigo una corrección de ruta: después de la primera ola de entusiasmo, habrá incidentes de agentes sin mandato claro, y el mercado separará a quien vende agente gobernado de quien vende promesa. Quien compra aprenderá a preguntar por supervisión, registro y responsabilidad antes de preguntar por precio. Es mi apuesta, hecha con la convicción de quien acompaña cómo se forma esta capa: la pregunta de los próximos años no será qué software usas. Será qué resultados ya delegaste, y con qué gobernanza.", "sig": "Julio Esteves", "g18": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment muestra en qué nivel está tu organización, incluido si tus procesos ya tienen mandato y supervisión para delegar resultados a agentes, y cuál es el próximo paso correcto: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "pg_title": "AaaS: Agent as a Service, la capa que viene después del SaaS | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
+
+</body>
+</html>

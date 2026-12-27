@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autonomia não é um botão: os graus que separam um assistente de um risco | Julio Esteves</title>
+<meta name="description" content="Autonomia de agentes de IA não se liga e desliga: ela sobe e desce por graus, com supervisão proporcional a cada um. Conheça a escada dos quatro graus e como subir com evidência, não com entusiasmo.">
+<link rel="canonical" href="https://julioesteves.com/artigos/graus-de-autonomia-agentes-supervisao/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta property="og:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta property="og:url" content="https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta name="twitter:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Se um agente de IA errar hoje, quem responde?",
+ "description": "Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.",
+ "image": [
+  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2026-12-24",
+ "dateModified": "2026-12-24",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Se um agente de IA errar hoje, quem responde?",
+   "item": "https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="g01">Autonomia não é um botão: os graus que separam um assistente de um risco</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?q=80&w=1200&h=675&auto=format&fit=crop" alt="Fotografia: robô branco, tecnologia e automação" width="1200" height="675"><figcaption data-i="cap">Entre o assistente que só sugere e o agente que decide sozinho existe uma escada. O risco mora em pular degraus.</figcaption></figure>
+<div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm">26 de dezembro de 2026 · 7 min de leitura</div></div></div>
+<p class="lede" data-i="g02">Toda semana alguém me mostra um agente novo e diz a mesma frase: agora ele trabalha sozinho. Eu pergunto sempre a mesma coisa: sozinho em quê, exatamente? Ele sugere ou executa? Pede aprovação ou só reporta? Pode gastar, apagar, enviar? A conversa costuma travar aí, porque a empresa tratou autonomia como um botão, ligado ou desligado, quando ela é uma escada. E quem pula degraus em uma escada não chega mais rápido ao topo: cai.</p>
+<h2 data-i="g03">O erro de linguagem que custa caro</h2>
+<p data-i="g04">Quando dizemos que um agente é autônomo, sem especificar o grau, estamos escondendo a decisão mais importante do projeto. Um assistente que resume documentos e propõe respostas vive em um mundo de risco completamente diferente do agente que envia essas respostas, altera registros e dispara pagamentos. Os dois são chamados de agentes, os dois usam modelos parecidos, mas um erra em rascunho e o outro erra em fato consumado. Tratar os dois com a mesma palavra, e com a mesma supervisão, é o erro de linguagem que depois aparece como incidente.</p>
+<p data-i="g05">A minha posição é simples: autonomia não se concede, se constrói por graus, e cada grau precisa ser conquistado com evidência. Não é burocracia. É a diferença entre escalar uma capacidade e escalar uma exposição. Empresas que entendem isso dão mais autonomia aos seus agentes, e não menos, porque sabem exatamente onde cada um está na escada e o que ele já provou que consegue fazer sem causar dano.</p>
+<h2 data-i="g06">A escada: quatro graus de autonomia</h2>
+<p data-i="g07">Na prática, quatro graus cobrem quase tudo o que vejo nas empresas. O que muda de um para outro não é a inteligência do agente: é quem decide, quando a supervisão acontece e o que está em jogo quando algo sai errado.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i="igt">A escada da autonomia: quatro graus, quatro supervisões</h3><div class="ig-levels"><div class="lv"><div class="ln">1</div><div><b data-i="s1t">Grau 1: Sugere</b><p data-i="s1p">O agente analisa, resume e propõe. Quem decide e quem executa é uma pessoa.</p></div><span class="act" data-i="ac1">Supervisão antes de agir</span></div><div class="lv"><div class="ln">2</div><div><b data-i="s2t">Grau 2: Executa com aprovação</b><p data-i="s2p">O agente prepara tudo e espera o ok humano em cada ação sensível antes de executar.</p></div><span class="act" data-i="ac2">Supervisão no ato</span></div><div class="lv"><div class="ln">3</div><div><b data-i="s3t">Grau 3: Executa e reporta</b><p data-i="s3p">O agente executa dentro de um perímetro estreito e registra tudo. A revisão é posterior, por amostragem ou por exceção.</p></div><span class="act" data-i="ac3">Supervisão depois, por exceção</span></div><div class="lv"><div class="ln">4</div><div><b data-i="s4t">Grau 4: Autonomia dentro de mandato</b><p data-i="s4p">O agente age sozinho dentro de um mandato escrito, com limites de escopo, de valor e de prazo, auditado de forma contínua.</p></div><span class="act" data-i="ac4">Supervisão contínua do mandato</span></div></div><p class="ig-note" data-i="ign">Subir de grau não é promoção automática: é uma decisão nova, tomada com evidência do grau anterior.</p></div>
+<p data-i="g08">Repare que a escada não descreve tecnologia, descreve confiança organizada. No grau 1, a confiança é zero e a supervisão é total, porque ainda não sabemos como o agente se comporta naquela tarefa. No grau 4, a confiança é alta, mas ela não é um sentimento: é um mandato escrito, com fronteiras explícitas e auditoria permanente. O problema nunca é estar no grau 1. O problema é estar no grau 4 sem ter passado pelos outros, ou pior, sem saber em que grau se está.</p>
+<aside class="pullq"><p data-i="pq">Autonomia não se concede em uma reunião. Ela se constrói degrau a degrau, e cada degrau se paga com evidência.</p></aside>
+<h2 data-i="g09">Supervisão proporcional: nem tudo merece o mesmo olhar</h2>
+<p data-i="g10">O erro simétrico ao excesso de autonomia é o excesso de supervisão uniforme. Já vi equipes aprovando manualmente cada resumo interno de documento, como se um resumo errado tivesse o mesmo peso de um pagamento errado. O resultado é previsível: a supervisão vira carimbo, ninguém lê de verdade, e o ponto de aprovação que deveria proteger a ação crítica se perde no meio de dezenas de aprovações irrelevantes. Supervisão que tenta olhar tudo acaba não olhando nada.</p>
+<p data-i="g11">Supervisão proporcional significa concentrar o olhar humano onde o erro custa caro: ações irreversíveis, ações com impacto externo, ações que movem dinheiro, dados sensíveis ou a reputação da empresa. O resto deve fluir com registro e revisão inteligente. É essa proporcionalidade que os referenciais de governança pedem quando falam em supervisão humana efetiva: não um humano decorativo no processo, e sim um humano capaz de compreender, intervir e interromper onde isso realmente importa.</p>
+<h2 data-i="g12">Como subir de grau: com evidência, não com entusiasmo</h2>
+<p data-i="g13">Subir um agente de grau é uma decisão de gestão, e ela deveria ter critérios escritos antes de o agente entrar em operação. Os que eu defendo são quatro:</p>
+<ul><li data-i-html="g14"><strong>Histórico limpo na tarefa:</strong> o agente executou o grau atual repetidas vezes, com registro completo, sem incidentes relevantes e sem desvios escondidos.</li><li data-i-html="g15"><strong>Registro que permite auditoria:</strong> cada ação pode ser reconstruída depois, o que ele leu, o que decidiu, o que executou e com qual autorização.</li><li data-i-html="g16"><strong>Testes com casos difíceis:</strong> a equipe já tentou fazer o agente errar, com instruções contraditórias, dados incompletos e conteúdo de terceiros, e sabe onde ele cede.</li><li data-i-html="g17"><strong>Plano de descida:</strong> existe um procedimento claro para devolver o agente ao grau anterior, ou desligá-lo, no primeiro incidente sério.</li></ul>
+<p data-i="g18">E descer de grau não é punição nem fracasso: é o sistema funcionando. Um agente que volta um degrau depois de um incidente preserva a confiança da organização inteira na automação. Um agente que continua no mesmo grau depois de errar feio destrói essa confiança, e o próximo projeto de IA da empresa vai pagar a conta.</p>
+<h2 data-i="g19">O grau errado, nos dois sentidos</h2>
+<p data-i="g20">Há empresas presas no grau 1 para tudo, aprovando manualmente tarefas triviais, e colhendo da IA uma fração do valor possível. E há empresas que ligam agentes direto no grau 4, sem mandato escrito, sem limites e sem auditoria, e colhem incidentes que poderiam ter sido evitados com uma tarde de desenho. Os dois erros nascem da mesma causa: ninguém parou para desenhar a escada. O Regulamento (UE) 2024/1689, o EU AI Act, exige supervisão humana nos sistemas de risco elevado, e o NIST AI RMF 1.0 organiza a gestão desse risco em funções claras de governança. Nenhum dos dois pede medo de agentes. Os dois pedem exatamente isto: proporcionalidade entre autonomia e controle.</p>
+<h2 data-i="g21">A minha previsão</h2>
+<p data-i="g22">A minha aposta é que, nos próximos dois a três anos, a conversa sobre agentes vai mudar de vocabulário: ninguém sério vai perguntar se um agente é autônomo, e sim em que grau ele opera, com qual mandato e com qual evidência. Prevejo que os graus de autonomia vão virar linguagem padrão de compra, de auditoria e de seguro, porque são a única forma honesta de comparar o que dois agentes realmente podem fazer. Quem desenhar a escada agora vai dar autonomia de verdade aos seus agentes. Quem continuar tratando autonomia como botão vai continuar oscilando entre o carimbo inútil e o incidente evitável. A escada não é o freio da automação. Ela é o que permite subir.</p>
+<h2 data-i="g23">Fontes</h2>
+<ul><li data-i="g24">Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024 (EU AI Act), em especial o artigo 14.º, supervisão humana, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado a 26-12-2026).</li><li data-i-html="g25">National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 26-12-2026).</li></ul>
+<hr>
+<p data-i-html="g26"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment mostra em que nível a sua organização está, incluindo em que grau de autonomia os seus agentes operam hoje, e qual é o próximo passo certo: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+<p data-i="sig"><strong>Julio Esteves</strong></p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "g01": "Autonomy is not a switch: the degrees that separate an assistant from a risk", "cap": "Between the assistant that only suggests and the agent that decides alone there is a ladder. The risk lives in skipping steps.", "g02": "Every week someone shows me a new agent and says the same sentence: now it works on its own. I always ask the same thing: on its own at what, exactly? Does it suggest or execute? Does it ask for approval or only report? Can it spend, delete, send? The conversation usually stalls there, because the company treated autonomy as a switch, on or off, when it is a ladder. And whoever skips steps on a ladder does not reach the top faster: they fall.", "g03": "The language mistake that costs dearly", "g04": "When we say an agent is autonomous, without specifying the degree, we are hiding the most important decision of the project. An assistant that summarises documents and proposes replies lives in a completely different world of risk from the agent that sends those replies, alters records and triggers payments. Both are called agents, both use similar models, but one makes mistakes in draft and the other makes mistakes as done facts. Treating both with the same word, and the same supervision, is the language mistake that later shows up as an incident.", "g05": "My position is simple: autonomy is not granted, it is built degree by degree, and each degree must be earned with evidence. This is not bureaucracy. It is the difference between scaling a capability and scaling an exposure. Companies that understand this give their agents more autonomy, not less, because they know exactly where each one stands on the ladder and what it has already proved it can do without causing harm.", "g06": "The ladder: four degrees of autonomy", "g07": "In practice, four degrees cover almost everything I see in companies. What changes from one to the next is not the agent's intelligence: it is who decides, when supervision happens and what is at stake when something goes wrong.", "igk": "Infographic", "igt": "The autonomy ladder: four degrees, four kinds of supervision", "s1t": "Degree 1: Suggests", "s1p": "The agent analyses, summarises and proposes. A person decides and a person executes.", "ac1": "Supervision before acting", "s2t": "Degree 2: Executes with approval", "s2p": "The agent prepares everything and waits for a human ok on each sensitive action before executing.", "ac2": "Supervision in the act", "s3t": "Degree 3: Executes and reports", "s3p": "The agent executes within a narrow perimeter and logs everything. Review is later, by sampling or by exception.", "ac3": "Supervision afterwards, by exception", "s4t": "Degree 4: Autonomy within a mandate", "s4p": "The agent acts alone within a written mandate, with limits of scope, value and time, audited continuously.", "ac4": "Continuous supervision of the mandate", "ign": "Moving up a degree is not an automatic promotion: it is a new decision, taken with evidence from the previous degree.", "g08": "Notice that the ladder does not describe technology, it describes organised trust. At degree 1, trust is zero and supervision is total, because we do not yet know how the agent behaves at that task. At degree 4, trust is high, but it is not a feeling: it is a written mandate, with explicit boundaries and permanent auditing. The problem is never being at degree 1. The problem is being at degree 4 without having passed through the others, or worse, without knowing which degree you are at.", "pq": "Autonomy is not granted in a meeting. It is built step by step, and each step is paid for with evidence.", "g09": "Proportional supervision: not everything deserves the same look", "g10": "The symmetrical mistake to excess autonomy is excess uniform supervision. I have seen teams manually approving every internal document summary, as if a wrong summary carried the same weight as a wrong payment. The result is predictable: supervision becomes a rubber stamp, nobody really reads, and the approval point that should protect the critical action gets lost among dozens of irrelevant approvals. Supervision that tries to look at everything ends up looking at nothing.", "g11": "Proportional supervision means concentrating the human look where mistakes cost dearly: irreversible actions, actions with external impact, actions that move money, sensitive data or the company's reputation. The rest should flow with logging and intelligent review. This proportionality is what governance frameworks ask for when they speak of effective human oversight: not a decorative human in the process, but a human able to understand, intervene and interrupt where it really matters.", "g12": "How to move up a degree: with evidence, not enthusiasm", "g13": "Moving an agent up a degree is a management decision, and it should have written criteria before the agent goes into operation. The ones I defend are four:", "g14": "<strong>A clean track record at the task:</strong> the agent performed at the current degree repeatedly, with a complete log, no relevant incidents and no hidden deviations.", "g15": "<strong>A log that allows auditing:</strong> each action can be reconstructed afterwards, what it read, what it decided, what it executed and under which authorisation.", "g16": "<strong>Tests with hard cases:</strong> the team has already tried to make the agent fail, with contradictory instructions, incomplete data and third-party content, and knows where it gives in.", "g17": "<strong>A step-down plan:</strong> there is a clear procedure to return the agent to the previous degree, or switch it off, at the first serious incident.", "g18": "And stepping down a degree is not punishment or failure: it is the system working. An agent that moves back one step after an incident preserves the whole organisation's trust in automation. An agent that stays at the same degree after failing badly destroys that trust, and the company's next AI project will pay the bill.", "g19": "The wrong degree, in both directions", "g20": "Some companies are stuck at degree 1 for everything, manually approving trivial tasks, and harvesting a fraction of the possible value from AI. Others switch agents straight on at degree 4, with no written mandate, no limits and no auditing, and harvest incidents that could have been avoided with one afternoon of design. Both mistakes are born from the same cause: nobody stopped to design the ladder. Regulation (EU) 2024/1689, the EU AI Act, requires human oversight for high-risk systems, and the NIST AI RMF 1.0 organises the management of that risk into clear governance functions. Neither asks for fear of agents. Both ask for exactly this: proportionality between autonomy and control.", "g21": "My prediction", "g22": "My bet is that, over the next two to three years, the conversation about agents will change vocabulary: nobody serious will ask whether an agent is autonomous, but at which degree it operates, under which mandate and with which evidence. I predict that degrees of autonomy will become standard language in purchasing, auditing and insurance, because they are the only honest way to compare what two agents can really do. Whoever designs the ladder now will give their agents real autonomy. Whoever keeps treating autonomy as a switch will keep oscillating between the useless rubber stamp and the avoidable incident. The ladder is not the brake on automation. It is what makes climbing possible.", "g23": "Sources", "g24": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 (EU AI Act), in particular Article 14, human oversight, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (accessed 26-12-2026).", "g25": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (accessed 26-12-2026).", "g26": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment shows which level your organisation is at, including at which degree of autonomy your agents operate today, and what the right next step is: <a href=\"/avaliacao/\">get the free assessment</a>.", "sig": "Julio Esteves", "pg_title": "Autonomy is not a switch: the degrees that separate an assistant from a risk | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "g01": "La autonomía no es un botón: los grados que separan a un asistente de un riesgo", "cap": "Entre el asistente que solo sugiere y el agente que decide solo hay una escalera. El riesgo está en saltarse peldaños.", "g02": "Cada semana alguien me muestra un agente nuevo y dice la misma frase: ahora trabaja solo. Yo pregunto siempre lo mismo: ¿solo en qué, exactamente? ¿Sugiere o ejecuta? ¿Pide aprobación o solo informa? ¿Puede gastar, borrar, enviar? La conversación suele trabarse ahí, porque la empresa trató la autonomía como un botón, encendido o apagado, cuando es una escalera. Y quien se salta peldaños en una escalera no llega más rápido arriba: se cae.", "g03": "El error de lenguaje que sale caro", "g04": "Cuando decimos que un agente es autónomo, sin especificar el grado, estamos escondiendo la decisión más importante del proyecto. Un asistente que resume documentos y propone respuestas vive en un mundo de riesgo completamente distinto del agente que envía esas respuestas, altera registros y dispara pagos. Los dos se llaman agentes, los dos usan modelos parecidos, pero uno se equivoca en borrador y el otro se equivoca en hecho consumado. Tratar a los dos con la misma palabra, y con la misma supervisión, es el error de lenguaje que después aparece como incidente.", "g05": "Mi posición es simple: la autonomía no se concede, se construye por grados, y cada grado tiene que conquistarse con evidencia. No es burocracia. Es la diferencia entre escalar una capacidad y escalar una exposición. Las empresas que entienden esto dan más autonomía a sus agentes, y no menos, porque saben exactamente dónde está cada uno en la escalera y qué ya demostró que puede hacer sin causar daño.", "g06": "La escalera: cuatro grados de autonomía", "g07": "En la práctica, cuatro grados cubren casi todo lo que veo en las empresas. Lo que cambia de uno a otro no es la inteligencia del agente: es quién decide, cuándo ocurre la supervisión y qué está en juego cuando algo sale mal.", "igk": "Infografía", "igt": "La escalera de la autonomía: cuatro grados, cuatro supervisiones", "s1t": "Grado 1: Sugiere", "s1p": "El agente analiza, resume y propone. Quien decide y quien ejecuta es una persona.", "ac1": "Supervisión antes de actuar", "s2t": "Grado 2: Ejecuta con aprobación", "s2p": "El agente lo prepara todo y espera el ok humano en cada acción sensible antes de ejecutar.", "ac2": "Supervisión en el acto", "s3t": "Grado 3: Ejecuta e informa", "s3p": "El agente ejecuta dentro de un perímetro estrecho y lo registra todo. La revisión es posterior, por muestreo o por excepción.", "ac3": "Supervisión después, por excepción", "s4t": "Grado 4: Autonomía dentro de un mandato", "s4p": "El agente actúa solo dentro de un mandato escrito, con límites de alcance, de valor y de plazo, auditado de forma continua.", "ac4": "Supervisión continua del mandato", "ign": "Subir de grado no es un ascenso automático: es una decisión nueva, tomada con evidencia del grado anterior.", "g08": "Fíjate en que la escalera no describe tecnología, describe confianza organizada. En el grado 1, la confianza es cero y la supervisión es total, porque aún no sabemos cómo se comporta el agente en esa tarea. En el grado 4, la confianza es alta, pero no es un sentimiento: es un mandato escrito, con fronteras explícitas y auditoría permanente. El problema nunca es estar en el grado 1. El problema es estar en el grado 4 sin haber pasado por los demás, o peor, sin saber en qué grado se está.", "pq": "La autonomía no se concede en una reunión. Se construye peldaño a peldaño, y cada peldaño se paga con evidencia.", "g09": "Supervisión proporcional: no todo merece la misma mirada", "g10": "El error simétrico al exceso de autonomía es el exceso de supervisión uniforme. He visto equipos aprobando manualmente cada resumen interno de documento, como si un resumen equivocado pesara lo mismo que un pago equivocado. El resultado es previsible: la supervisión se convierte en un sello automático, nadie lee de verdad, y el punto de aprobación que debería proteger la acción crítica se pierde entre decenas de aprobaciones irrelevantes. La supervisión que intenta mirarlo todo termina no mirando nada.", "g11": "Supervisión proporcional significa concentrar la mirada humana donde el error sale caro: acciones irreversibles, acciones con impacto externo, acciones que mueven dinero, datos sensibles o la reputación de la empresa. El resto debe fluir con registro y revisión inteligente. Es esa proporcionalidad la que piden los marcos de gobernanza cuando hablan de supervisión humana efectiva: no un humano decorativo en el proceso, sino un humano capaz de comprender, intervenir e interrumpir donde realmente importa.", "g12": "Cómo subir de grado: con evidencia, no con entusiasmo", "g13": "Subir a un agente de grado es una decisión de gestión, y debería tener criterios escritos antes de que el agente entre en operación. Los que yo defiendo son cuatro:", "g14": "<strong>Historial limpio en la tarea:</strong> el agente ejecutó el grado actual repetidas veces, con registro completo, sin incidentes relevantes y sin desvíos escondidos.", "g15": "<strong>Registro que permite auditoría:</strong> cada acción puede reconstruirse después, qué leyó, qué decidió, qué ejecutó y con qué autorización.", "g16": "<strong>Pruebas con casos difíciles:</strong> el equipo ya intentó hacer fallar al agente, con instrucciones contradictorias, datos incompletos y contenido de terceros, y sabe dónde cede.", "g17": "<strong>Plan de bajada:</strong> existe un procedimiento claro para devolver al agente al grado anterior, o apagarlo, ante el primer incidente serio.", "g18": "Y bajar de grado no es castigo ni fracaso: es el sistema funcionando. Un agente que retrocede un peldaño después de un incidente preserva la confianza de toda la organización en la automatización. Un agente que sigue en el mismo grado después de fallar feo destruye esa confianza, y el próximo proyecto de IA de la empresa pagará la cuenta.", "g19": "El grado equivocado, en los dos sentidos", "g20": "Hay empresas atrapadas en el grado 1 para todo, aprobando manualmente tareas triviales, y cosechando de la IA una fracción del valor posible. Y hay empresas que encienden agentes directamente en el grado 4, sin mandato escrito, sin límites y sin auditoría, y cosechan incidentes que podrían haberse evitado con una tarde de diseño. Los dos errores nacen de la misma causa: nadie se detuvo a diseñar la escalera. El Reglamento (UE) 2024/1689, el EU AI Act, exige supervisión humana en los sistemas de alto riesgo, y el NIST AI RMF 1.0 organiza la gestión de ese riesgo en funciones claras de gobernanza. Ninguno de los dos pide miedo a los agentes. Los dos piden exactamente esto: proporcionalidad entre autonomía y control.", "g21": "Mi predicción", "g22": "Mi apuesta es que, en los próximos dos a tres años, la conversación sobre agentes cambiará de vocabulario: nadie serio preguntará si un agente es autónomo, sino en qué grado opera, con qué mandato y con qué evidencia. Preveo que los grados de autonomía se convertirán en lenguaje estándar de compra, de auditoría y de seguros, porque son la única forma honesta de comparar lo que dos agentes realmente pueden hacer. Quien diseñe la escalera ahora dará autonomía de verdad a sus agentes. Quien siga tratando la autonomía como un botón seguirá oscilando entre el sello inútil y el incidente evitable. La escalera no es el freno de la automatización. Es lo que permite subir.", "g23": "Fuentes", "g24": "Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024 (EU AI Act), en especial el artículo 14, supervisión humana, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado el 26-12-2026).", "g25": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado el 26-12-2026).", "g26": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment muestra en qué nivel está tu organización, incluido en qué grado de autonomía operan hoy tus agentes, y cuál es el próximo paso correcto: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "sig": "Julio Esteves", "pg_title": "La autonomía no es un botón: los grados que separan a un asistente de un riesgo | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
+</body>
+</html>

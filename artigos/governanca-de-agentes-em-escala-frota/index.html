@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Você não governa um agente. Governa uma frota. | Julio Esteves</title>
+<meta name="description" content="Um agente sozinho é um projeto. Dezenas de agentes espalhados pela empresa são uma frota, e frota se governa com inventário vivo, identidade, permissões mínimas, registo, ciclo de vida e botão de paragem.">
+<link rel="canonical" href="https://julioesteves.com/artigos/governanca-de-agentes-em-escala-frota/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta property="og:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta property="og:url" content="https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta name="twitter:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Se um agente de IA errar hoje, quem responde?",
+ "description": "Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.",
+ "image": [
+  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2026-12-24",
+ "dateModified": "2026-12-24",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Se um agente de IA errar hoje, quem responde?",
+   "item": "https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="g01">Você não governa um agente. Governa uma frota.</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&h=675&auto=format&fit=crop" alt="Fotografia: rede global de ligações luminosas, uma frota ligada em escala" width="1200" height="675"><figcaption data-i="cap">Um agente sozinho cabe numa conversa. Uma frota precisa de um sistema operacional de governança.</figcaption></figure>
+<div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm">26 de dezembro de 2026 · 8 min de leitura</div></div></div>
+<p class="lede" data-i="g02">Quando uma empresa tem um agente de IA, ela tem um projeto. Quando tem dezenas deles, espalhados por áreas, fornecedores e plataformas, ela tem outra coisa: uma frota. E frota não se governa com boa intenção, nem com uma política bonita guardada numa pasta. Governa-se com inventário vivo, identidade por agente, permissões mínimas, registo e auditoria, ciclo de vida claro e um botão de paragem que funciona de verdade. É esse sistema operacional, e não mais um documento, que separa a empresa que escala agentes da empresa que apenas acumula agentes.</p>
+<h2 data-i="g03">Um agente é um projeto. Uma frota é uma operação.</h2>
+<p data-i="g04">O primeiro agente de uma empresa nasce quase sempre bem comportado. Tem um dono entusiasmado, um problema concreto, um perímetro pequeno e muita atenção em volta. Nesse estágio, a governança parece fácil, porque ela é feita de pessoas atentas, não de sistema. O problema é que esse estágio dura pouco. O segundo agente chega por outra área, o terceiro por outro fornecedor, e quando a empresa percebe, há agentes atendendo clientes, lendo documentos, atualizando sistemas e preparando decisões, cada um nascido num contexto diferente, com regras diferentes e níveis de cuidado muito diferentes.</p>
+<p data-i="g05">É aqui que a pergunta muda. Deixa de ser &quot;este agente é seguro?&quot; e passa a ser &quot;sabemos, hoje, quantos agentes estão operando, com que acessos, sobre que dados e sob responsabilidade de quem?&quot;. Num artigo anterior, tratei dos quatro papéis da responsabilidade, quem aprova, quem supervisiona, quem interrompe e quem responde, porque sem nomes não há prestação de contas. Este artigo trata do passo seguinte: a máquina operacional que faz esses papéis funcionarem quando já não são três agentes, mas trinta. Papel nomeado sem sistema por trás vira intenção. Sistema sem papéis nomeados vira burocracia vazia. A frota precisa dos dois.</p>
+<h2 data-i="g06">O inventário vivo: saber o que está rodando agora</h2>
+<p data-i="g07">Tudo começa por uma pergunta embaraçosamente simples: quantos agentes a sua empresa tem em operação neste momento? Na maioria das empresas que observo, ninguém responde com segurança. Há uma lista feita no início do projeto, um levantamento de uma auditoria antiga, uma planilha que alguém mantém quando lembra. Isso não é inventário, é fotografia velha. Agente não é software instalado que fica quieto no lugar: ele muda de modelo quando o fornecedor atualiza, ganha uma ferramenta nova quando alguém conecta um sistema, amplia o escopo quando uma equipe vizinha começa a usá-lo. Um inventário que não acompanha esse movimento descreve uma frota que já não existe.</p>
+<p data-i="g08">Inventário vivo significa duas coisas práticas. Primeiro, nenhum agente entra em operação sem passar pelo registo: dono nomeado, finalidade declarada, dados a que acede, ferramentas que pode usar e grau de autonomia. Segundo, o registo é revisto como rotina, não como reação a incidente. É assim que se descobre o agente de teste que virou produção sem ninguém decidir, a automação esquecida que continua rodando depois de o processo mudar, o assistente ligado a uma conta pessoal de um colaborador que já saiu. Nada disso é má fé, é entropia. Frota sem inventário vivo não está sendo governada: está sendo descoberta aos poucos, geralmente no pior dia possível.</p>
+<div class="infog"><div class="ig-k" data-i="igkick">Governança de IA</div><h3 data-i-html="igt">O Sistema Operacional da <span class="acc">Frota</span>, em Seis Peças.</h3><p class="ig-note" style="margin:0 0 20px" data-i="igsf">Quando os agentes passam de experiência isolada para operação contínua, nenhuma destas peças é opcional.</p><div class="ig-flow"><div class="ig-step"><div class="n">1</div><b data-i="s1t">Inventário vivo</b><span data-i="s1p">Registo contínuo de todos os agentes em operação, com dono, finalidade e acessos.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">2</div><b data-i="s2t">Identidade por agente</b><span data-i="s2p">Cada agente com credencial própria, separada das credenciais das pessoas.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">3</div><b data-i="s3t">Permissões mínimas</b><span data-i="s3p">Acesso apenas ao necessário para a tarefa, revisto com regularidade.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">4</div><b data-i="s4t">Registo e auditoria</b><span data-i="s4p">Cada ação relevante guardada, para reconstruir o que aconteceu e porquê.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">5</div><b data-i="s5t">Ciclo de vida</b><span data-i="s5p">Entrada com critérios, revisão marcada e desligamento como procedimento normal.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">6</div><b data-i="s6t">Botão de paragem</b><span data-i="s6p">Interromper um agente, ou a frota inteira, sem depender de quem o criou.</span></div></div></div>
+<h2 data-i="g09">Identidade e permissões mínimas: cada agente com nome, dono e limites</h2>
+<p data-i="g10">A segunda peça é a identidade. Na prática que vejo, muito agente opera com credenciais emprestadas: a conta de um colaborador, uma chave partilhada de um sistema, um acesso genérico criado para &quot;facilitar&quot;. Isso destrói a governança na raiz. Se o agente e a pessoa usam a mesma credencial, nenhum registo separa o que cada um fez, e no dia do problema a empresa não consegue responder nem à pergunta mais básica sobre o que aconteceu. Cada agente precisa de identidade própria: credencial exclusiva, dono humano nomeado e finalidade escrita. Identidade é o que transforma uma máquina anônima num membro registado da operação, com crachá, função e alguém que responde por ele.</p>
+<p data-i="g11">Com identidade vem a terceira peça: permissões mínimas. O princípio é antigo na segurança da informação e continua sendo ignorado na pressa de ligar agentes: cada um acessa apenas o necessário para a sua tarefa, nem um sistema a mais. Ler não implica escrever. Escrever não implica apagar. Preparar um pagamento não implica executá-lo. E permissão concedida não é permissão eterna: ela expira, é revista e é reduzida quando a tarefa muda. O padrão que encontro é o contrário, agentes com acesso largo porque restringir &quot;dá trabalho&quot;. Dá. Mas o trabalho de restringir é pequeno comparado com o de explicar por que um agente de resumo de documentos conseguia alterar registos financeiros. Permissão mínima não é desconfiança do agente: é desenho de perímetro.</p>
+<aside class="pullq"><p data-i="pq">O problema nunca é o agente ter autonomia. É ele ter autonomia, acesso e anonimato ao mesmo tempo.</p></aside>
+<h2 data-i="g12">Registo e auditoria: a caixa-preta da frota</h2>
+<p data-i="g13">A quarta peça é o registo. Cada ação relevante de um agente deve ficar guardada de forma legível: o que ele fez, sobre que dados, que ferramentas chamou, que resultado produziu e, quando houver, quem aprovou. Sem isso, auditoria vira arqueologia: semanas reconstruindo um incidente a partir de fragmentos, memórias e boas vontades. Com isso, o incidente vira uma leitura: a sequência está lá, o ponto de desvio está lá, a correção tem onde se apoiar. Os referenciais sérios pedem exatamente esta rastreabilidade. O NIST AI Risk Management Framework trata a medição e a gestão contínua do risco como funções permanentes, e a ISO/IEC 42001:2023 estrutura a IA como sistema de gestão, com monitorização e melhoria contínua. Nenhum dos dois se cumpre com agentes que não deixam rasto.</p>
+<p data-i="g14">Repare que o registo não serve só para o dia mau. Ele é também a matéria-prima da melhoria: é lendo os registos que a equipe descobre onde o agente hesita, que instruções geram retrabalho, que aprovações humanas viraram carimbo automático. E serve para a conversa com o regulador e com o cliente, porque o Regulamento (UE) 2024/1689, o EU AI Act, exige registo e conservação de logs nos sistemas de risco elevado, além de supervisão humana efetiva. Quem constrói a caixa-preta desde o primeiro agente não precisa improvisá-la quando a frota já tem trinta, nem quando alguém de fora pede para ver.</p>
+<h2 data-i="g15">Ciclo de vida e botão de paragem: agentes também se desligam</h2>
+<p data-i="g16">A quinta peça é a que mais falta faz: ciclo de vida. Agentes nascem com cerimônia e quase nunca morrem com uma. Ficam rodando depois de o processo mudar, depois de o dono trocar de função, depois de o fornecedor substituir o modelo por outro com comportamento diferente. Cada agente precisa de três momentos desenhados: a entrada, com critérios e aprovação; a revisão, com data marcada para revalidar finalidade, permissões e desempenho; e o desligamento, como procedimento normal e sem drama, com revogação de acessos e arquivo dos registos. Um agente sem data de revisão é um agente que a empresa decidiu, por omissão, confiar para sempre. E confiança sem revalidação não é governança, é esquecimento com boa apresentação.</p>
+<p data-i="g17">A sexta peça fecha o sistema: o botão de paragem. Alguém, com nome e autoridade, precisa conseguir interromper um agente específico, ou a frota inteira, em minutos, sem depender de quem o criou. E esse botão precisa ser testado. Paragem que nunca foi testada é decoração: no dia em que for necessária, descobre-se que o acesso era de outra pessoa, ou que desligar um agente quebra processos que dependiam dele sem ninguém saber. Testar a paragem em ambiente calmo é barato. Descobri-la quebrada durante um incidente é o preço completo. Governar uma frota é isto: saber o que roda, quem responde, o que cada um pode fazer, provar o que aconteceu e conseguir parar tudo. O resto é discurso.</p>
+<h2 data-i="g18">A minha previsão</h2>
+<p data-i="g19">A minha aposta é que a governança de frotas vai virar uma função com nome próprio dentro das empresas, tão reconhecível quanto a gestão de identidades ou a operação de segurança. Prevejo que, nos próximos anos, a pergunta feita em conselhos e comitês muda de &quot;quantos agentes temos?&quot; para &quot;mostre-me a frota&quot;: o inventário, os donos, as permissões e os registos, apresentados como se apresenta qualquer operação crítica. Aposto também que as ferramentas de registo, identidade e controle de agentes vão se consolidar como uma camada própria de infraestrutura, porque planilha e boa vontade não sustentam o controle de dezenas de agentes. E deixo a parte desconfortável da previsão: muitas empresas só vão construir esse sistema depois do primeiro incidente sério com um agente que ninguém sabia que existia. A frota já está rodando. A única escolha é governá-la antes ou depois de ela se apresentar sozinha.</p>
+<h2 data-i="g20">Fontes</h2><ul><li data-i-html="g21">National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, funções Govern, Map, Measure e Manage, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 26-12-2026).</li><li data-i-html="g22">ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado a 26-12-2026).</li><li data-i-html="g23">Regulamento (UE) 2024/1689 do Parlamento Europeu e do Conselho, de 13 de junho de 2024 (EU AI Act), em especial os artigos 12.º (registo) e 14.º (supervisão humana), https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado a 26-12-2026).</li></ul>
+<hr>
+<p data-i-html="sig"><strong>Julio Esteves</strong></p>
+<p data-i-html="cta"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment mostra em que nível a sua organização está, incluindo se existe inventário, identidade e registo para os agentes em operação, e qual é o próximo passo certo: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "g01": "You do not govern an agent. You govern a fleet.", "cap": "A single agent fits in a conversation. A fleet needs a governance operating system.", "g02": "When a company has one AI agent, it has a project. When it has dozens of them, spread across departments, vendors and platforms, it has something else: a fleet. And a fleet is not governed with good intentions, nor with a polished policy stored in a folder. It is governed with a live inventory, an identity per agent, least-privilege permissions, logging and audit, a clear lifecycle and a stop button that actually works. It is that operating system, not one more document, that separates the company that scales agents from the company that merely accumulates them.", "igkick": "AI Governance", "igt": "The <span class=\"acc\">Fleet</span> Operating System, in Six Pieces.", "igsf": "When agents move from an isolated experiment to continuous operation, none of these pieces is optional.", "s1t": "Live inventory", "s1p": "A continuous record of every agent in operation, with an owner, a purpose and its access.", "s2t": "Identity per agent", "s2p": "Each agent with its own credential, separate from people's credentials.", "s3t": "Least-privilege permissions", "s3p": "Access only to what the task requires, reviewed regularly.", "s4t": "Logging and audit", "s4p": "Every relevant action recorded, so you can rebuild what happened and why.", "s5t": "Lifecycle", "s5p": "Entry with criteria, scheduled review and shutdown as a normal procedure.", "s6t": "Stop button", "s6p": "Interrupt one agent, or the whole fleet, without depending on whoever created it.", "g03": "One agent is a project. A fleet is an operation.", "g04": "The first agent in a company is almost always well behaved. It has an enthusiastic owner, a concrete problem, a small perimeter and a lot of attention around it. At that stage, governance looks easy, because it is made of attentive people, not of a system. The problem is that this stage does not last. The second agent arrives through another department, the third through another vendor, and by the time the company notices, there are agents serving customers, reading documents, updating systems and preparing decisions, each born in a different context, with different rules and very different levels of care.", "g05": "This is where the question changes. It stops being \"is this agent safe?\" and becomes \"do we know, today, how many agents are operating, with what access, over what data and under whose responsibility?\". In an earlier article, I covered the four roles of accountability, who approves, who supervises, who interrupts and who answers, because without names there is no accountability. This article covers the next step: the operational machinery that makes those roles work when there are no longer three agents, but thirty. A named role with no system behind it becomes an intention. A system with no named roles becomes empty bureaucracy. The fleet needs both.", "g06": "The live inventory: knowing what is running right now", "g07": "Everything starts with an embarrassingly simple question: how many agents does your company have in operation right now? In most companies I observe, nobody answers with confidence. There is a list made at the start of the project, a survey from an old audit, a spreadsheet someone updates when they remember. That is not an inventory, it is an old photograph. An agent is not installed software that sits quietly in place: it changes model when the vendor updates it, gains a new tool when someone connects a system, widens its scope when a neighbouring team starts using it. An inventory that does not follow that movement describes a fleet that no longer exists.", "g08": "A live inventory means two practical things. First, no agent enters operation without passing through the register: a named owner, a declared purpose, the data it accesses, the tools it can use and its degree of autonomy. Second, the register is reviewed as a routine, not as a reaction to an incident. That is how you discover the test agent that became production without anyone deciding, the forgotten automation still running after the process changed, the assistant connected to the personal account of an employee who has already left. None of that is bad faith, it is entropy. A fleet without a live inventory is not being governed: it is being discovered little by little, usually on the worst possible day.", "g09": "Identity and least-privilege permissions: each agent with a name, an owner and limits", "g10": "The second piece is identity. In the practice I see, many agents operate with borrowed credentials: an employee's account, a shared system key, a generic access created to \"make things easier\". That destroys governance at the root. If the agent and the person use the same credential, no log separates what each of them did, and on the day of the problem the company cannot answer even the most basic question about what happened. Each agent needs its own identity: an exclusive credential, a named human owner and a written purpose. Identity is what turns an anonymous machine into a registered member of the operation, with a badge, a role and someone who answers for it.", "g11": "With identity comes the third piece: least-privilege permissions. The principle is old in information security and keeps being ignored in the rush to switch agents on: each one accesses only what its task requires, not one system more. Reading does not imply writing. Writing does not imply deleting. Preparing a payment does not imply executing it. And a granted permission is not an eternal permission: it expires, it is reviewed and it is reduced when the task changes. The pattern I find is the opposite, agents with broad access because restricting \"takes work\". It does. But the work of restricting is small compared with explaining why a document-summary agent was able to alter financial records. Least privilege is not distrust of the agent: it is perimeter design.", "pq": "The problem is never the agent having autonomy. It is the agent having autonomy, access and anonymity at the same time.", "g12": "Logging and audit: the fleet's black box", "g13": "The fourth piece is logging. Every relevant action by an agent should be recorded in a readable form: what it did, over what data, which tools it called, what result it produced and, where applicable, who approved it. Without that, an audit becomes archaeology: weeks rebuilding an incident from fragments, memories and goodwill. With it, the incident becomes a reading: the sequence is there, the point of deviation is there, the correction has something to stand on. The serious frameworks ask for exactly this traceability. The NIST AI Risk Management Framework treats measuring and continuously managing risk as permanent functions, and ISO/IEC 42001:2023 structures AI as a management system, with monitoring and continual improvement. Neither can be met with agents that leave no trace.", "g14": "Notice that logging is not only for the bad day. It is also the raw material of improvement: it is by reading the logs that the team discovers where the agent hesitates, which instructions generate rework, which human approvals have become an automatic rubber stamp. And it serves the conversation with the regulator and with the customer, because Regulation (EU) 2024/1689, the EU AI Act, requires record-keeping and log retention in high-risk systems, on top of effective human oversight. Whoever builds the black box from the first agent does not need to improvise it when the fleet already has thirty, nor when someone from outside asks to see it.", "g15": "Lifecycle and stop button: agents get switched off too", "g16": "The fifth piece is the one most often missing: lifecycle. Agents are born with ceremony and almost never die with one. They keep running after the process changes, after the owner moves to another role, after the vendor replaces the model with one that behaves differently. Each agent needs three designed moments: entry, with criteria and approval; review, with a scheduled date to revalidate purpose, permissions and performance; and shutdown, as a normal, drama-free procedure, with access revoked and logs archived. An agent with no review date is an agent the company decided, by omission, to trust forever. And trust without revalidation is not governance, it is forgetfulness with good presentation.", "g17": "The sixth piece closes the system: the stop button. Someone, with a name and authority, must be able to interrupt a specific agent, or the whole fleet, in minutes, without depending on whoever created it. And that button needs to be tested. A stop that has never been tested is decoration: on the day it is needed, you discover that the access belonged to someone else, or that switching off one agent breaks processes that depended on it without anyone knowing. Testing the stop in calm conditions is cheap. Discovering it broken during an incident costs the full price. Governing a fleet is this: knowing what is running, who answers, what each agent may do, proving what happened and being able to stop everything. The rest is talk.", "g18": "My prediction", "g19": "My bet is that fleet governance will become a function with its own name inside companies, as recognisable as identity management or security operations. I predict that, in the coming years, the question asked in boards and committees changes from \"how many agents do we have?\" to \"show me the fleet\": the inventory, the owners, the permissions and the logs, presented the way any critical operation is presented. I also bet that tools for agent registration, identity and control will consolidate as an infrastructure layer of their own, because spreadsheets and goodwill do not sustain control of dozens of agents. And here is the uncomfortable part of the prediction: many companies will only build this system after the first serious incident with an agent nobody knew existed. The fleet is already running. The only choice is to govern it before or after it introduces itself.", "g20": "Sources", "g21": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, Govern, Map, Measure and Manage functions, 2023, https://www.nist.gov/itl/ai-risk-management-framework (accessed 26-12-2026).", "g22": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (accessed 26-12-2026).", "g23": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 (EU AI Act), in particular Article 12 (record-keeping) and Article 14 (human oversight), https://eur-lex.europa.eu/eli/reg/2024/1689/oj (accessed 26-12-2026).", "sig": "<strong>Julio Esteves</strong>", "cta": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment shows which level your organisation is at, including whether there is an inventory, identity and logging for the agents in operation, and what the right next step is: <a href=\"/avaliacao/\">get the free assessment</a>.", "pg_title": "You do not govern an agent. You govern a fleet. | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "g01": "No gobiernas un agente. Gobiernas una flota.", "cap": "Un solo agente cabe en una conversación. Una flota necesita un sistema operativo de gobernanza.", "g02": "Cuando una empresa tiene un agente de IA, tiene un proyecto. Cuando tiene decenas, repartidos por áreas, proveedores y plataformas, tiene otra cosa: una flota. Y una flota no se gobierna con buenas intenciones, ni con una política bonita guardada en una carpeta. Se gobierna con inventario vivo, identidad por agente, permisos mínimos, registro y auditoría, un ciclo de vida claro y un botón de parada que funciona de verdad. Es ese sistema operativo, y no un documento más, lo que separa a la empresa que escala agentes de la empresa que solo los acumula.", "igkick": "Gobernanza de IA", "igt": "El Sistema Operativo de la <span class=\"acc\">Flota</span>, en Seis Piezas.", "igsf": "Cuando los agentes pasan de experimento aislado a operación continua, ninguna de estas piezas es opcional.", "s1t": "Inventario vivo", "s1p": "Registro continuo de todos los agentes en operación, con responsable, finalidad y accesos.", "s2t": "Identidad por agente", "s2p": "Cada agente con su propia credencial, separada de las credenciales de las personas.", "s3t": "Permisos mínimos", "s3p": "Acceso solo a lo necesario para la tarea, revisado con regularidad.", "s4t": "Registro y auditoría", "s4p": "Cada acción relevante guardada, para reconstruir qué ocurrió y por qué.", "s5t": "Ciclo de vida", "s5p": "Entrada con criterios, revisión programada y apagado como procedimiento normal.", "s6t": "Botón de parada", "s6p": "Interrumpir un agente, o la flota entera, sin depender de quien lo creó.", "g03": "Un agente es un proyecto. Una flota es una operación.", "g04": "El primer agente de una empresa casi siempre nace bien educado. Tiene un responsable entusiasta, un problema concreto, un perímetro pequeño y mucha atención alrededor. En esa etapa, la gobernanza parece fácil, porque está hecha de personas atentas, no de un sistema. El problema es que esa etapa dura poco. El segundo agente llega por otra área, el tercero por otro proveedor, y cuando la empresa se da cuenta, hay agentes atendiendo clientes, leyendo documentos, actualizando sistemas y preparando decisiones, cada uno nacido en un contexto distinto, con reglas distintas y niveles de cuidado muy distintos.", "g05": "Aquí es donde cambia la pregunta. Deja de ser '¿este agente es seguro?' y pasa a ser '¿sabemos, hoy, cuántos agentes están operando, con qué accesos, sobre qué datos y bajo la responsabilidad de quién?'. En un artículo anterior traté los cuatro roles de la responsabilidad, quién aprueba, quién supervisa, quién interrumpe y quién responde, porque sin nombres no hay rendición de cuentas. Este artículo trata el paso siguiente: la maquinaria operativa que hace funcionar esos roles cuando ya no son tres agentes, sino treinta. Un rol nombrado sin sistema detrás se vuelve intención. Un sistema sin roles nombrados se vuelve burocracia vacía. La flota necesita los dos.", "g06": "El inventario vivo: saber qué está funcionando ahora", "g07": "Todo empieza por una pregunta vergonzosamente simple: ¿cuántos agentes tiene su empresa en operación en este momento? En la mayoría de las empresas que observo, nadie responde con seguridad. Hay una lista hecha al inicio del proyecto, un relevamiento de una auditoría antigua, una hoja de cálculo que alguien mantiene cuando se acuerda. Eso no es un inventario, es una fotografía vieja. Un agente no es software instalado que se queda quieto en su sitio: cambia de modelo cuando el proveedor actualiza, gana una herramienta nueva cuando alguien conecta un sistema, amplía su alcance cuando un equipo vecino empieza a usarlo. Un inventario que no sigue ese movimiento describe una flota que ya no existe.", "g08": "Inventario vivo significa dos cosas prácticas. Primero, ningún agente entra en operación sin pasar por el registro: responsable nombrado, finalidad declarada, datos a los que accede, herramientas que puede usar y grado de autonomía. Segundo, el registro se revisa como rutina, no como reacción a un incidente. Así se descubre el agente de prueba que se volvió producción sin que nadie lo decidiera, la automatización olvidada que sigue funcionando después de que el proceso cambió, el asistente conectado a una cuenta personal de un colaborador que ya se fue. Nada de eso es mala fe, es entropía. Una flota sin inventario vivo no está siendo gobernada: está siendo descubierta poco a poco, generalmente en el peor día posible.", "g09": "Identidad y permisos mínimos: cada agente con nombre, responsable y límites", "g10": "La segunda pieza es la identidad. En la práctica que veo, mucho agente opera con credenciales prestadas: la cuenta de un colaborador, una clave compartida de un sistema, un acceso genérico creado para 'facilitar'. Eso destruye la gobernanza en la raíz. Si el agente y la persona usan la misma credencial, ningún registro separa lo que hizo cada uno, y el día del problema la empresa no puede responder ni a la pregunta más básica sobre qué ocurrió. Cada agente necesita identidad propia: credencial exclusiva, responsable humano nombrado y finalidad escrita. La identidad es lo que convierte una máquina anónima en un miembro registrado de la operación, con credencial, función y alguien que responde por él.", "g11": "Con la identidad viene la tercera pieza: permisos mínimos. El principio es antiguo en la seguridad de la información y se sigue ignorando en la prisa por encender agentes: cada uno accede solo a lo necesario para su tarea, ni un sistema más. Leer no implica escribir. Escribir no implica borrar. Preparar un pago no implica ejecutarlo. Y un permiso concedido no es un permiso eterno: caduca, se revisa y se reduce cuando la tarea cambia. El patrón que encuentro es el contrario, agentes con acceso amplio porque restringir 'da trabajo'. Lo da. Pero el trabajo de restringir es pequeño comparado con el de explicar por qué un agente de resumen de documentos podía alterar registros financieros. El permiso mínimo no es desconfianza en el agente: es diseño de perímetro.", "pq": "El problema nunca es que el agente tenga autonomía. Es que tenga autonomía, acceso y anonimato al mismo tiempo.", "g12": "Registro y auditoría: la caja negra de la flota", "g13": "La cuarta pieza es el registro. Cada acción relevante de un agente debe quedar guardada de forma legible: qué hizo, sobre qué datos, qué herramientas llamó, qué resultado produjo y, cuando lo haya, quién lo aprobó. Sin eso, la auditoría se vuelve arqueología: semanas reconstruyendo un incidente a partir de fragmentos, memorias y buenas voluntades. Con eso, el incidente se vuelve una lectura: la secuencia está ahí, el punto de desvío está ahí, la corrección tiene dónde apoyarse. Los marcos serios piden exactamente esta trazabilidad. El NIST AI Risk Management Framework trata la medición y la gestión continua del riesgo como funciones permanentes, y la ISO/IEC 42001:2023 estructura la IA como sistema de gestión, con monitorización y mejora continua. Ninguno de los dos se cumple con agentes que no dejan rastro.", "g14": "Fíjate en que el registro no sirve solo para el día malo. Es también la materia prima de la mejora: leyendo los registros, el equipo descubre dónde duda el agente, qué instrucciones generan retrabajo, qué aprobaciones humanas se volvieron un sello automático. Y sirve para la conversación con el regulador y con el cliente, porque el Reglamento (UE) 2024/1689, el EU AI Act, exige registro y conservación de logs en los sistemas de alto riesgo, además de supervisión humana efectiva. Quien construye la caja negra desde el primer agente no necesita improvisarla cuando la flota ya tiene treinta, ni cuando alguien de fuera pide verla.", "g15": "Ciclo de vida y botón de parada: los agentes también se apagan", "g16": "La quinta pieza es la que más falta hace: el ciclo de vida. Los agentes nacen con ceremonia y casi nunca mueren con una. Siguen funcionando después de que el proceso cambia, después de que el responsable cambia de función, después de que el proveedor sustituye el modelo por otro con un comportamiento distinto. Cada agente necesita tres momentos diseñados: la entrada, con criterios y aprobación; la revisión, con fecha marcada para revalidar finalidad, permisos y desempeño; y el apagado, como procedimiento normal y sin drama, con revocación de accesos y archivo de los registros. Un agente sin fecha de revisión es un agente en el que la empresa decidió, por omisión, confiar para siempre. Y la confianza sin revalidación no es gobernanza, es olvido con buena presentación.", "g17": "La sexta pieza cierra el sistema: el botón de parada. Alguien, con nombre y autoridad, tiene que poder interrumpir un agente específico, o la flota entera, en minutos, sin depender de quien lo creó. Y ese botón hay que probarlo. Una parada que nunca se probó es decoración: el día en que haga falta, se descubre que el acceso era de otra persona, o que apagar un agente rompe procesos que dependían de él sin que nadie lo supiera. Probar la parada en un ambiente tranquilo es barato. Descubrirla rota durante un incidente es el precio completo. Gobernar una flota es esto: saber qué funciona, quién responde, qué puede hacer cada uno, probar qué ocurrió y poder pararlo todo. El resto es discurso.", "g18": "Mi predicción", "g19": "Mi apuesta es que la gobernanza de flotas se convertirá en una función con nombre propio dentro de las empresas, tan reconocible como la gestión de identidades o la operación de seguridad. Preveo que, en los próximos años, la pregunta hecha en consejos y comités cambia de '¿cuántos agentes tenemos?' a 'muéstrame la flota': el inventario, los responsables, los permisos y los registros, presentados como se presenta cualquier operación crítica. Apuesto también a que las herramientas de registro, identidad y control de agentes se consolidarán como una capa propia de infraestructura, porque las hojas de cálculo y la buena voluntad no sostienen el control de decenas de agentes. Y dejo la parte incómoda de la predicción: muchas empresas solo construirán ese sistema después del primer incidente serio con un agente que nadie sabía que existía. La flota ya está funcionando. La única elección es gobernarla antes o después de que se presente sola.", "g20": "Fuentes", "g21": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, funciones Govern, Map, Measure y Manage, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado el 26-12-2026).", "g22": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado el 26-12-2026).", "g23": "Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024 (EU AI Act), en especial los artículos 12 (registro) y 14 (supervisión humana), https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado el 26-12-2026).", "sig": "<strong>Julio Esteves</strong>", "cta": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment muestra en qué nivel está tu organización, incluido si existe inventario, identidad y registro para los agentes en operación, y cuál es el próximo paso correcto: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "pg_title": "No gobiernas un agente. Gobiernas una flota. | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentes com autonomia de compra e venda: o comércio quando a máquina decide | Julio Esteves</title>
+<meta name="description" content="Quando o seu agente de IA passa a comparar, negociar e fechar compras por você, o comércio muda de dono da decisão. Mandato, limites de gasto, negociação entre agentes, fraude e responsabilidade: o que precisa existir antes de dar o cartão a uma máquina.">
+<link rel="canonical" href="https://julioesteves.com/artigos/agentes-que-compram-e-vendem-comercio-agentico/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Agentes com autonomia de compra e venda: o comércio quando a máquina decide | Julio Esteves">
+<meta property="og:description" content="Quando o seu agente de IA passa a comparar, negociar e fechar compras por você, o comércio muda de dono da decisão. Mandato, limites de gasto, negociação entre agentes, fraude e responsabilidade: o que precisa existir antes de dar o cartão a uma máquina.">
+<meta property="og:url" content="https://julioesteves.com/artigos/agentes-que-compram-e-vendem-comercio-agentico/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Agentes com autonomia de compra e venda: o comércio quando a máquina decide | Julio Esteves">
+<meta name="twitter:description" content="Quando o seu agente de IA passa a comparar, negociar e fechar compras por você, o comércio muda de dono da decisão. Mandato, limites de gasto, negociação entre agentes, fraude e responsabilidade: o que precisa existir antes de dar o cartão a uma máquina.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Agentes com autonomia de compra e venda: o comércio quando a máquina decide",
+ "description": "Quando o seu agente de IA passa a comparar, negociar e fechar compras por você, o comércio muda de dono da decisão. Mandato, limites de gasto, negociação entre agentes, fraude e responsabilidade: o que precisa existir antes de dar o cartão a uma máquina.",
+ "image": [
+  "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2026-12-26",
+ "dateModified": "2026-12-26",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/agentes-que-compram-e-vendem-comercio-agentico/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Agentes com autonomia de compra e venda: o comércio quando a máquina decide",
+   "item": "https://julioesteves.com/artigos/agentes-que-compram-e-vendem-comercio-agentico/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="g01">Agentes com autonomia de compra e venda: o comércio quando a máquina decide</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200&h=675&auto=format&fit=crop" alt="Fotografia: pessoa com sacolas de compras, consumo e decisão de compra" width="1200" height="675"><figcaption data-i="cap">O agente compra em segundos. A pergunta que importa acontece antes: quem definiu o mandato, o limite e a saída?</figcaption></figure>
+<div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm">26 de dezembro de 2026 · 7 min de leitura</div></div></div>
+<p class="lede" data-i="g02">A próxima compra importante da sua vida talvez não seja feita por você. Vai ser autorizada por você, o que é muito diferente. Um agente com o seu mandato compara ofertas, negocia condições, fecha o pagamento e agenda a entrega enquanto você está fazendo outra coisa. O comércio sempre foi uma sequência de decisões humanas. Agora, parte dessas decisões passa para uma máquina que age em seu nome. E a pergunta que decide se isso é progresso ou problema não é tecnológica. É uma pergunta de mandato: o que exatamente você autorizou, com que limites e com que forma de desfazer?</p>
+<h2 data-i="g03">Você não vai comprar. Vai autorizar.</h2>
+<p data-i="g04">Repare na mudança de verbo. Comprar sempre misturou desejo, comparação e julgamento no mesmo gesto. Quando um agente assume a execução, o seu papel sobe um andar: você deixa de escolher item por item e passa a definir critérios, limites e exceções. É a mesma passagem que acontece quando alguém delega a um assistente humano, com uma diferença brutal de velocidade. O assistente humano hesita, pergunta, percebe o seu tom de voz. O agente executa o mandato como ele foi escrito, nem um milímetro além do texto, nem um milímetro aquém da ambiguidade que o texto tiver.</p>
+<p data-i="g05">Isso não é futuro distante. Assistentes de compra que monitoram preços, recompõem listas de mercado, renovam assinaturas e concluem pedidos dentro de regras definidas já fazem parte do presente de muita gente, ainda que em versões simples. A direção é clara: cada vez mais etapas do funil, da pesquisa ao pagamento, acontecem sem um humano clicando em cada tela. Quem continuar imaginando o comércio como uma vitrine feita só para olhos humanos vai perder duas vezes: como comprador, por não usar bem a delegação; como vendedor, por não ser encontrado pela máquina que decide.</p>
+<h2 data-i="g06">O mandato é o novo carrinho de compras</h2>
+<p data-i="g07">No comércio tradicional, o carrinho era o lugar da decisão. No comércio agêntico, o lugar da decisão é o mandato: o documento vivo onde você define o que o agente pode comprar, de quem, até quanto, com que frequência e em que condições ele deve parar e perguntar. Um mandato bem escrito tem pelo menos cinco elementos: objetivo claro, categorias permitidas, limite de gasto por compra e por período, fornecedores ou critérios de escolha, e a regra de escalada, ou seja, o ponto a partir do qual a decisão volta para você.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Comércio agêntico</div><h3 data-i="igt">Uma compra delegada, em cinco passos</h3><div class="ig-flow"><div class="ig-step"><div class="n">1</div><b data-i="s1t">Define o mandato</b><span data-i="s1p">Você escreve objetivo, categorias permitidas e a regra de escalada.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">2</div><b data-i="s2t">Compara e filtra</b><span data-i="s2p">O agente pesquisa ofertas e elimina o que está fora dos critérios.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">3</div><b data-i="s3t">Negocia</b><span data-i="s3p">Condições são testadas contra os limites, inclusive com o agente do vendedor.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">4</div><b data-i="s4t">Fecha a compra</b><span data-i="s4p">Pagamento dentro do limite autorizado, com confirmação acima do valor definido.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">5</div><b data-i="s5t">Registra e reporta</b><span data-i="s5p">Cada passo fica gravado e pode ser auditado ou desfeito.</span></div></div><p class="ig-note" data-i="ign">Sem mandato escrito e sem registro, não há delegação: há gasto sem dono.</p></div>
+<p data-i="g08">A maioria das pessoas vai fazer o contrário: vai dar ao agente um cartão, uma instrução vaga do tipo resolva isso para mim, e vai descobrir o conteúdo do mandato no extrato. É exatamente assim que a delegação falha com humanos, e com agentes a falha só fica mais rápida e mais bem documentada. Porque há um lado bom nessa história: o agente registra tudo. Cada comparação, cada escolha, cada pagamento pode ser auditado depois. Mandato escrito e registro completo são as duas pernas do comércio agêntico. Sem uma delas, você não delegou. Você soltou.</p>
+<h2 data-i="g09">Quando dois agentes negociam, ninguém pisca</h2>
+<p data-i="g10">A etapa seguinte já está desenhada: o seu agente não vai negociar com uma página estática, vai negociar com o agente do vendedor. Um pede desconto por volume, o outro responde com prazo, garantia ou um pacote diferente. Essa conversa acontece em segundos, sem emoção, sem cansaço e sem o truque clássico de quem desiste primeiro. Negociar com uma máquina muda a natureza da negociação: sai a leitura de sinais humanos, entra a leitura de regras. Quem define melhor os seus limites ganha, porque o agente adversário vai testar todos eles, sempre.</p>
+<p data-i="g11">Isso cria um problema novo de transparência. Quando duas pessoas negociam, você pode pedir para ver a conversa. Quando dois agentes negociam, a conversa pode ser um registro técnico que ninguém lê. A minha posição é simples: negociação entre agentes sem registro legível para os dois lados não é eficiência, é uma caixa preta com dinheiro dentro. Plataformas que quiserem operar esse mercado vão precisar mostrar, em linguagem humana, o que foi oferecido, o que foi recusado e por que o acordo fechou naqueles termos. Quem não mostrar isso está pedindo confiança sem dar prova.</p>
+<aside class="pullq"><p data-i="pq">No comércio agêntico, você não perde o controle quando o agente compra. Você perde o controle quando autoriza sem mandato, sem limite e sem registro.</p></aside>
+<h2 data-i="g12">A fraude muda de alvo</h2>
+<p data-i="g13">Toda a engenharia da fraude tradicional foi desenhada para enganar pessoas: páginas que imitam lojas, urgência falsa, prova social inventada. Com agentes comprando, o alvo muda. A fraude passa a ser desenhada para enganar máquinas: lojas montadas para serem lidas por agentes, descrições escritas para manipular critérios automáticos de escolha, instruções escondidas em páginas e documentos que o agente lê no caminho. Quem vende honestamente também vai precisar se adaptar, porque ser legível por máquina vira condição de existência, e ser manipulador de máquina vira a nova forma de golpe.</p>
+<p data-i="g14">Do lado do comprador, o risco mais sério é o mandato capturado: credenciais roubadas, instruções alteradas ou um agente induzido a comprar fora do perímetro. A defesa é a mesma lógica de qualquer sistema que move dinheiro: limites baixos por padrão, confirmação humana acima de um valor, alertas em tempo real e revogação imediata do mandato. Nada disso é exótico. O que é exótico é imaginar que um sistema que gasta por você merece menos controle do que um funcionário que gasta pela empresa. Empresas aprendem isso com políticas de despesa há décadas. As pessoas vão precisar aprender o mesmo com os próprios agentes.</p>
+<h2 data-i="g15">Quando a compra dá errado, quem devolve?</h2>
+<p data-i="g16">Toda compra tem um plano B: devolução, troca, reembolso, reclamação. No comércio agêntico, o plano B precisa estar escrito antes da compra, porque a cadeia de responsabilidade fica mais longa. Foi o agente que interpretou mal o mandato, foi o mandato que estava mal escrito, foi o vendedor que apresentou informação enganosa para máquinas, foi a plataforma que executou o pagamento sem a confirmação devida? Cada resposta aponta para um responsável diferente, e o consumidor não pode ficar no meio de quatro versões se empurrando.</p>
+<p data-i="g17">A minha leitura é que o mercado vai resolver isso do jeito que sempre resolve: quem quer vender vai precisar oferecer garantias claras para compras feitas por agentes, e quem oferece o agente vai precisar responder pela execução dentro do mandato. O mandato, aliás, vira prova para os dois lados. Se o agente agiu dentro do que estava autorizado, a compra é sua. Se agiu fora, a falha é de quem construiu ou operou o agente. É por isso que insisto no registro: sem trilha de auditoria, cada disputa vira uma discussão de versões, e discussão de versões quem ganha é quem tem mais fôlego, não quem tem razão.</p>
+<h2 data-i="g18">A minha previsão</h2>
+<p data-i="g19">A minha aposta é que, nos próximos dois a três anos, a compra delegada vira o padrão nas categorias repetitivas e comparáveis: reposição, assinaturas, viagens de rotina, insumos previsíveis. Nessas categorias, o humano vai aprovar o mandato e revisar exceções, não executar cada compra. Já nas compras de identidade, aquelas em que escolher faz parte do prazer e da expressão pessoal, a delegação avança devagar, e ainda bem. Prevejo também que mandato, limite e registro deixam de ser recursos avançados e viram o mínimo que qualquer plataforma séria oferece, porque o primeiro escândalo de um agente gastando sem freio vai educar o mercado mais rápido do que qualquer campanha.</p>
+<p data-i="g20">Para as empresas, a consequência é direta: vender passa a ter dois balcões, o da pessoa e o do agente dela, e quem só arrumar um deles vai perder o outro sem perceber. Para as pessoas, a consequência é mais íntima: a qualidade das suas compras vai depender da qualidade dos mandatos que você escreve. Delegar bem vira uma competência econômica, como negociar ou poupar. Quem aprender cedo compra melhor dormindo. Quem não aprender vai continuar clicando em cada tela, ou pior, vai delegar sem mandato e chamar o prejuízo de azar.</p>
+<p data-i="g21"><strong>Julio Esteves</strong></p>
+<hr>
+<p data-i-html="g22"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment mostra em que nível a sua organização está, incluindo se ela está preparada para vender e comprar num mundo de agentes, e qual é o próximo passo certo: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "g01": "Agents with buying and selling autonomy: commerce when the machine decides", "g02": "The next important purchase of your life may not be made by you. It will be authorised by you, which is very different. An agent holding your mandate compares offers, negotiates terms, closes the payment and schedules delivery while you are doing something else. Commerce has always been a sequence of human decisions. Now, part of those decisions moves to a machine acting in your name. And the question that decides whether this is progress or a problem is not technological. It is a question of mandate: what exactly did you authorise, with which limits and with what way to undo it?", "g03": "You will not buy. You will authorise.", "g04": "Notice the change of verb. Buying always mixed desire, comparison and judgement in the same gesture. When an agent takes over the execution, your role moves one floor up: you stop choosing item by item and start defining criteria, limits and exceptions. It is the same passage that happens when someone delegates to a human assistant, with one brutal difference in speed. The human assistant hesitates, asks, reads your tone of voice. The agent executes the mandate as it was written, not a millimetre beyond the text, and not a millimetre short of whatever ambiguity the text contains.", "g05": "This is not a distant future. Shopping assistants that monitor prices, rebuild grocery lists, renew subscriptions and complete orders inside defined rules are already part of many people's present, even if in simple versions. The direction is clear: more and more steps of the funnel, from research to payment, happen without a human clicking through every screen. Whoever keeps imagining commerce as a shop window made only for human eyes will lose twice: as a buyer, by not using delegation well; as a seller, by not being found by the machine that decides.", "g06": "The mandate is the new shopping cart", "g07": "In traditional commerce, the cart was the place of decision. In agentic commerce, the place of decision is the mandate: the living document where you define what the agent may buy, from whom, up to how much, how often, and under which conditions it must stop and ask. A well written mandate has at least five elements: a clear objective, permitted categories, a spending limit per purchase and per period, suppliers or selection criteria, and the escalation rule, that is, the point from which the decision returns to you.", "g08": "Most people will do the opposite: they will hand the agent a card, a vague instruction of the sort sort this out for me, and discover the content of the mandate on the statement. That is exactly how delegation fails with humans, and with agents the failure only becomes faster and better documented. Because there is a good side to this story: the agent records everything. Every comparison, every choice, every payment can be audited afterwards. A written mandate and a complete record are the two legs of agentic commerce. Without one of them, you did not delegate. You let go.", "g09": "When two agents negotiate, nobody blinks", "g10": "The next stage is already drawn: your agent will not negotiate with a static page, it will negotiate with the seller's agent. One asks for a volume discount, the other answers with a deadline, a warranty or a different bundle. That conversation happens in seconds, without emotion, without tiredness and without the classic trick of whoever gives up first. Negotiating with a machine changes the nature of negotiation: out goes the reading of human signals, in comes the reading of rules. Whoever defines their limits better wins, because the opposing agent will test all of them, always.", "g11": "This creates a new transparency problem. When two people negotiate, you can ask to see the conversation. When two agents negotiate, the conversation can be a technical log that nobody reads. My position is simple: negotiation between agents without a record that is readable by both sides is not efficiency, it is a black box with money inside. Platforms that want to operate this market will need to show, in human language, what was offered, what was refused and why the deal closed on those terms. Whoever does not show that is asking for trust without giving proof.", "g12": "Fraud changes its target", "g13": "All the engineering of traditional fraud was designed to deceive people: pages that imitate stores, false urgency, invented social proof. With agents buying, the target changes. Fraud starts being designed to deceive machines: stores built to be read by agents, descriptions written to manipulate automatic selection criteria, instructions hidden in pages and documents that the agent reads along the way. Honest sellers will also need to adapt, because being machine readable becomes a condition of existence, and manipulating machines becomes the new form of scam.", "g14": "On the buyer's side, the most serious risk is the captured mandate: stolen credentials, altered instructions or an agent induced to buy outside the perimeter. The defence is the same logic as any system that moves money: low limits by default, human confirmation above a threshold, real time alerts and immediate revocation of the mandate. None of this is exotic. What is exotic is imagining that a system that spends for you deserves less control than an employee who spends for the company. Companies have learned this with expense policies for decades. People will need to learn the same with their own agents.", "g15": "When the purchase goes wrong, who refunds it?", "g16": "Every purchase has a plan B: return, exchange, refund, complaint. In agentic commerce, plan B needs to be written before the purchase, because the chain of responsibility gets longer. Did the agent misread the mandate, was the mandate badly written, did the seller present misleading information for machines, did the platform execute the payment without the due confirmation? Each answer points to a different responsible party, and the consumer cannot be left in the middle of four versions pushing each other.", "g17": "My reading is that the market will solve this the way it always does: whoever wants to sell will need to offer clear guarantees for purchases made by agents, and whoever offers the agent will need to answer for execution inside the mandate. The mandate, by the way, becomes proof for both sides. If the agent acted within what was authorised, the purchase is yours. If it acted outside, the failure belongs to whoever built or operated the agent. That is why I insist on the record: without an audit trail, every dispute becomes a contest of versions, and contests of versions are won by whoever has more stamina, not by whoever is right.", "g18": "My prediction", "g19": "My bet is that, over the next two to three years, delegated buying becomes the default in repetitive and comparable categories: replenishment, subscriptions, routine travel, predictable supplies. In those categories, the human will approve the mandate and review exceptions, not execute each purchase. In identity purchases, those where choosing is part of the pleasure and of personal expression, delegation will advance slowly, and rightly so. I also predict that mandate, limit and record stop being advanced features and become the minimum any serious platform offers, because the first scandal of an agent spending without brakes will educate the market faster than any campaign.", "g20": "For companies, the consequence is direct: selling will have two counters, the person's and their agent's, and whoever only sets up one of them will lose the other without noticing. For people, the consequence is more intimate: the quality of your purchases will depend on the quality of the mandates you write. Delegating well becomes an economic skill, like negotiating or saving. Whoever learns early buys better while sleeping. Whoever does not will keep clicking through every screen, or worse, will delegate without a mandate and call the loss bad luck.", "g21": "Julio Esteves", "g22": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment shows which level your organisation is at, including whether it is ready to sell and buy in a world of agents, and what the right next step is: <a href=\"/avaliacao/\">get the free assessment</a>.", "cap": "The agent buys in seconds. The question that matters comes before: who defined the mandate, the limit and the exit?", "igk": "Agentic commerce", "igt": "A delegated purchase, in five steps", "s1t": "Defines the mandate", "s1p": "You write the objective, the permitted categories and the escalation rule.", "s2t": "Compares and filters", "s2p": "The agent searches offers and eliminates what falls outside the criteria.", "s3t": "Negotiates", "s3p": "Terms are tested against the limits, including with the seller's agent.", "s4t": "Closes the purchase", "s4p": "Payment within the authorised limit, with confirmation above the defined threshold.", "s5t": "Records and reports", "s5p": "Every step is recorded and can be audited or undone.", "ign": "Without a written mandate and a record, there is no delegation: there is spending with no owner.", "pq": "In agentic commerce, you do not lose control when the agent buys. You lose control when you authorise without a mandate, without a limit and without a record.", "pg_title": "Agents with buying and selling autonomy: commerce when the machine decides | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "g01": "Agentes con autonomía de compra y venta: el comercio cuando la máquina decide", "g02": "La próxima compra importante de tu vida quizá no la hagas tú. La autorizarás tú, que es muy diferente. Un agente con tu mandato compara ofertas, negocia condiciones, cierra el pago y programa la entrega mientras haces otra cosa. El comercio siempre fue una secuencia de decisiones humanas. Ahora, parte de esas decisiones pasa a una máquina que actúa en tu nombre. Y la pregunta que decide si esto es progreso o un problema no es tecnológica. Es una pregunta de mandato: ¿qué autorizaste exactamente, con qué límites y con qué forma de deshacerlo?", "g03": "No vas a comprar. Vas a autorizar.", "g04": "Fíjate en el cambio de verbo. Comprar siempre mezcló deseo, comparación y juicio en el mismo gesto. Cuando un agente asume la ejecución, tu papel sube un piso: dejas de elegir ítem por ítem y pasas a definir criterios, límites y excepciones. Es el mismo paso que ocurre cuando alguien delega en un asistente humano, con una diferencia brutal de velocidad. El asistente humano duda, pregunta, percibe tu tono de voz. El agente ejecuta el mandato tal como fue escrito, ni un milímetro más allá del texto, ni un milímetro menos que la ambigüedad que el texto tenga.", "g05": "Esto no es un futuro lejano. Los asistentes de compra que monitorean precios, recomponen listas de mercado, renuevan suscripciones y concluyen pedidos dentro de reglas definidas ya forman parte del presente de mucha gente, aunque sea en versiones simples. La dirección es clara: cada vez más etapas del embudo, de la búsqueda al pago, ocurren sin un humano haciendo clic en cada pantalla. Quien siga imaginando el comercio como un escaparate hecho solo para ojos humanos perderá dos veces: como comprador, por no usar bien la delegación; como vendedor, por no ser encontrado por la máquina que decide.", "g06": "El mandato es el nuevo carrito de compras", "g07": "En el comercio tradicional, el carrito era el lugar de la decisión. En el comercio agéntico, el lugar de la decisión es el mandato: el documento vivo donde defines qué puede comprar el agente, a quién, hasta cuánto, con qué frecuencia y en qué condiciones debe parar y preguntar. Un mandato bien escrito tiene al menos cinco elementos: objetivo claro, categorías permitidas, límite de gasto por compra y por período, proveedores o criterios de elección, y la regla de escalada, es decir, el punto a partir del cual la decisión vuelve a ti.", "g08": "La mayoría de la gente hará lo contrario: dará al agente una tarjeta, una instrucción vaga del tipo resuelve esto por mí, y descubrirá el contenido del mandato en el extracto. Es exactamente así como la delegación falla con humanos, y con agentes la falla solo se vuelve más rápida y mejor documentada. Porque hay un lado bueno en esta historia: el agente lo registra todo. Cada comparación, cada elección, cada pago puede auditarse después. Mandato escrito y registro completo son las dos piernas del comercio agéntico. Sin una de ellas, no delegaste. Soltaste.", "g09": "Cuando dos agentes negocian, nadie parpadea", "g10": "La etapa siguiente ya está dibujada: tu agente no negociará con una página estática, negociará con el agente del vendedor. Uno pide descuento por volumen, el otro responde con plazo, garantía o un paquete diferente. Esa conversación ocurre en segundos, sin emoción, sin cansancio y sin el truco clásico de quien desiste primero. Negociar con una máquina cambia la naturaleza de la negociación: sale la lectura de señales humanas, entra la lectura de reglas. Quien define mejor sus límites gana, porque el agente adversario probará todos ellos, siempre.", "g11": "Esto crea un problema nuevo de transparencia. Cuando dos personas negocian, puedes pedir ver la conversación. Cuando dos agentes negocian, la conversación puede ser un registro técnico que nadie lee. Mi posición es simple: una negociación entre agentes sin un registro legible para ambos lados no es eficiencia, es una caja negra con dinero dentro. Las plataformas que quieran operar este mercado tendrán que mostrar, en lenguaje humano, qué se ofreció, qué se rechazó y por qué el acuerdo se cerró en esos términos. Quien no muestre eso está pidiendo confianza sin dar prueba.", "g12": "El fraude cambia de objetivo", "g13": "Toda la ingeniería del fraude tradicional fue diseñada para engañar a personas: páginas que imitan tiendas, urgencia falsa, prueba social inventada. Con agentes comprando, el objetivo cambia. El fraude pasa a diseñarse para engañar a máquinas: tiendas montadas para ser leídas por agentes, descripciones escritas para manipular criterios automáticos de elección, instrucciones escondidas en páginas y documentos que el agente lee en el camino. Quien vende honestamente también tendrá que adaptarse, porque ser legible por máquina se vuelve condición de existencia, y manipular máquinas se vuelve la nueva forma de estafa.", "g14": "Del lado del comprador, el riesgo más serio es el mandato capturado: credenciales robadas, instrucciones alteradas o un agente inducido a comprar fuera del perímetro. La defensa es la misma lógica de cualquier sistema que mueve dinero: límites bajos por defecto, confirmación humana por encima de un valor, alertas en tiempo real y revocación inmediata del mandato. Nada de esto es exótico. Lo exótico es imaginar que un sistema que gasta por ti merece menos control que un empleado que gasta por la empresa. Las empresas aprendieron esto con políticas de gastos hace décadas. Las personas tendrán que aprender lo mismo con sus propios agentes.", "g15": "Cuando la compra sale mal, ¿quién devuelve?", "g16": "Toda compra tiene un plan B: devolución, cambio, reembolso, reclamación. En el comercio agéntico, el plan B debe estar escrito antes de la compra, porque la cadena de responsabilidad se alarga. ¿Fue el agente que interpretó mal el mandato, fue el mandato que estaba mal escrito, fue el vendedor que presentó información engañosa para máquinas, fue la plataforma que ejecutó el pago sin la confirmación debida? Cada respuesta apunta a un responsable diferente, y el consumidor no puede quedar en medio de cuatro versiones empujándose entre sí.", "g17": "Mi lectura es que el mercado resolverá esto como siempre lo hace: quien quiera vender tendrá que ofrecer garantías claras para compras hechas por agentes, y quien ofrece el agente tendrá que responder por la ejecución dentro del mandato. El mandato, por cierto, se vuelve prueba para ambos lados. Si el agente actuó dentro de lo autorizado, la compra es tuya. Si actuó fuera, la falla es de quien construyó u operó el agente. Por eso insisto en el registro: sin rastro de auditoría, cada disputa se vuelve una discusión de versiones, y las discusiones de versiones las gana quien tiene más aguante, no quien tiene razón.", "g18": "Mi previsión", "g19": "Mi apuesta es que, en los próximos dos a tres años, la compra delegada se vuelve el estándar en las categorías repetitivas y comparables: reposición, suscripciones, viajes de rutina, insumos previsibles. En esas categorías, el humano aprobará el mandato y revisará excepciones, no ejecutará cada compra. En las compras de identidad, aquellas en las que elegir forma parte del placer y de la expresión personal, la delegación avanzará despacio, y está bien así. Preveo también que mandato, límite y registro dejan de ser recursos avanzados y se vuelven el mínimo que cualquier plataforma seria ofrece, porque el primer escándalo de un agente gastando sin freno educará al mercado más rápido que cualquier campaña.", "g20": "Para las empresas, la consecuencia es directa: vender pasa a tener dos mostradores, el de la persona y el de su agente, y quien solo arregle uno de ellos perderá el otro sin darse cuenta. Para las personas, la consecuencia es más íntima: la calidad de tus compras dependerá de la calidad de los mandatos que escribas. Delegar bien se vuelve una competencia económica, como negociar o ahorrar. Quien aprenda temprano compra mejor durmiendo. Quien no aprenda seguirá haciendo clic en cada pantalla, o peor, delegará sin mandato y llamará mala suerte a la pérdida.", "g21": "Julio Esteves", "g22": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment muestra en qué nivel está tu organización, incluido si está preparada para vender y comprar en un mundo de agentes, y cuál es el próximo paso correcto: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "cap": "El agente compra en segundos. La pregunta que importa viene antes: ¿quién definió el mandato, el límite y la salida?", "igk": "Comercio agéntico", "igt": "Una compra delegada, en cinco pasos", "s1t": "Define el mandato", "s1p": "Escribes el objetivo, las categorías permitidas y la regla de escalada.", "s2t": "Compara y filtra", "s2p": "El agente busca ofertas y elimina lo que está fuera de los criterios.", "s3t": "Negocia", "s3p": "Las condiciones se prueban contra los límites, incluso con el agente del vendedor.", "s4t": "Cierra la compra", "s4p": "Pago dentro del límite autorizado, con confirmación por encima del valor definido.", "s5t": "Registra y reporta", "s5p": "Cada paso queda grabado y puede auditarse o deshacerse.", "ign": "Sin mandato escrito y sin registro, no hay delegación: hay gasto sin dueño.", "pq": "En el comercio agéntico, no pierdes el control cuando el agente compra. Pierdes el control cuando autorizas sin mandato, sin límite y sin registro.", "pg_title": "Agentes con autonomía de compra y venta: el comercio cuando la máquina decide | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>

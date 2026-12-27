@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentes que criam agentes: a fábrica de software aprendeu a se reproduzir | Julio Esteves</title>
+<meta name="description" content="Agentes que escrevem, testam e publicam outros agentes mudam o trabalho das equipes, a qualidade e a governança. O gargalo deixa de ser construir: passa a ser julgar. A minha previsão.">
+<link rel="canonical" href="https://julioesteves.com/artigos/agentes-que-criam-agentes-fabrica-recursiva/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta property="og:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta property="og:url" content="https://julioesteves.com/artigos/agentes-que-criam-agentes-fabrica-recursiva/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta name="twitter:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Se um agente de IA errar hoje, quem responde?",
+ "description": "Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.",
+ "image": [
+  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2026-12-24",
+ "dateModified": "2026-12-24",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/agentes-que-criam-agentes-fabrica-recursiva/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Se um agente de IA errar hoje, quem responde?",
+   "item": "https://julioesteves.com/artigos/agentes-que-criam-agentes-fabrica-recursiva/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="g01">Agentes que criam agentes: a fábrica de software aprendeu a se reproduzir</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&h=675&auto=format&fit=crop" alt="Fotografia: código em tela, software que escreve software" width="1200" height="675"><figcaption data-i="cap">Quando o custo de criar um agente cai para perto de zero, a pergunta muda: quem decide o que a fábrica produz?</figcaption></figure>
+<div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm">26 de dezembro de 2026 · 8 min de leitura</div></div></div>
+<p class="lede" data-i="g02">Durante décadas, software foi algo que pessoas escreviam, linha a linha, com custo alto e ritmo humano. Depois vieram os agentes que escrevem código. Agora chegamos ao passo seguinte, e ele muda a natureza do problema: agentes que escrevem, testam e publicam outros agentes. A fábrica já não produz só produtos. Produz produtores. E quando a produção se reproduz a si própria, o gargalo deixa de ser a capacidade de construir: passa a ser a capacidade de governar o que foi construído.</p>
+<h2 data-i="g03">A linha de montagem mudou de mãos</h2>
+<p data-i="g04">Veja a sequência com calma. Um humano descreve uma necessidade: um agente para triar pedidos, outro para acompanhar encomendas, outro para preparar relatórios. Um agente construtor recebe a descrição, escolhe as ferramentas, escreve as instruções e o código de ligação, corre os testes que ele próprio gerou e, passando nos critérios definidos, publica o novo agente em produção. O humano, nessa cadeia, apareceu duas vezes: no pedido e na aprovação. Tudo o resto foi máquina a trabalhar para máquina.</p>
+<p data-i="g05">Isto não é um truque de demonstração. É a consequência natural de juntar três capacidades que já existem: gerar código, gerar testes e executar fluxos de publicação. Cada uma, isolada, era uma ajuda. Juntas, formam uma linha de produção. E uma linha de produção tem uma propriedade que devia concentrar a nossa atenção: ela escala sem pedir licença ao organograma. A equipe não precisa de crescer para a frota de agentes crescer. Precisa apenas de deixar a fábrica ligada.</p>
+<h2 data-i="g06">Como funciona a fábrica recursiva</h2>
+<p data-i="g07">A palavra recursiva assusta, mas o mecanismo é prosaico. Há um pedido com intenção e limites. Há um agente construtor que traduz o pedido em especificação. Há geração: instruções, ligações a dados e ferramentas, tratamento de erros. Há verificação: testes contra a especificação, simulações de casos limite, revisão por outro agente com critérios diferentes. E há publicação condicionada: o novo agente só entra em produção se passar nas verificações e se o seu mandato estiver dentro do que foi autorizado. Quando uma destas etapas é saltada, não temos uma fábrica: temos um gerador de risco com boa velocidade.</p>
+<p data-i="g08">Repare onde o humano continua insubstituível nesta descrição: na intenção, nos limites e nos critérios de aceitação. A fábrica executa decisões de desenho; não as inventa. Quando a intenção é vaga, a fábrica produz vaguidão em escala. Quando os critérios de aceitação são fracos, ela produz mediocridade certificada, com testes verdes e tudo. A qualidade do que sai da fábrica recursiva é, no fim, a qualidade das perguntas e dos limites que os humanos souberam escrever antes de a ligar.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i-html="igt">Quatro gerações, <span class="acc">um só gargalo</span>: governação</h3><div class="ig-levels"><div class="lv"><div class="ln" data-i="l1n">0</div><div><b data-i="l1t">O humano escreve o agente</b><p data-i="l1p">Cada agente nasce de trabalho humano direto. A frota cresce ao ritmo da equipe.</p></div></div><div class="lv"><div class="ln" data-i="l2n">1</div><div><b data-i="l2t">O agente ajuda a escrever o próximo</b><p data-i="l2p">O humano continua a desenhar e a rever; a máquina acelera a construção.</p></div></div><div class="lv on"><div class="ln" data-i="l3n">2</div><div><b data-i="l3t">O agente constrói e testa sozinho</b><p data-i="l3p">A publicação depende de critérios de aceitação definidos por humanos, verificados por máquinas.</p></div><span class="act" data-i="lvact">Zona crítica</span></div><div class="lv"><div class="ln" data-i="l4n">3</div><div><b data-i="l4t">A frota propõe os seus próprios agentes</b><p data-i="l4p">Agentes identificam lacunas e propõem novos agentes. Aprovar, limitar e desligar continua a ser decisão humana.</p></div></div></div><p class="ig-note" data-i="igsf">Cada geração multiplica a produção. Nenhuma multiplica, por si só, o julgamento.</p><p class="ig-note" data-i-html="igf">Produzir escala sozinho. <span class="acc">Governar, não</span>.</p></div>
+<h2 data-i="g09">O que muda para as equipes de desenvolvimento</h2>
+<p data-i="g10">Para quem desenvolve software, a tentação é ler isto como uma ameaça ou como uma promessa de folga. Eu leio de outra maneira: o trabalho desloca-se. Escrever o agente artesanal passa a ser a parte menor do trabalho. A parte maior passa a ser desenhar a fábrica: os modelos de agente aprovados, as bibliotecas de ferramentas permitidas, os testes obrigatórios, os limites de mandato que nenhum agente construtor pode ultrapassar. Quem fazia o produto passa a fazer a linha que faz o produto, e a manter a linha honesta.</p>
+<p data-i="g11">Isto também muda o que significa ser bom neste ofício. O valor desloca-se da velocidade de escrita para a qualidade do julgamento: especificar bem, antecipar o caso limite, reconhecer o agente que passou nos testes e mesmo assim não devia existir. Equipes pequenas com uma boa fábrica produzem frotas que antes exigiriam departamentos. Equipes grandes com uma fábrica sem critérios produzem, sobretudo, uma frota maior para governar mal. A vantagem não está no número de agentes: está na relação entre agentes úteis e agentes que alguém consegue explicar.</p>
+<aside class="pullq"><p data-i="pq">Quando criar um agente custa quase nada, o escasso deixa de ser o agente. O escasso passa a ser o julgamento sobre que agentes merecem existir.</p></aside>
+<h2 data-i="g12">Qualidade: quem testa o testador?</h2>
+<p data-i="g13">A pergunta mais incómoda da fábrica recursiva não é técnica, é lógica: se o mesmo sistema escreve o agente e escreve os testes do agente, os testes provam o quê? Provam que o agente faz o que o construtor entendeu. Não provam que o construtor entendeu bem. Um erro de interpretação na especificação atravessa a geração e a verificação ao mesmo tempo, consistente e invisível, como um erro de tradução que aparece igual no texto e na sua revisão feita pelo mesmo tradutor.</p>
+<p data-i="g14">A resposta séria passa por separar quem constrói de quem verifica: modelos diferentes, critérios escritos por humanos, testes de comportamento em condições reais e amostras revistas por pessoas. E passa por aceitar um limite: a verificação automática certifica conformidade com a especificação, não acerto da especificação. Por isso a especificação, esse documento que tantas equipes tratam como burocracia, torna-se a peça mais valiosa da fábrica. Nela vive, ou não vive, a intenção humana.</p>
+<h2 data-i="g15">Governança: o gargalo muda de lugar</h2>
+<p data-i="g16">Cada agente criado por outro agente continua a precisar do que qualquer agente precisa: identidade própria, dono nomeado, permissões mínimas, registo do que faz e um botão de paragem que funcione. A diferença é a escala e a velocidade. Um inventário revisto uma vez por trimestre não acompanha uma fábrica que publica todos os dias. A governança tem de entrar na linha de produção: nenhum agente nasce sem registo, nenhum nasce com permissões acima do modelo aprovado, nenhum nasce sem data de revisão. Governar deixa de ser uma auditoria posterior e passa a ser uma propriedade da fábrica.</p>
+<p data-i="g17">Há ainda a pergunta da proliferação. Criar passa a ser tão barato que a tentação é criar para tudo: um agente por tarefa, por exceção, por capricho de uma tarde. Frotas assim envelhecem mal: agentes duplicados, agentes órfãos cujo pedido original já ninguém recorda, agentes que interagem entre si de formas que ninguém desenhou. A disciplina nova é a da escassez artificial: cada agente tem de justificar a existência, ter um custo de manutenção reconhecido e uma morte prevista. Uma fábrica saudável também sabe descontinuar.</p>
+<h2 data-i="g18">A minha previsão</h2>
+<p data-i="g19">A minha aposta é esta: dentro de poucos anos, a maioria dos agentes em produção nas empresas que levam isto a sério terá sido construída por outros agentes, a partir de modelos aprovados, e isso será tão banal como hoje é gerar código com assistência. Prevejo que o diferencial competitivo se desloca da construção para duas capacidades raras: escrever especificações e critérios de aceitação excelentes, e operar a governança dentro da linha de produção. As equipes vencedoras não serão as que têm mais agentes. Serão as que conseguem dizer, de cada agente da frota, por que ele existe, o que ele pode fazer e como ele se desliga.</p>
+<p data-i="g20">Para as pessoas, a consequência da minha previsão é direta: o trabalho de construir agentes um a um vai valer cada vez menos, e o trabalho de julgar, especificar e governar vai valer cada vez mais. Quem aprender a escrever a intenção com precisão e a verificar com independência torna-se o operador da fábrica. Quem ficar apenas a executar a etapa que a fábrica já executa sozinha está a competir com a linha de produção no terreno dela, e esse é um jogo que eu não aconselho ninguém a jogar.</p>
+<hr>
+<p><strong>Julio Esteves</strong></p>
+<p data-i-html="g21"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment mostra em que nível a sua organização está, incluindo se a produção e a supervisão de agentes têm critérios e donos definidos, e qual é o próximo passo certo: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "cap": "When the cost of creating an agent falls close to zero, the question changes: who decides what the factory produces?", "igk": "The recursive factory", "g01": "Agents that create agents: the software factory learned to reproduce itself", "g02": "For decades, software was something people wrote, line by line, at high cost and at a human pace. Then came the agents that write code. Now we reach the next step, and it changes the nature of the problem: agents that write, test and publish other agents. The factory no longer produces only products. It produces producers. And when production reproduces itself, the bottleneck stops being the ability to build: it becomes the ability to govern what was built.", "g03": "The assembly line changed hands", "g04": "Look at the sequence calmly. A human describes a need: an agent to triage requests, another to track orders, another to prepare reports. A builder agent receives the description, chooses the tools, writes the instructions and the integration code, runs the tests it generated itself and, passing the defined criteria, publishes the new agent into production. The human, in this chain, appeared twice: in the request and in the approval. Everything else was machine working for machine.", "g05": "This is not a demonstration trick. It is the natural consequence of joining three capabilities that already exist: generating code, generating tests and executing publishing flows. Each one, alone, was a helper. Together, they form a production line. And a production line has a property that should concentrate our attention: it scales without asking the org chart for permission. The team does not need to grow for the fleet of agents to grow. It only needs to leave the factory switched on.", "g06": "How the recursive factory works", "g07": "The word recursive sounds frightening, but the mechanism is prosaic. There is a request with intent and limits. There is a builder agent that translates the request into a specification. There is generation: instructions, connections to data and tools, error handling. There is verification: tests against the specification, simulations of edge cases, review by another agent with different criteria. And there is conditional publishing: the new agent only enters production if it passes the checks and if its mandate is within what was authorised. When one of these steps is skipped, we do not have a factory: we have a risk generator with good speed.", "g08": "Notice where the human remains irreplaceable in this description: in the intent, in the limits and in the acceptance criteria. The factory executes design decisions; it does not invent them. When the intent is vague, the factory produces vagueness at scale. When the acceptance criteria are weak, it produces certified mediocrity, with green tests and all. The quality of what leaves the recursive factory is, in the end, the quality of the questions and limits that humans knew how to write before switching it on.", "igt": "Four generations, <span class=\"acc\">one single bottleneck</span>: governance", "igsf": "Each generation multiplies production. None of them, by itself, multiplies judgement.", "l1n": "0", "l1t": "The human writes the agent", "l1p": "Each agent is born from direct human work. The fleet grows at the pace of the team.", "l2n": "1", "l2t": "The agent helps write the next one", "l2p": "The human still designs and reviews; the machine speeds up the building.", "l3n": "2", "l3t": "The agent builds and tests on its own", "l3p": "Publishing depends on acceptance criteria defined by humans and checked by machines.", "l4n": "3", "l4t": "The fleet proposes its own agents", "l4p": "Agents identify gaps and propose new agents. Approving, limiting and switching off remains a human decision.", "igf": "Producing scales on its own. <span class=\"acc\">Governing does not</span>.", "g09": "What changes for development teams", "g10": "For those who build software, the temptation is to read this as a threat or as a promise of free time. I read it differently: the work moves. Writing the handcrafted agent becomes the smaller part of the job. The bigger part becomes designing the factory: the approved agent templates, the libraries of permitted tools, the mandatory tests, the mandate limits that no builder agent may cross. Whoever made the product now makes the line that makes the product, and keeps the line honest.", "g11": "This also changes what it means to be good at this craft. Value moves from writing speed to the quality of judgement: specifying well, anticipating the edge case, recognising the agent that passed the tests and still should not exist. Small teams with a good factory produce fleets that once required departments. Large teams with a factory without criteria produce, above all, a bigger fleet to govern badly. The advantage is not in the number of agents: it is in the ratio between useful agents and agents somebody can explain.", "pq": "When creating an agent costs almost nothing, the scarce thing stops being the agent. The scarce thing becomes the judgement about which agents deserve to exist.", "g12": "Quality: who tests the tester?", "g13": "The most uncomfortable question of the recursive factory is not technical, it is logical: if the same system writes the agent and writes the agent's tests, what do the tests prove? They prove the agent does what the builder understood. They do not prove the builder understood correctly. An interpretation error in the specification passes through generation and verification at the same time, consistent and invisible, like a translation error that appears identically in the text and in its review done by the same translator.", "g14": "The serious answer involves separating who builds from who verifies: different models, criteria written by humans, behaviour tests under real conditions and samples reviewed by people. And it involves accepting a limit: automatic verification certifies conformity with the specification, not the correctness of the specification. That is why the specification, that document so many teams treat as bureaucracy, becomes the most valuable piece of the factory. In it lives, or does not live, the human intent.", "g15": "Governance: the bottleneck moves", "g16": "Every agent created by another agent still needs what any agent needs: its own identity, a named owner, minimum permissions, a record of what it does and a stop button that works. The difference is scale and speed. An inventory reviewed once a quarter cannot keep up with a factory that publishes every day. Governance has to enter the production line: no agent is born unregistered, none is born with permissions above the approved template, none is born without a review date. Governing stops being a later audit and becomes a property of the factory.", "g17": "There is also the question of proliferation. Creating becomes so cheap that the temptation is to create for everything: an agent per task, per exception, per afternoon whim. Fleets like that age badly: duplicate agents, orphan agents whose original request nobody remembers, agents interacting with each other in ways nobody designed. The new discipline is artificial scarcity: each agent must justify its existence, carry a recognised maintenance cost and have a planned death. A healthy factory also knows how to discontinue.", "g18": "My prediction", "g19": "My bet is this: within a few years, most agents in production at companies that take this seriously will have been built by other agents, from approved templates, and that will be as ordinary as generating code with assistance is today. I predict the competitive edge moves from building to two rare capabilities: writing excellent specifications and acceptance criteria, and operating governance inside the production line. The winning teams will not be the ones with the most agents. They will be the ones that can say, for every agent in the fleet, why it exists, what it may do and how it is switched off.", "g20": "For people, the consequence of my prediction is direct: the work of building agents one by one will be worth less and less, and the work of judging, specifying and governing will be worth more and more. Whoever learns to write intent with precision and to verify with independence becomes the operator of the factory. Whoever stays only executing the step the factory already executes on its own is competing with the production line on its own ground, and that is a game I do not advise anyone to play.", "g21": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment shows which level your organisation is at, including whether the production and supervision of agents have defined criteria and owners, and what the right next step is: <a href=\"/avaliacao/\">get the free assessment</a>.", "lvact": "Critical zone", "pg_title": "Agents that create agents: the software factory learned to reproduce itself | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "cap": "Cuando el costo de crear un agente cae cerca de cero, la pregunta cambia: ¿quién decide lo que produce la fábrica?", "igk": "La fábrica recursiva", "g01": "Agentes que crean agentes: la fábrica de software aprendió a reproducirse", "g02": "Durante décadas, el software fue algo que las personas escribían, línea a línea, con un costo alto y a ritmo humano. Después llegaron los agentes que escriben código. Ahora llegamos al paso siguiente, y cambia la naturaleza del problema: agentes que escriben, prueban y publican otros agentes. La fábrica ya no produce solo productos. Produce productores. Y cuando la producción se reproduce a sí misma, el cuello de botella deja de ser la capacidad de construir: pasa a ser la capacidad de gobernar lo construido.", "g03": "La línea de montaje cambió de manos", "g04": "Mira la secuencia con calma. Un humano describe una necesidad: un agente para clasificar pedidos, otro para seguir envíos, otro para preparar informes. Un agente constructor recibe la descripción, elige las herramientas, escribe las instrucciones y el código de conexión, ejecuta las pruebas que él mismo generó y, superando los criterios definidos, publica el nuevo agente en producción. El humano, en esa cadena, apareció dos veces: en el pedido y en la aprobación. Todo lo demás fue máquina trabajando para máquina.", "g05": "Esto no es un truco de demostración. Es la consecuencia natural de unir tres capacidades que ya existen: generar código, generar pruebas y ejecutar flujos de publicación. Cada una, por separado, era una ayuda. Juntas, forman una línea de producción. Y una línea de producción tiene una propiedad que debería concentrar nuestra atención: escala sin pedir permiso al organigrama. El equipo no necesita crecer para que la flota de agentes crezca. Solo necesita dejar la fábrica encendida.", "g06": "Cómo funciona la fábrica recursiva", "g07": "La palabra recursiva asusta, pero el mecanismo es prosaico. Hay un pedido con intención y límites. Hay un agente constructor que traduce el pedido en una especificación. Hay generación: instrucciones, conexiones a datos y herramientas, tratamiento de errores. Hay verificación: pruebas contra la especificación, simulaciones de casos límite, revisión por otro agente con criterios diferentes. Y hay publicación condicionada: el nuevo agente solo entra en producción si supera las verificaciones y si su mandato está dentro de lo autorizado. Cuando una de estas etapas se salta, no tenemos una fábrica: tenemos un generador de riesgo con buena velocidad.", "g08": "Fíjate dónde el humano sigue siendo insustituible en esta descripción: en la intención, en los límites y en los criterios de aceptación. La fábrica ejecuta decisiones de diseño; no las inventa. Cuando la intención es vaga, la fábrica produce vaguedad a escala. Cuando los criterios de aceptación son débiles, produce mediocridad certificada, con pruebas en verde y todo. La calidad de lo que sale de la fábrica recursiva es, al final, la calidad de las preguntas y los límites que los humanos supieron escribir antes de encenderla.", "igt": "Cuatro generaciones, <span class=\"acc\">un solo cuello de botella</span>: la gobernanza", "igsf": "Cada generación multiplica la producción. Ninguna multiplica, por sí sola, el juicio.", "l1n": "0", "l1t": "El humano escribe el agente", "l1p": "Cada agente nace del trabajo humano directo. La flota crece al ritmo del equipo.", "l2n": "1", "l2t": "El agente ayuda a escribir el siguiente", "l2p": "El humano sigue diseñando y revisando; la máquina acelera la construcción.", "l3n": "2", "l3t": "El agente construye y prueba solo", "l3p": "La publicación depende de criterios de aceptación definidos por humanos y verificados por máquinas.", "l4n": "3", "l4t": "La flota propone sus propios agentes", "l4p": "Los agentes identifican vacíos y proponen nuevos agentes. Aprobar, limitar y apagar sigue siendo una decisión humana.", "igf": "Producir escala solo. <span class=\"acc\">Gobernar, no</span>.", "g09": "Lo que cambia para los equipos de desarrollo", "g10": "Para quien desarrolla software, la tentación es leer esto como una amenaza o como una promesa de tiempo libre. Yo lo leo de otra manera: el trabajo se desplaza. Escribir el agente artesanal pasa a ser la parte menor del trabajo. La parte mayor pasa a ser diseñar la fábrica: las plantillas de agente aprobadas, las bibliotecas de herramientas permitidas, las pruebas obligatorias, los límites de mandato que ningún agente constructor puede sobrepasar. Quien hacía el producto pasa a hacer la línea que hace el producto, y a mantener la línea honesta.", "g11": "Esto también cambia lo que significa ser bueno en este oficio. El valor se desplaza de la velocidad de escritura a la calidad del juicio: especificar bien, anticipar el caso límite, reconocer al agente que superó las pruebas y aun así no debería existir. Equipos pequeños con una buena fábrica producen flotas que antes exigirían departamentos. Equipos grandes con una fábrica sin criterios producen, sobre todo, una flota mayor para gobernar mal. La ventaja no está en el número de agentes: está en la relación entre agentes útiles y agentes que alguien consigue explicar.", "pq": "Cuando crear un agente cuesta casi nada, lo escaso deja de ser el agente. Lo escaso pasa a ser el juicio sobre qué agentes merecen existir.", "g12": "Calidad: ¿quién prueba al que prueba?", "g13": "La pregunta más incómoda de la fábrica recursiva no es técnica, es lógica: si el mismo sistema escribe el agente y escribe las pruebas del agente, ¿qué demuestran las pruebas? Demuestran que el agente hace lo que el constructor entendió. No demuestran que el constructor entendió bien. Un error de interpretación en la especificación atraviesa la generación y la verificación al mismo tiempo, consistente e invisible, como un error de traducción que aparece igual en el texto y en su revisión hecha por el mismo traductor.", "g14": "La respuesta seria pasa por separar a quien construye de quien verifica: modelos diferentes, criterios escritos por humanos, pruebas de comportamiento en condiciones reales y muestras revisadas por personas. Y pasa por aceptar un límite: la verificación automática certifica la conformidad con la especificación, no el acierto de la especificación. Por eso la especificación, ese documento que tantos equipos tratan como burocracia, se vuelve la pieza más valiosa de la fábrica. En ella vive, o no vive, la intención humana.", "g15": "Gobernanza: el cuello de botella cambia de lugar", "g16": "Cada agente creado por otro agente sigue necesitando lo que cualquier agente necesita: identidad propia, dueño nombrado, permisos mínimos, registro de lo que hace y un botón de parada que funcione. La diferencia es la escala y la velocidad. Un inventario revisado una vez por trimestre no acompaña a una fábrica que publica todos los días. La gobernanza tiene que entrar en la línea de producción: ningún agente nace sin registro, ninguno nace con permisos por encima de la plantilla aprobada, ninguno nace sin fecha de revisión. Gobernar deja de ser una auditoría posterior y pasa a ser una propiedad de la fábrica.", "g17": "Está también la pregunta de la proliferación. Crear se vuelve tan barato que la tentación es crear para todo: un agente por tarea, por excepción, por capricho de una tarde. Las flotas así envejecen mal: agentes duplicados, agentes huérfanos cuyo pedido original ya nadie recuerda, agentes que interactúan entre sí de formas que nadie diseñó. La nueva disciplina es la de la escasez artificial: cada agente tiene que justificar su existencia, tener un costo de mantenimiento reconocido y una muerte prevista. Una fábrica sana también sabe descontinuar.", "g18": "Mi previsión", "g19": "Mi apuesta es esta: dentro de pocos años, la mayoría de los agentes en producción en las empresas que se toman esto en serio habrá sido construida por otros agentes, a partir de plantillas aprobadas, y eso será tan banal como hoy es generar código con asistencia. Preveo que la ventaja competitiva se desplaza de la construcción a dos capacidades raras: escribir especificaciones y criterios de aceptación excelentes, y operar la gobernanza dentro de la línea de producción. Los equipos ganadores no serán los que tengan más agentes. Serán los que consigan decir, de cada agente de la flota, por qué existe, qué puede hacer y cómo se apaga.", "g20": "Para las personas, la consecuencia de mi previsión es directa: el trabajo de construir agentes uno a uno valdrá cada vez menos, y el trabajo de juzgar, especificar y gobernar valdrá cada vez más. Quien aprenda a escribir la intención con precisión y a verificar con independencia se convierte en el operador de la fábrica. Quien se quede solo ejecutando la etapa que la fábrica ya ejecuta sola está compitiendo con la línea de producción en su propio terreno, y ese es un juego que no aconsejo jugar a nadie.", "g21": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment muestra en qué nivel está tu organización, incluido si la producción y la supervisión de agentes tienen criterios y dueños definidos, y cuál es el próximo paso correcto: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "lvact": "Zona crítica", "pg_title": "Agentes que crean agentes: la fábrica de software aprendió a reproducirse | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>

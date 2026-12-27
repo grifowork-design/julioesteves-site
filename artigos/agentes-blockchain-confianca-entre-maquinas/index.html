@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentes e blockchain: quem garante a palavra de uma máquina? | Julio Esteves</title>
+<meta name="description" content="Agentes que negociam com agentes precisam de identidade, mandato, reputação verificável e liquidação. Onde o problema é real, onde há exagero, e a minha previsão.">
+<link rel="canonical" href="https://julioesteves.com/artigos/agentes-blockchain-confianca-entre-maquinas/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta property="og:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta property="og:url" content="https://julioesteves.com/artigos/agentes-blockchain-confianca-entre-maquinas/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta name="twitter:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Se um agente de IA errar hoje, quem responde?",
+ "description": "Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.",
+ "image": [
+  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2026-12-24",
+ "dateModified": "2026-12-24",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/agentes-blockchain-confianca-entre-maquinas/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Se um agente de IA errar hoje, quem responde?",
+   "item": "https://julioesteves.com/artigos/agentes-blockchain-confianca-entre-maquinas/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="g01">Agentes e blockchain: quem garante a palavra de uma máquina?</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=1200&h=675&auto=format&fit=crop" alt="Fotografia: representação digital de blocos ligados em rede, confiança entre máquinas" width="1200" height="675"><figcaption data-i="cap">Entre máquinas não há aperto de mão. Há identidade, histórico e registo que ninguém reescreve sozinho.</figcaption></figure>
+<div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm">26 de dezembro de 2026 · 8 min de leitura</div></div></div>
+<p class="lede" data-i="g02">Quando uma pessoa promete, você avalia a pessoa: conhece o nome, o histórico, a reputação que ela construiu e o que ela perde se faltar à palavra. Quando quem promete é um agente de software, nada disso existe por defeito. O agente não tem nome próprio, não tem passado verificável e não tem nada a perder. É aqui, e não no entusiasmo com criptomoedas, que a conversa sobre agentes e blockchain começa a fazer sentido para mim.</p>
+<h2 data-i="g03">A palavra de uma máquina vale o que o seu histórico prova</h2>
+<p data-i="g04">Pense no que já está acontecendo. Agentes começam a negociar com agentes: um agente de compras pede cotações, outro responde com preço e prazo, um terceiro verifica disponibilidade e fecha a encomenda. Do lado humano, ninguém participou da conversa. A pergunta que eu faço é simples: em nome de quem cada um deles falou, com que mandato, e onde fica registado o que foi combinado?</p>
+<p data-i="g05">Entre empresas humanas, a confiança apoia-se em camadas antigas: contrato social, conta bancária, reputação de mercado, tribunais. Entre máquinas, essas camadas não funcionam à velocidade da máquina. Um agente pode fazer centenas de interações enquanto um humano ainda está abrindo o email. Se cada interação exigir a verificação manual de sempre, o agente perde a razão de existir. Se nenhuma exigir verificação, criamos um sistema rápido e cego. A saída não é escolher entre velocidade e confiança: é construir a confiança dentro da própria infraestrutura.</p>
+<h2 data-i="g06">O primeiro problema é identidade: quem é este agente?</h2>
+<p data-i="g07">Antes de reputação e de pagamento, há uma pergunta anterior: como é que um agente prova que é quem diz ser, e que age por conta de quem diz agir? Hoje, a maioria dos agentes identifica-se com chaves de acesso emprestadas de sistemas pensados para humanos ou para aplicações tradicionais. É uma solução frágil: a chave pode ser copiada, o mandato não está escrito em lado nenhum legível pela outra parte, e ninguém consegue distinguir um agente legítimo de uma imitação bem feita.</p>
+<p data-i="g08">Identidade de agente, levada a sério, tem quatro componentes que precisam de existir juntos:</p>
+<ul><li data-i="g09">Um identificador próprio e persistente, que acompanha o agente ao longo da sua vida e não se confunde com o do seu criador.</li><li data-i="g10">Um mandato verificável: quem o colocou a correr, com que limites, para que fins e até quando.</li><li data-i="g11">Uma ligação pública ao responsável humano ou à organização que responde por ele.</li><li data-i="g12">Um registo de revogação: se o mandato acaba ou é abusado, a identidade deixa de valer de imediato.</li></ul>
+<p data-i="g13">É neste ponto que os registos distribuídos entram na conversa com uma função concreta, e não como slogan. Um registo partilhado, que nenhuma das partes controla sozinha, é um lugar plausível para publicar identidades, mandatos e revogações que qualquer contraparte pode verificar sem pedir permissão. Não é a única arquitetura possível, e eu não afirmo que seja a vencedora. Afirmo que o problema que ela tenta resolver é real e está por resolver na maioria das implementações que vejo.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i-html="igt">As quatro camadas da <span class="acc">palavra de uma máquina</span></h3><div class="ig-flow"><div class="ig-step"><div class="n">1</div><b data-i="s1t">Identidade</b><span data-i="s1p">O agente prova quem é e por conta de quem age, com identificador próprio e mandato verificável.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">2</div><b data-i="s2t">Reputação</b><span data-i="s2p">O histórico de interações fica registado e pode ser consultado por qualquer contraparte futura.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">3</div><b data-i="s3t">Contrato</b><span data-i="s3p">O combinado é escrito em formato legível por máquina, com condições, limites e consequências.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">4</div><b data-i="s4t">Liquidação</b><span data-i="s4p">O pagamento acontece quando a entrega se confirma, segundo as regras que ambos aceitaram.</span></div></div><p class="ig-note" data-i="igsf">Sem a primeira camada, nenhuma das outras se sustenta.</p><p class="ig-note" data-i-html="igf">Identidade primeiro. <span class="acc">O resto é consequência</span>.</p></div>
+<h2 data-i="g14">Reputação: a ficha que a máquina não pode reescrever</h2>
+<p data-i="g15">Resolvida a identidade, vem a segunda camada: reputação. No mundo humano, a reputação é difusa, vive em referências, avaliações e memória de mercado. No mundo dos agentes, ela pode ser um registo: quantas interações completou, quantas falhou, que disputas teve e como as resolveu. Se esse registo estiver sob o controlo do próprio agente ou do seu dono, vale pouco: ninguém acredita numa ficha que o avaliado pode editar.</p>
+<p data-i="g16">Aqui o meu critério é pragmático. Reputação verificável interessa quando há escolha: um agente de compras que pode escolher entre dezenas de agentes vendedores precisa de um sinal que não seja marketing. O histórico registado por terceiros, em infraestrutura partilhada, é esse sinal. E tem um efeito secundário saudável: quem sabe que o histórico o acompanha comporta-se melhor. A reputação deixa de ser um discurso e passa a ser um ativo que se constrói interação a interação, e que se pode perder.</p>
+<aside class="pullq"><p data-i="pq">Uma máquina não tem palavra. Tem identidade, mandato e histórico. É isso que a outra máquina vai verificar.</p></aside>
+<h2 data-i="g17">Pagamentos entre máquinas: onde o problema deixa de ser teórico</h2>
+<p data-i="g18">A terceira camada é a que separa a conversa séria da conversa de conferência: dinheiro. Um agente que encomenda precisa de pagar. Os trilhos de pagamento tradicionais foram desenhados para humanos e empresas com contas, cartões e aprovações manuais, e funcionam mal para pagamentos pequenos, frequentes e automáticos entre sistemas. É por isso que a liquidação programável, em que o pagamento se executa quando a condição acordada se verifica, atrai tanta atenção neste debate: ela encaixa na forma como as máquinas já trabalham, por condições e eventos.</p>
+<p data-i="g19">Mas repare no que a liquidação programável não resolve. Ela executa o combinado com precisão; não julga se o combinado era justo, nem se a entrega corresponde ao espírito do acordo. Contratos legíveis por máquina são ótimos a verificar condições objetivas: chegou, não chegou, dentro do prazo, fora do prazo. São fracos em tudo o que é ambíguo, e o comércio real está cheio de ambiguidade. Quem decide a disputa continua a ser, no fim da cadeia, uma pessoa ou uma instituição. A máquina acelera a execução; não aboliu o julgamento.</p>
+<h2 data-i="g20">Onde eu sou cético: a tecnologia não é a confiança</h2>
+<p data-i="g21">Dito isto, deixo o meu ceticismo registado com a mesma clareza. Boa parte do discurso que junta agentes e blockchain vende a tecnologia como se ela fosse, em si, a confiança. Não é. Um registo imutável de uma mentira continua a ser uma mentira, apenas mais bem arquivada. Se a identidade foi atribuída sem verificação séria na origem, se o mandato foi mal definido por quem o emitiu, o registo distribuído preserva o erro com uma fidelidade impressionante. Lixo registado para sempre continua a ser lixo.</p>
+<p data-i="g22">Há também exagero na urgência. A maioria das empresas ainda está a resolver o básico: que agentes tem, com que permissões, sob a supervisão de quem. Para interações dentro da mesma empresa, ou entre parceiros com contrato humano assinado, a infraestrutura pesada de confiança entre máquinas é, hoje, um canhão para um problema de pistola de água. Onde o problema é real é na fronteira aberta: agentes de organizações diferentes, sem relação prévia, a transacionar à escala. É aí que identidade e liquidação verificáveis deixam de ser moda e passam a ser pré-condição.</p>
+<h2 data-i="g23">A minha previsão</h2>
+<p data-i="g24">A minha aposta é a seguinte: nos próximos anos, a identidade de agente torna-se uma camada obrigatória, tal como o certificado de um site se tornou obrigatório para o comércio na web. Prevejo que os primeiros padrões a ganhar escala serão os mais chatos e úteis: identificadores verificáveis, mandatos com limites legíveis por máquina e registos de reputação alimentados por contrapartes, e que a liquidação automática cresce primeiro onde os valores são pequenos e as condições são objetivas. A tecnologia de registo que vence cada camada é, para mim, a parte menos importante da história.</p>
+<p data-i="g25">Para as empresas, a consequência prática da minha previsão é esta: o seu agente vai ser avaliado como a sua empresa é avaliada hoje, por identidade, histórico e comportamento, só que de forma automática e contínua. Quem começar já a dar aos seus agentes identidade clara, mandato escrito e registo limpo está a construir o ativo que as outras máquinas vão consultar amanhã. Quem deixar os agentes anónimos e sem mandato vai descobrir que, na economia entre máquinas, o anonimato não é liberdade: é exclusão da lista de contrapartes aceites.</p>
+<hr>
+<p><strong>Julio Esteves</strong></p>
+<p data-i-html="g26"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment mostra em que nível a sua organização está, incluindo se os seus agentes têm identidade, mandato e supervisão definidos, e qual é o próximo passo certo: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "cap": "Between machines there is no handshake. There is identity, track record and a record that nobody rewrites alone.", "igk": "Trust between machines", "g01": "AI agents and blockchain: who vouches for the word of a machine?", "g02": "When a person makes a promise, you assess the person: you know their name, their track record, the reputation they built and what they lose if they break their word. When the one promising is a software agent, none of that exists by default. The agent has no name of its own, no verifiable past and nothing to lose. It is here, and not in the excitement about cryptocurrencies, that the conversation about agents and blockchain starts to make sense to me.", "g03": "The word of a machine is worth what its track record proves", "g04": "Think about what is already happening. Agents are starting to negotiate with agents: a purchasing agent requests quotes, another replies with price and deadline, a third checks availability and closes the order. On the human side, nobody took part in the conversation. The question I ask is simple: on whose behalf did each of them speak, with what mandate, and where is what was agreed recorded?", "g05": "Between human companies, trust rests on old layers: articles of association, a bank account, market reputation, courts. Between machines, those layers do not work at machine speed. An agent can carry out hundreds of interactions while a human is still opening the email. If every interaction requires the usual manual verification, the agent loses its reason to exist. If none requires verification, we create a fast and blind system. The way out is not choosing between speed and trust: it is building trust into the infrastructure itself.", "g06": "The first problem is identity: who is this agent?", "g07": "Before reputation and payment, there is a prior question: how does an agent prove it is who it claims to be, and that it acts on behalf of who it claims to act for? Today, most agents identify themselves with access keys borrowed from systems designed for humans or for traditional applications. It is a fragile solution: the key can be copied, the mandate is not written anywhere readable by the other party, and nobody can tell a legitimate agent from a well-made imitation.", "g08": "Agent identity, taken seriously, has four components that need to exist together:", "g09": "An identifier of its own that persists, following the agent throughout its life and not to be confused with its creator's.", "g10": "A verifiable mandate: who set it running, with what limits, for what purposes and until when.", "g11": "A public link to the human or the organisation that answers for it.", "g12": "A revocation record: if the mandate ends or is abused, the identity stops being valid immediately.", "g13": "It is at this point that distributed ledgers enter the conversation with a concrete function, not as a slogan. A shared record, which no party controls alone, is a plausible place to publish identities, mandates and revocations that any counterparty can verify without asking permission. It is not the only possible architecture, and I do not claim it will be the winner. I claim that the problem it tries to solve is real and remains unsolved in most implementations I see.", "igt": "The four layers of the <span class=\"acc\">word of a machine</span>", "igsf": "Without the first layer, none of the others holds up.", "s1t": "Identity", "s1p": "The agent proves who it is and on whose behalf it acts, with its own identifier and a verifiable mandate.", "s2t": "Reputation", "s2p": "The track record of interactions is recorded and can be checked by any future counterparty.", "s3t": "Agreement", "s3p": "What was agreed is written in machine-readable form, with conditions, limits and consequences.", "s4t": "Settlement", "s4p": "Payment happens when delivery is confirmed, under the rules both sides accepted.", "igf": "Identity first. <span class=\"acc\">The rest follows</span>.", "g14": "Reputation: the record the machine cannot rewrite", "g15": "Once identity is solved, comes the second layer: reputation. In the human world, reputation is diffuse, living in references, reviews and market memory. In the world of agents, it can be a record: how many interactions it completed, how many it failed, which disputes it had and how it resolved them. If that record is under the control of the agent itself or its owner, it is worth little: nobody trusts a record that the one being rated can edit.", "g16": "Here my criterion is pragmatic. Verifiable reputation matters when there is a choice: a purchasing agent that can choose among dozens of selling agents needs a signal that is not marketing. A track record recorded by third parties, on shared infrastructure, is that signal. And it has a healthy side effect: whoever knows the record follows them behaves better. Reputation stops being a speech and becomes an asset built interaction by interaction, and one that can be lost.", "pq": "A machine has no word to give. It has identity, mandate and track record. That is what the other machine will verify.", "g17": "Payments between machines: where the problem stops being theoretical", "g18": "The third layer is the one that separates the serious conversation from the conference conversation: money. An agent that orders needs to pay. Traditional payment rails were designed for humans and companies with accounts, cards and manual approvals, and they work badly for small, frequent and automatic payments between systems. That is why programmable settlement, where payment executes when the agreed condition is verified, draws so much attention in this debate: it fits the way machines already work, by conditions and events.", "g19": "But notice what programmable settlement does not solve. It executes what was agreed with precision; it does not judge whether the agreement was fair, nor whether the delivery matches the spirit of the deal. Machine-readable contracts are great at verifying objective conditions: arrived, not arrived, on time, late. They are weak at everything ambiguous, and real commerce is full of ambiguity. Who decides the dispute is still, at the end of the chain, a person or an institution. The machine speeds up execution; it did not abolish judgement.", "g20": "Where I am sceptical: the technology is not the trust", "g21": "That said, I put my scepticism on record with the same clarity. Much of the discourse joining agents and blockchain sells the technology as if it were, in itself, trust. It is not. An immutable record of a lie is still a lie, only better archived. If the identity was issued without serious verification at the origin, if the mandate was poorly defined by whoever issued it, the distributed ledger preserves the error with impressive fidelity. Garbage recorded forever is still garbage.", "g22": "There is also exaggeration in the urgency. Most companies are still solving the basics: which agents they have, with what permissions, under whose supervision. For interactions inside the same company, or between partners with a signed human contract, heavy machine-to-machine trust infrastructure is, today, a cannon aimed at a water-pistol problem. Where the problem is real is at the open frontier: agents from different organisations, with no prior relationship, transacting at scale. That is where verifiable identity and settlement stop being fashion and become a precondition.", "g23": "My prediction", "g24": "My bet is the following: in the coming years, agent identity becomes a mandatory layer, just as a website certificate became mandatory for commerce on the web. I predict that the first standards to gain scale will be the most boring and useful ones: verifiable identifiers, mandates with machine-readable limits and reputation records fed by counterparties, and that automatic settlement grows first where amounts are small and conditions are objective. The ledger technology that wins each layer is, to me, the least important part of the story.", "g25": "For companies, the practical consequence of my prediction is this: your agent will be assessed the way your company is assessed today, by identity, track record and behaviour, only automatically and continuously. Whoever starts now giving their agents clear identity, a written mandate and a clean record is building the asset that other machines will consult tomorrow. Whoever leaves agents anonymous and without a mandate will discover that, in the machine-to-machine economy, anonymity is not freedom: it is exclusion from the list of accepted counterparties.", "g26": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment shows which level your organisation is at, including whether your agents have defined identity, mandate and supervision, and what the right next step is: <a href=\"/avaliacao/\">get the free assessment</a>.", "pg_title": "AI agents and blockchain: who vouches for the word of a machine? | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "cap": "Entre máquinas no hay apretón de manos. Hay identidad, historial y un registro que nadie reescribe solo.", "igk": "Confianza entre máquinas", "g01": "Agentes y blockchain: ¿quién garantiza la palabra de una máquina?", "g02": "Cuando una persona promete, evalúas a la persona: conoces su nombre, su historial, la reputación que construyó y lo que pierde si falta a su palabra. Cuando quien promete es un agente de software, nada de eso existe por defecto. El agente no tiene nombre propio, no tiene un pasado verificable y no tiene nada que perder. Es aquí, y no en el entusiasmo con las criptomonedas, donde la conversación sobre agentes y blockchain empieza a tener sentido para mí.", "g03": "La palabra de una máquina vale lo que su historial demuestra", "g04": "Piensa en lo que ya está ocurriendo. Los agentes empiezan a negociar con agentes: un agente de compras pide cotizaciones, otro responde con precio y plazo, un tercero verifica la disponibilidad y cierra el pedido. Del lado humano, nadie participó en la conversación. La pregunta que hago es simple: ¿en nombre de quién habló cada uno, con qué mandato, y dónde queda registrado lo acordado?", "g05": "Entre empresas humanas, la confianza se apoya en capas antiguas: contrato social, cuenta bancaria, reputación de mercado, tribunales. Entre máquinas, esas capas no funcionan a la velocidad de la máquina. Un agente puede realizar cientos de interacciones mientras un humano todavía está abriendo el correo. Si cada interacción exige la verificación manual de siempre, el agente pierde su razón de existir. Si ninguna la exige, creamos un sistema rápido y ciego. La salida no es elegir entre velocidad y confianza: es construir la confianza dentro de la propia infraestructura.", "g06": "El primer problema es la identidad: ¿quién es este agente?", "g07": "Antes de la reputación y del pago, hay una pregunta previa: ¿cómo demuestra un agente que es quien dice ser, y que actúa por cuenta de quien dice actuar? Hoy, la mayoría de los agentes se identifica con claves de acceso tomadas de sistemas pensados para humanos o para aplicaciones tradicionales. Es una solución frágil: la clave puede copiarse, el mandato no está escrito en ningún lugar legible por la otra parte, y nadie consigue distinguir un agente legítimo de una imitación bien hecha.", "g08": "La identidad de agente, tomada en serio, tiene cuatro componentes que deben existir juntos:", "g09": "Un identificador propio y persistente, que acompaña al agente a lo largo de su vida y no se confunde con el de su creador.", "g10": "Un mandato verificable: quién lo puso en marcha, con qué límites, para qué fines y hasta cuándo.", "g11": "Un vínculo público con el responsable humano o la organización que responde por él.", "g12": "Un registro de revocación: si el mandato termina o se abusa de él, la identidad deja de valer de inmediato.", "g13": "Es en este punto donde los registros distribuidos entran en la conversación con una función concreta, y no como eslogan. Un registro compartido, que ninguna de las partes controla sola, es un lugar plausible para publicar identidades, mandatos y revocaciones que cualquier contraparte puede verificar sin pedir permiso. No es la única arquitectura posible, y no afirmo que sea la ganadora. Afirmo que el problema que intenta resolver es real y sigue sin resolverse en la mayoría de las implementaciones que veo.", "igt": "Las cuatro capas de la <span class=\"acc\">palabra de una máquina</span>", "igsf": "Sin la primera capa, ninguna de las demás se sostiene.", "s1t": "Identidad", "s1p": "El agente demuestra quién es y por cuenta de quién actúa, con identificador propio y mandato verificable.", "s2t": "Reputación", "s2p": "El historial de interacciones queda registrado y puede ser consultado por cualquier contraparte futura.", "s3t": "Contrato", "s3p": "Lo acordado se escribe en formato legible por máquina, con condiciones, límites y consecuencias.", "s4t": "Liquidación", "s4p": "El pago ocurre cuando la entrega se confirma, según las reglas que ambos aceptaron.", "igf": "Identidad primero. <span class=\"acc\">El resto es consecuencia</span>.", "g14": "Reputación: la ficha que la máquina no puede reescribir", "g15": "Resuelta la identidad, viene la segunda capa: la reputación. En el mundo humano, la reputación es difusa, vive en referencias, evaluaciones y memoria de mercado. En el mundo de los agentes, puede ser un registro: cuántas interacciones completó, cuántas falló, qué disputas tuvo y cómo las resolvió. Si ese registro está bajo el control del propio agente o de su dueño, vale poco: nadie cree en una ficha que el evaluado puede editar.", "g16": "Aquí mi criterio es pragmático. La reputación verificable interesa cuando hay elección: un agente de compras que puede elegir entre decenas de agentes vendedores necesita una señal que no sea marketing. El historial registrado por terceros, en infraestructura compartida, es esa señal. Y tiene un efecto secundario saludable: quien sabe que el historial lo acompaña se comporta mejor. La reputación deja de ser un discurso y pasa a ser un activo que se construye interacción a interacción, y que se puede perder.", "pq": "Una máquina no tiene palabra. Tiene identidad, mandato e historial. Eso es lo que la otra máquina va a verificar.", "g17": "Pagos entre máquinas: donde el problema deja de ser teórico", "g18": "La tercera capa es la que separa la conversación seria de la conversación de conferencia: el dinero. Un agente que hace un pedido necesita pagar. Los rieles de pago tradicionales fueron diseñados para humanos y empresas con cuentas, tarjetas y aprobaciones manuales, y funcionan mal para pagos pequeños, frecuentes y automáticos entre sistemas. Por eso la liquidación programable, en la que el pago se ejecuta cuando se verifica la condición acordada, atrae tanta atención en este debate: encaja en la forma en que las máquinas ya trabajan, por condiciones y eventos.", "g19": "Pero fíjate en lo que la liquidación programable no resuelve. Ejecuta lo acordado con precisión; no juzga si lo acordado era justo, ni si la entrega corresponde al espíritu del acuerdo. Los contratos legibles por máquina son excelentes verificando condiciones objetivas: llegó, no llegó, dentro del plazo, fuera del plazo. Son débiles en todo lo ambiguo, y el comercio real está lleno de ambigüedad. Quien decide la disputa sigue siendo, al final de la cadena, una persona o una institución. La máquina acelera la ejecución; no abolió el juicio.", "g20": "Donde soy escéptico: la tecnología no es la confianza", "g21": "Dicho esto, dejo mi escepticismo registrado con la misma claridad. Buena parte del discurso que une agentes y blockchain vende la tecnología como si ella fuera, en sí misma, la confianza. No lo es. Un registro inmutable de una mentira sigue siendo una mentira, solo que mejor archivada. Si la identidad se atribuyó sin una verificación seria en el origen, si el mandato fue mal definido por quien lo emitió, el registro distribuido preserva el error con una fidelidad impresionante. Basura registrada para siempre sigue siendo basura.", "g22": "También hay exageración en la urgencia. La mayoría de las empresas todavía está resolviendo lo básico: qué agentes tiene, con qué permisos, bajo la supervisión de quién. Para interacciones dentro de la misma empresa, o entre socios con un contrato humano firmado, la infraestructura pesada de confianza entre máquinas es, hoy, un cañón para un problema de pistola de agua. Donde el problema es real es en la frontera abierta: agentes de organizaciones diferentes, sin relación previa, transaccionando a escala. Ahí es donde la identidad y la liquidación verificables dejan de ser moda y pasan a ser una precondición.", "g23": "Mi previsión", "g24": "Mi apuesta es la siguiente: en los próximos años, la identidad de agente se vuelve una capa obligatoria, tal como el certificado de un sitio se volvió obligatorio para el comercio en la web. Preveo que los primeros estándares en ganar escala serán los más aburridos y útiles: identificadores verificables, mandatos con límites legibles por máquina y registros de reputación alimentados por contrapartes, y que la liquidación automática crece primero donde los valores son pequeños y las condiciones son objetivas. La tecnología de registro que gane cada capa es, para mí, la parte menos importante de la historia.", "g25": "Para las empresas, la consecuencia práctica de mi previsión es esta: tu agente será evaluado como hoy se evalúa a tu empresa, por identidad, historial y comportamiento, solo que de forma automática y continua. Quien empiece ya a dar a sus agentes una identidad clara, un mandato escrito y un registro limpio está construyendo el activo que las demás máquinas consultarán mañana. Quien deje a los agentes anónimos y sin mandato descubrirá que, en la economía entre máquinas, el anonimato no es libertad: es exclusión de la lista de contrapartes aceptadas.", "g26": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment muestra en qué nivel está tu organización, incluido si tus agentes tienen identidad, mandato y supervisión definidos, y cuál es el próximo paso correcto: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "pg_title": "Agentes y blockchain: ¿quién garantiza la palabra de una máquina? | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>

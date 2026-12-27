@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A próxima guerra da cibersegurança é entre máquinas | Julio Esteves</title>
+<meta name="description" content="Agentes ofensivos já atacam em escala e em velocidade de máquina, e agentes defensivos são a única resposta na mesma velocidade. A próxima guerra da cibersegurança é entre máquinas, e o humano muda de função.">
+<link rel="canonical" href="https://julioesteves.com/artigos/agentes-cibercrime-defesa-guerra-entre-maquinas/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta property="og:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta property="og:url" content="https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta name="twitter:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Se um agente de IA errar hoje, quem responde?",
+ "description": "Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.",
+ "image": [
+  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2026-12-24",
+ "dateModified": "2026-12-24",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Se um agente de IA errar hoje, quem responde?",
+   "item": "https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="g01">A próxima guerra da cibersegurança é entre máquinas</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1200&h=675&auto=format&fit=crop" alt="Fotografia: centro de dados, servidores em operação contínua" width="1200" height="675"><figcaption data-i="cap">Quando o ataque e a defesa passam a operar em velocidade de máquina, o humano deixa de ser o combatente e passa a ser o comandante.</figcaption></figure>
+<div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm">26 de dezembro de 2026 · 7 min de leitura</div></div></div>
+<p class="lede" data-i="g02">A imagem clássica da cibersegurança é uma pessoa de capuz diante de um teclado contra uma equipe de analistas do outro lado. Essa imagem acabou. Dos dois lados da tela, cada vez mais, quem trabalha é um agente: de um lado, software que procura alvos, escreve mensagens de phishing sob medida e testa portas sem dormir; do outro, software que vigia, tria alertas, isola máquinas e corrige falhas na mesma velocidade. A próxima guerra da cibersegurança não é entre pessoas com computadores. É entre máquinas, e quem ainda defende no ritmo humano já está perdendo.</p>
+<h2 data-i="g03">O atacante também automatizou</h2>
+<p data-i="g04">Durante anos, a defesa contou com uma vantagem escondida: atacar dava trabalho. Escrever um phishing convincente, adaptar a mensagem a cada alvo, procurar vulnerabilidades uma a uma, tudo isso consumia tempo de gente qualificada, e tempo de gente é escasso e caro. Os agentes mudaram essa conta. Um agente ofensivo pode pesquisar um alvo em fontes públicas, redigir uma abordagem personalizada no tom certo, variar a mensagem milhares de vezes, testar credenciais e caminhos de entrada de forma persistente, e aprender com cada tentativa que falha. Não precisa dormir, não perde a paciência e não custa quase nada por tentativa.</p>
+<p data-i="g05">O mesmo vale para a engenharia social, que sempre foi a porta mais confiável do atacante. Ela dependia de escala manual: poucas vítimas bem escolhidas, muito trabalho por vítima. Com agentes, a conversa convincente, paciente e adaptada ao interlocutor deixa de ser artesanal. E vale para a descoberta de vulnerabilidades: agentes que leem código, testam sistemas e encadeiam falhas pequenas até virarem uma entrada de verdade trabalham sem pausa, sobre superfícies que nenhuma equipe humana consegue rever na íntegra.</p>
+<h2 data-i="g06">A defesa responde na mesma moeda</h2>
+<p data-i="g07">A resposta não pode ser contratar mais gente para olhar telas mais rápido. A resposta é colocar agentes do lado de cá, com missões defensivas claras:</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i="igt">Duas frentes, uma só velocidade</h3><div class="ig-cols"><div class="ig-col"><h4 data-i="c1t">Agentes ofensivos</h4><p data-i="c1p1">Phishing e engenharia social personalizados em escala, escritos e adaptados por máquina para cada alvo.</p><p data-i="c1p2">Descoberta contínua de vulnerabilidades e testes de entrada persistentes, sem pausa e sem custo por tentativa.</p></div><div class="ig-col"><h4 data-i="c2t">Agentes defensivos</h4><p data-i="c2p1">Detecção e triagem de alertas em tempo real, separando ruído de ataque verdadeiro assim que ele aparece.</p><p data-i="c2p2">Resposta e correção automatizadas dentro de regras claras: isolar, bloquear, reverter e corrigir antes que o dano cresça.</p></div></div></div>
+<p data-i="g08">Repare na simetria: as capacidades são as mesmas, ler, decidir, agir, persistir. O que separa o agente ofensivo do defensivo não é a tecnologia, é a missão, o mandato e os limites que cada um recebeu. Por isso eu insisto que cibersegurança de agentes é, no fundo, um problema de governança: quem autoriza o agente defensivo a isolar uma máquina em produção, a bloquear um acesso, a reverter uma alteração? Sem essas respostas escritas antes, a defesa automática ou hesita, e perde, ou exagera, e derruba a própria empresa.</p>
+<aside class="pullq"><p data-i="pq">Você não vence uma máquina com um humano olhando uma tela. Você vence uma máquina com outra máquina, governada por humanos que definiram as regras antes da batalha.</p></aside>
+<h2 data-i="g09">A assimetria que decide o jogo</h2>
+<p data-i="g10">Há uma assimetria antiga em segurança: o atacante precisa encontrar um caminho, o defensor precisa proteger todos. Os agentes agravam essa assimetria na velocidade. Um ataque que antes levava dias de preparação pode ser montado, testado e adaptado em uma fração desse tempo, e uma campanha que falha de manhã volta ajustada à tarde. Se cada alerta exige uma pessoa para ler, decidir e agir, a fila cresce mais rápido do que a equipe, e o ataque verdadeiro se esconde no meio do ruído dos ataques banais.</p>
+<p data-i="g11">Mas a assimetria também joga a favor de quem se prepara. O defensor conhece o próprio terreno: sabe quais sistemas importam, quais acessos são normais, quais dados não podem sair. Um agente defensivo bem desenhado usa esse conhecimento de casa com a mesma velocidade do atacante, fecha portas antes conhecidas, e transforma cada tentativa de ataque em informação para a próxima defesa. A disputa deixa de ser quem tem mais gente e passa a ser quem desenhou melhor as suas máquinas, os seus limites e as suas regras de engajamento.</p>
+<h2 data-i="g12">Prompt injection é só uma frente</h2>
+<p data-i-html="g13">Nesta guerra, há uma frente que merece atenção especial porque ela ataca os próprios defensores: o <a href="/artigos/prompt-injection-risco-agentes-de-ia/">prompt injection</a>. Se os seus agentes leem emails, documentos e páginas para trabalhar, um atacante pode esconder instruções nesse conteúdo e tentar virar o seu agente contra você, ou fazê-lo ignorar exatamente o alerta que importava. Já expliquei essa técnica em detalhe no artigo sobre prompt injection, e o ponto aqui é outro: ela é uma frente entre várias. Quem só se prepara para ela fica exposto ao phishing automatizado, à descoberta de vulnerabilidades e à engenharia social em escala. A defesa precisa ser tão larga quanto o ataque.</p>
+<h2 data-i="g14">O humano muda de função: de bombeiro a comandante</h2>
+<p data-i="g15">Nada disto elimina o humano. Muda o lugar dele. Em um confronto em velocidade de máquina, o humano não tem tempo de aprovar cada movimento, e fingir que tem é criar uma defesa lenta com uma assinatura rápida. O trabalho humano sobe de nível: definir as regras de engajamento dos agentes defensivos, decidir o que eles podem fazer sozinhos e o que exige aprovação, desenhar os limites de dano aceitável, auditar o que as máquinas fizeram e responder pelo resultado. É a mesma escada de autonomia de qualquer agente, aplicada onde o erro custa mais caro: autonomia dentro de mandato, com registro completo e botão de parada. É também esse humano que decide quando a batalha sai do roteiro: quando o agente defensivo deve parar, escalar para a equipe e preservar evidências em vez de continuar agindo. Velocidade sem esse comando vira apenas um erro mais rápido. Comando sem velocidade vira um relatório de incidente bem escrito. A empresa madura junta os dois: máquinas que lutam na velocidade do ataque e humanos que respondem pela estratégia, pelos limites e pelas consequências de cada ordem dada antes do primeiro alerta.</p>
+<h2 data-i="g16">A minha previsão</h2>
+<p data-i="g17">A minha aposta é que, nos próximos anos, a pergunta padrão em qualquer avaliação de segurança vai mudar: não será quantas pessoas a sua equipe tem, e sim quais agentes defendem a sua empresa, com qual mandato e com qual tempo de resposta. Prevejo que ataques relevantes passarão a ser desenhados de ponta a ponta por agentes, e que defesas sem agentes serão consideradas, na prática, ausência de defesa. Também aposto que os incidentes mais graves não virão da máquina mais inteligente, e sim da empresa que colocou agentes para lutar sem regras claras de engajamento, sem limites e sem ninguém nomeado para responder pela batalha. A guerra entre máquinas já começou. A única decisão que resta é se as suas máquinas entram nela governadas, ou entram sozinhas.</p>
+<h2 data-i="g18">Fontes</h2>
+<ul><li data-i-html="g19">OWASP GenAI Security Project, <em>LLM Top 10: LLM01 Prompt Injection</em>, https://genai.owasp.org/llmrisk/llm01-prompt-injection/ (consultado a 26-12-2026).</li><li data-i-html="g20">National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 26-12-2026).</li></ul>
+<hr>
+<p data-i-html="g21"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment mostra em que nível a sua organização está, incluindo se a sua defesa e os seus agentes têm mandato, limites e responsáveis nomeados, e qual é o próximo passo certo: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+<p data-i="sig"><strong>Julio Esteves</strong></p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "g01": "The next cybersecurity war is between machines", "cap": "When attack and defence both operate at machine speed, the human stops being the combatant and becomes the commander.", "g02": "The classic image of cybersecurity is a hooded person at a keyboard against a team of analysts on the other side. That image is over. On both sides of the screen, increasingly, the one doing the work is an agent: on one side, software that hunts targets, writes tailored phishing messages and tests doors without sleeping; on the other, software that watches, triages alerts, isolates machines and fixes flaws at the same speed. The next cybersecurity war is not between people with computers. It is between machines, and whoever still defends at human pace is already losing.", "g03": "The attacker automated too", "g04": "For years, defence relied on a hidden advantage: attacking took work. Writing a convincing phishing message, adapting it to each target, hunting vulnerabilities one by one, all of that consumed skilled people's time, and skilled people's time is scarce and expensive. Agents changed that equation. An offensive agent can research a target in public sources, draft a personalised approach in the right tone, vary the message thousands of times, test credentials and entry paths persistently, and learn from each failed attempt. It does not need to sleep, does not lose patience and costs almost nothing per attempt.", "g05": "The same holds for social engineering, which was always the attacker's most reliable door. It depended on manual scale: few, well-chosen victims, a lot of work per victim. With agents, the convincing, patient conversation, adapted to the person on the other side, stops being artisanal. And it holds for vulnerability discovery: agents that read code, test systems and chain small flaws until they become a real entry work without pause, over surfaces no human team can review in full.", "g06": "Defence answers in the same currency", "g07": "The answer cannot be hiring more people to stare at screens faster. The answer is putting agents on this side, with clear defensive missions:", "igk": "Infographic", "igt": "Two fronts, one single speed", "c1t": "Offensive agents", "c1p1": "Personalised phishing and social engineering at scale, written and adapted by machine for each target.", "c1p2": "Continuous vulnerability discovery and persistent entry testing, with no pause and no cost per attempt.", "c2t": "Defensive agents", "c2p1": "Real-time detection and alert triage, separating noise from a real attack the moment it appears.", "c2p2": "Automated response and remediation within clear rules: isolate, block, revert and fix before the damage grows.", "g08": "Notice the symmetry: the capabilities are the same, reading, deciding, acting, persisting. What separates the offensive agent from the defensive one is not the technology, it is the mission, the mandate and the limits each received. That is why I insist that agent cybersecurity is, at bottom, a governance problem: who authorises the defensive agent to isolate a production machine, block an access, revert a change? Without those answers written beforehand, automated defence either hesitates, and loses, or overreacts, and takes the company itself down.", "pq": "You do not beat a machine with a human staring at a screen. You beat a machine with another machine, governed by humans who set the rules before the battle.", "g09": "The asymmetry that decides the game", "g10": "There is an old asymmetry in security: the attacker needs to find one path, the defender needs to protect them all. Agents aggravate that asymmetry in speed. An attack that once took days of preparation can be assembled, tested and adapted in a fraction of that time, and a campaign that fails in the morning returns adjusted in the afternoon. If every alert needs a person to read, decide and act, the queue grows faster than the team, and the real attack hides in the noise of the banal ones.", "g11": "But the asymmetry also plays in favour of whoever prepares. The defender knows their own terrain: which systems matter, which accesses are normal, which data cannot leave. A well-designed defensive agent uses that home knowledge at the attacker's speed, closes previously known doors, and turns each attack attempt into information for the next defence. The contest stops being about who has more people and becomes about who designed their machines, their limits and their rules of engagement better.", "g12": "Prompt injection is only one front", "g13": "In this war, one front deserves special attention because it attacks the defenders themselves: <a href=\"/artigos/prompt-injection-risco-agentes-de-ia/\">prompt injection</a>. If your agents read emails, documents and pages to work, an attacker can hide instructions in that content and try to turn your agent against you, or make it ignore exactly the alert that mattered. I have explained this technique in detail in the article on prompt injection, and the point here is a different one: it is one front among several. Whoever prepares only for it stays exposed to automated phishing, vulnerability discovery and social engineering at scale. Defence must be as wide as the attack.", "g14": "The human changes role: from firefighter to commander", "g15": "None of this eliminates the human. It changes their place. In a confrontation at machine speed, the human has no time to approve each move, and pretending otherwise is building a slow defence with a fast signature. Human work moves up a level: defining the defensive agents' rules of engagement, deciding what they can do alone and what requires approval, designing acceptable damage limits, auditing what the machines did and answering for the result. It is the same ladder of autonomy as any agent, applied where mistakes cost the most: autonomy within a mandate, with a complete log and a stop button. It is also this human who decides when the battle leaves the script: when the defensive agent should stop, escalate to the team and preserve evidence instead of continuing to act. Speed without that command becomes just a faster mistake. Command without speed becomes a well-written incident report. The mature company combines both: machines that fight at the speed of the attack and humans who answer for the strategy, the limits and the consequences of each order given before the first alert.", "g16": "My prediction", "g17": "My bet is that, in the coming years, the standard question in any security assessment will change: it will not be how many people your team has, but which agents defend your company, under which mandate and with which response time. I predict that relevant attacks will come to be designed end to end by agents, and that defences without agents will be considered, in practice, an absence of defence. I also bet that the most serious incidents will not come from the smartest machine, but from the company that sent agents into the fight without clear rules of engagement, without limits and without anyone named to answer for the battle. The war between machines has already begun. The only decision left is whether your machines enter it governed, or enter it alone.", "g18": "Sources", "g19": "OWASP GenAI Security Project, <em>LLM Top 10: LLM01 Prompt Injection</em>, https://genai.owasp.org/llmrisk/llm01-prompt-injection/ (accessed 26-12-2026).", "g20": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (accessed 26-12-2026).", "g21": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment shows which level your organisation is at, including whether your defence and your agents have a mandate, limits and named owners, and what the right next step is: <a href=\"/avaliacao/\">get the free assessment</a>.", "sig": "Julio Esteves", "pg_title": "The next cybersecurity war is between machines | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "g01": "La próxima guerra de la ciberseguridad es entre máquinas", "cap": "Cuando el ataque y la defensa pasan a operar a velocidad de máquina, el humano deja de ser el combatiente y pasa a ser el comandante.", "g02": "La imagen clásica de la ciberseguridad es una persona con capucha ante un teclado contra un equipo de analistas al otro lado. Esa imagen se acabó. A ambos lados de la pantalla, cada vez más, quien trabaja es un agente: a un lado, software que busca objetivos, escribe mensajes de phishing a medida y prueba puertas sin dormir; al otro, software que vigila, clasifica alertas, aísla máquinas y corrige fallos a la misma velocidad. La próxima guerra de la ciberseguridad no es entre personas con ordenadores. Es entre máquinas, y quien aún defiende al ritmo humano ya está perdiendo.", "g03": "El atacante también automatizó", "g04": "Durante años, la defensa contó con una ventaja escondida: atacar daba trabajo. Escribir un phishing convincente, adaptar el mensaje a cada objetivo, buscar vulnerabilidades una a una, todo eso consumía tiempo de gente cualificada, y el tiempo de gente es escaso y caro. Los agentes cambiaron esa cuenta. Un agente ofensivo puede investigar un objetivo en fuentes públicas, redactar un enfoque personalizado en el tono adecuado, variar el mensaje miles de veces, probar credenciales y caminos de entrada de forma persistente, y aprender de cada intento que falla. No necesita dormir, no pierde la paciencia y no cuesta casi nada por intento.", "g05": "Lo mismo vale para la ingeniería social, que siempre fue la puerta más fiable del atacante. Dependía de escala manual: pocas víctimas bien elegidas, mucho trabajo por víctima. Con agentes, la conversación convincente, paciente y adaptada al interlocutor deja de ser artesanal. Y vale para el descubrimiento de vulnerabilidades: agentes que leen código, prueban sistemas y encadenan fallos pequeños hasta convertirlos en una entrada de verdad trabajan sin pausa, sobre superficies que ningún equipo humano puede revisar por completo.", "g06": "La defensa responde en la misma moneda", "g07": "La respuesta no puede ser contratar más gente para mirar pantallas más rápido. La respuesta es poner agentes de este lado, con misiones defensivas claras:", "igk": "Infografía", "igt": "Dos frentes, una sola velocidad", "c1t": "Agentes ofensivos", "c1p1": "Phishing e ingeniería social personalizados a escala, escritos y adaptados por máquina para cada objetivo.", "c1p2": "Descubrimiento continuo de vulnerabilidades y pruebas de entrada persistentes, sin pausa y sin coste por intento.", "c2t": "Agentes defensivos", "c2p1": "Detección y clasificación de alertas en tiempo real, separando el ruido del ataque verdadero en cuanto aparece.", "c2p2": "Respuesta y corrección automatizadas dentro de reglas claras: aislar, bloquear, revertir y corregir antes de que el daño crezca.", "g08": "Fíjate en la simetría: las capacidades son las mismas, leer, decidir, actuar, persistir. Lo que separa al agente ofensivo del defensivo no es la tecnología, es la misión, el mandato y los límites que cada uno recibió. Por eso insisto en que la ciberseguridad de agentes es, en el fondo, un problema de gobernanza: ¿quién autoriza al agente defensivo a aislar una máquina en producción, a bloquear un acceso, a revertir un cambio? Sin esas respuestas escritas antes, la defensa automática o duda, y pierde, o exagera, y derriba a la propia empresa.", "pq": "No vences a una máquina con un humano mirando una pantalla. Vences a una máquina con otra máquina, gobernada por humanos que definieron las reglas antes de la batalla.", "g09": "La asimetría que decide el juego", "g10": "Hay una asimetría antigua en seguridad: el atacante necesita encontrar un camino, el defensor necesita protegerlos todos. Los agentes agravan esa asimetría en la velocidad. Un ataque que antes llevaba días de preparación puede montarse, probarse y adaptarse en una fracción de ese tiempo, y una campaña que falla por la mañana vuelve ajustada por la tarde. Si cada alerta exige una persona para leer, decidir y actuar, la cola crece más rápido que el equipo, y el ataque verdadero se esconde entre el ruido de los ataques banales.", "g11": "Pero la asimetría también juega a favor de quien se prepara. El defensor conoce su propio terreno: sabe qué sistemas importan, qué accesos son normales, qué datos no pueden salir. Un agente defensivo bien diseñado usa ese conocimiento de casa con la misma velocidad del atacante, cierra puertas antes conocidas y convierte cada intento de ataque en información para la próxima defensa. La disputa deja de ser quién tiene más gente y pasa a ser quién diseñó mejor sus máquinas, sus límites y sus reglas de enfrentamiento.", "g12": "Prompt injection es solo un frente", "g13": "En esta guerra, hay un frente que merece atención especial porque ataca a los propios defensores: el <a href=\"/artigos/prompt-injection-risco-agentes-de-ia/\">prompt injection</a>. Si tus agentes leen emails, documentos y páginas para trabajar, un atacante puede esconder instrucciones en ese contenido e intentar volver a tu agente contra ti, o hacerle ignorar exactamente la alerta que importaba. Ya expliqué esta técnica en detalle en el artículo sobre prompt injection, y el punto aquí es otro: es un frente entre varios. Quien solo se prepara para él queda expuesto al phishing automatizado, al descubrimiento de vulnerabilidades y a la ingeniería social a escala. La defensa tiene que ser tan ancha como el ataque.", "g14": "El humano cambia de función: de bombero a comandante", "g15": "Nada de esto elimina al humano. Cambia su lugar. En un enfrentamiento a velocidad de máquina, el humano no tiene tiempo de aprobar cada movimiento, y fingir que lo tiene es crear una defensa lenta con una firma rápida. El trabajo humano sube de nivel: definir las reglas de enfrentamiento de los agentes defensivos, decidir qué pueden hacer solos y qué exige aprobación, diseñar los límites de daño aceptable, auditar lo que hicieron las máquinas y responder por el resultado. Es la misma escalera de autonomía de cualquier agente, aplicada donde el error cuesta más caro: autonomía dentro de un mandato, con registro completo y botón de parada. Es también ese humano quien decide cuándo la batalla sale del guion: cuándo el agente defensivo debe parar, escalar al equipo y preservar evidencias en lugar de seguir actuando. Velocidad sin ese mando se convierte solo en un error más rápido. Mando sin velocidad se convierte en un informe de incidente bien escrito. La empresa madura junta los dos: máquinas que luchan a la velocidad del ataque y humanos que responden por la estrategia, los límites y las consecuencias de cada orden dada antes de la primera alerta.", "g16": "Mi predicción", "g17": "Mi apuesta es que, en los próximos años, la pregunta estándar en cualquier evaluación de seguridad cambiará: no será cuántas personas tiene tu equipo, sino qué agentes defienden a tu empresa, con qué mandato y con qué tiempo de respuesta. Preveo que los ataques relevantes pasarán a ser diseñados de principio a fin por agentes, y que las defensas sin agentes serán consideradas, en la práctica, ausencia de defensa. También apuesto a que los incidentes más graves no vendrán de la máquina más inteligente, sino de la empresa que puso agentes a luchar sin reglas claras de enfrentamiento, sin límites y sin nadie nombrado para responder por la batalla. La guerra entre máquinas ya empezó. La única decisión que queda es si tus máquinas entran en ella gobernadas, o entran solas.", "g18": "Fuentes", "g19": "OWASP GenAI Security Project, <em>LLM Top 10: LLM01 Prompt Injection</em>, https://genai.owasp.org/llmrisk/llm01-prompt-injection/ (consultado el 26-12-2026).", "g20": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado el 26-12-2026).", "g21": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment muestra en qué nivel está tu organización, incluido si tu defensa y tus agentes tienen mandato, límites y responsables nombrados, y cuál es el próximo paso correcto: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "sig": "Julio Esteves", "pg_title": "La próxima guerra de la ciberseguridad es entre máquinas | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
+</body>
+</html>

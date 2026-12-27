@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B2A: o seu próximo cliente é um agente | Julio Esteves</title>
+<meta name="description" content="O B2A, business-to-agents, muda quem lê a sua oferta primeiro: antes da pessoa que decide, vem o agente que filtra, compara e executa. Quem não for legível por máquina fica fora da lista curta.">
+<link rel="canonical" href="https://julioesteves.com/artigos/b2a-proximo-cliente-um-agente/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta property="og:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta property="og:url" content="https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Se um agente de IA errar hoje, quem responde? | Julio Esteves">
+<meta name="twitter:description" content="Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Se um agente de IA errar hoje, quem responde?",
+ "description": "Se um agente de IA da sua empresa errar hoje, quem responde? Aprovar, supervisionar, interromper e prestar contas são quatro papéis diferentes, e precisam de dono.",
+ "image": [
+  "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2026-12-24",
+ "dateModified": "2026-12-24",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Se um agente de IA errar hoje, quem responde?",
+   "item": "https://julioesteves.com/artigos/se-um-agente-de-ia-errar-hoje-quem-responde/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="g01">B2A: o seu próximo cliente é um agente</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1200&h=675&auto=format&fit=crop" alt="Fotografia: robô humanoide, o novo cliente que é uma máquina" width="1200" height="675"><figcaption data-i="cap">A oferta é a mesma. Quem a lê primeiro é que mudou, e agora são dois leitores, não um.</figcaption></figure>
+<div class="byline"><img src="/foto-principal-oculos.jpg" alt="Julio Esteves"><div><div class="bn">Julio Esteves</div><div class="bm">26 de dezembro de 2026 · 6 min de leitura</div></div></div>
+<p class="lede" data-i="g02">A sua empresa passou anos aprendendo a falar com pessoas: marca, emoção, uma boa história, uma página bonita. Agora precisa aprender uma segunda língua, porque quem lê a sua oferta primeiro já não é uma pessoa. É um agente de IA trabalhando para o seu cliente, com instruções claras, pouco tempo e nenhuma paciência para páginas bonitas que não dizem nada. Esse movimento tem nome, B2A, business-to-agents, e não é invenção minha: o conceito vem sendo descrito por casas como a Thoughtworks e a Kantar. A minha leitura é direta e um pouco desconfortável: quem não for legível por máquina não entra na lista curta. E quem não entra na lista curta não vende.</p>
+<h2 data-i="g03">Dois públicos, uma só oferta</h2>
+<p data-i="g04">A empresa sempre teve um público: a pessoa que decide. Ela pesquisava, comparava, pedia propostas, negociava e, no fim, escolhia. O B2A parte esse público em dois. A pessoa continua definindo a intenção, o orçamento e os limites. Mas quem pesquisa, compara, filtra e executa é cada vez mais um agente agindo em nome dela. A pessoa aprova no fim, só que a lista que chega até ela já foi montada por uma máquina, com critérios que a máquina conseguiu aplicar.</p>
+<p data-i="g05">Isso muda a ordem de tudo. A página feita para impressionar um humano pode ser inútil para um agente: texto vago, preço escondido atrás de um formulário, especificações dentro de uma imagem, condições escritas em linguagem de marketing. Para o agente, isso não é charme. É ruído, ou pior, é ausência. Não é que o agente não goste da sua empresa. Ele simplesmente não consegue lê-la, e o que ele não consegue ler ele não recomenda.</p>
+<h2 data-i="g06">O que o agente lê antes de recomendar você</h2>
+<p data-i="g07">Um agente lê o que consegue verificar e comparar: dados estruturados, preço atual, disponibilidade, prazos, condições de entrega e de devolução, reputação que possa ser conferida. Ele compara em segundos o que uma pessoa levaria dias comparando, e compara sem cansaço e sem simpatia prévia pela sua marca. O critério dele é o mandato que recebeu do cliente: menor custo total, prazo que funciona, risco aceitável. A fidelidade emocional, aquela que o marketing tradicional cultivou por décadas, só entra na conta se a pessoa a transformar em instrução explícita.</p>
+<p data-i="g08">Pense em duas empresas que vendem o mesmo serviço, com qualidade parecida. A primeira tem uma página elegante, um vídeo bonito e um botão de fale conosco. A segunda publica serviços, preços, prazos e condições em formato que uma máquina lê, e mantém essa informação atualizada. Quando o agente do cliente montar a lista curta, a segunda empresa entra. A primeira nem é considerada. Ela não perdeu por ser pior. Perdeu por ser ilegível. E o mais injusto, do ponto de vista dela, é que ninguém vai avisá-la de que perdeu.</p>
+<h2 data-i="g09">O caso que acordou o mercado: Amazon contra Comet</h2>
+<p data-i="g10">O conflito que tornou essa discussão concreta foi a disputa entre a Amazon e a Perplexity por causa do Comet, o agente de compras da Perplexity. A Amazon avançou contra a Perplexity porque um agente passou a intermediar a compra dentro do seu território. A lógica do conflito é simples de entender: quando um agente fica entre a empresa e o cliente, a empresa corre o risco de virar apenas estoque e logística desse agente. O cliente conversa com o agente, compara no agente, decide no agente. A relação, os dados e boa parte da margem ficam com quem controla o agente.</p>
+<p data-i="g11">Eu não leio esse caso como um acidente jurídico isolado. Leio como a primeira disputa visível por posição na nova cadeia do comércio. Quem controla a interface controla o cliente, e isso já era verdade na era das buscas e das redes sociais. A diferença agora é que a interface não mostra opções para a pessoa escolher: ela escolhe pela pessoa. A minha posição é clara: os agentes serão a porta de entrada de uma parte crescente das compras, e cada empresa precisa decidir se quer ser encontrada por eles em condições sustentáveis, ou ser ignorada por eles em silêncio.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i="igt">Dois leitores, duas leituras</h3><div class="ig-cols"><div class="ig-col"><h4 data-i="c1h">O que a pessoa vê</h4><p data-i="c1p">Marca, história, design e prova social. A sensação de confiança que uma boa página transmite e que sempre decidiu compras.</p></div><div class="ig-col"><h4 data-i="c2h">O que o agente lê</h4><p data-i="c2p">Dados estruturados, preço, disponibilidade, condições e reputação verificável, no formato que ele consegue comparar em segundos.</p></div></div><p class="ig-note" data-i="ign">A oferta é a mesma. A leitura é que mudou, e agora são duas. Preparar só uma delas é preparar metade da venda.</p></div>
+<aside class="pullq"><p data-i="pq">Presença digital bonita para humanos e invisível para agentes é a nova forma de não existir.</p></aside>
+<h2 data-i="g12">Governança vira pré-condição comercial</h2>
+<p data-i="g13">Há um segundo efeito que quase ninguém está ligando ao B2A, e para mim ele é o mais importante. Se um agente compra, agenda e paga em nome do cliente, alguém tem de responder quando ele errar: comprou errado, aceitou uma condição ruim, executou fora do mandato. Do outro lado, a empresa que vende para agentes precisa provar que é confiável não só para pessoas, mas para as máquinas que elas mandam: identidade clara, condições estáveis, registro do que foi prometido e do que foi entregue. Governança deixa de ser um assunto interno de compliance e passa a ser um argumento de venda.</p>
+<p data-i="g14">É aqui que o B2A encontra a cadeia que eu defendo para qualquer agente: aprova, supervisiona, interrompe, responde. No mundo B2A, essa cadeia vale dos dois lados da transação. O cliente precisa dela para mandar o agente comprar. A empresa precisa dela para receber esse agente, vender para ele e prestar contas depois. Quem não souber dizer quem responde pelos seus agentes também não vai saber negociar com os agentes dos outros.</p>
+<h2 data-i="g15">A minha previsão</h2>
+<p data-i="g16">A minha aposta é a seguinte: nos próximos anos, a primeira versão de qualquer oferta comercial será escrita para máquinas e a segunda para pessoas. Os sites terão uma camada legível por agentes tão obrigatória quanto a versão para celular virou na década passada, e preparar essa camada vai deixar de ser tarefa técnica para virar decisão comercial. Vai nascer, e em parte já está nascendo, uma disciplina de otimização para agentes, tão disputada quanto foi a otimização para buscadores.</p>
+<p data-i="g17">Prevejo também conflito, e bastante. Plataformas vão tentar fechar as portas aos agentes de fora, empresas vão disputar posição dentro dos agentes como disputaram posição nos buscadores, e reguladores vão chegar atrasados a uma conversa que o mercado já teve. Quem se preparar agora, com dados limpos, oferta legível e governança com nomes, entra nessa disputa com vantagem real. É a minha aposta, não uma certeza. Mas a direção dos incentivos aponta toda para o mesmo lado, e eu prefiro chegar cedo a explicar depois por que cheguei tarde.</p>
+<h2 data-i="g18">Fontes</h2>
+<ul><li data-i-html="g19">Thoughtworks, <em>Beyond B2B and B2C: Preparing for the business-to-agents (B2A) era</em>, artigo sobre o modelo business-to-agents.</li><li data-i-html="g20">Kantar, <em>B2A: The business-to-agent model and the next retail disruption</em>, análise sobre o modelo business-to-agent e o varejo.</li></ul>
+<hr>
+<p data-i="sig"><strong>Julio Esteves</strong></p>
+<p data-i-html="g21"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment mostra em que nível a sua organização está, incluindo se a sua oferta já é legível para os agentes dos seus clientes, e qual é o próximo passo certo: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "g01": "B2A: your next customer is an agent", "cap": "The offer is the same. Who reads it first has changed, and now there are two readers, not one.", "g02": "Your company spent years learning to speak to people: brand, emotion, a good story, a beautiful page. Now it needs to learn a second language, because whoever reads your offer first is no longer a person. It is an AI agent working for your customer, with clear instructions, little time and no patience for beautiful pages that say nothing. This movement has a name, B2A, business-to-agents, and it is not my invention: the concept has been described by firms such as Thoughtworks and Kantar. My reading is direct and slightly uncomfortable: whoever is not machine-readable does not make the shortlist. And whoever does not make the shortlist does not sell.", "g03": "Two audiences, one single offer", "g04": "The company always had one audience: the person who decides. That person researched, compared, requested proposals, negotiated and, in the end, chose. B2A splits that audience in two. The person still defines the intention, the budget and the limits. But whoever researches, compares, filters and executes is increasingly an agent acting on their behalf. The person approves at the end, except that the list reaching them was already assembled by a machine, using criteria the machine was able to apply.", "g05": "That changes the order of everything. A page made to impress a human can be useless to an agent: vague text, pricing hidden behind a form, specifications inside an image, terms written in marketing language. For the agent, that is not charm. It is noise, or worse, absence. It is not that the agent dislikes your company. It simply cannot read it, and what it cannot read it does not recommend.", "g06": "What the agent reads before recommending you", "g07": "An agent reads what it can verify and compare: structured data, current pricing, availability, lead times, delivery and return terms, reputation that can be checked. It compares in seconds what a person would take days to compare, and it compares without fatigue and without prior sympathy for your brand. Its criterion is the mandate it received from the customer: lowest total cost, a timeline that works, acceptable risk. Emotional loyalty, the kind traditional marketing cultivated for decades, only enters the equation if the person turns it into an explicit instruction.", "g08": "Think of two companies selling the same service, with similar quality. The first has an elegant page, a beautiful video and a contact us button. The second publishes services, prices, lead times and terms in a format a machine can read, and keeps that information up to date. When the customer's agent builds the shortlist, the second company gets in. The first is not even considered. It did not lose for being worse. It lost for being unreadable. And the most unfair part, from its point of view, is that nobody will tell it that it lost.", "g09": "The case that woke the market: Amazon versus Comet", "g10": "The conflict that made this discussion concrete was the dispute between Amazon and Perplexity over Comet, Perplexity's shopping agent. Amazon moved against Perplexity because an agent started intermediating purchases inside its territory. The logic of the conflict is simple to understand: when an agent stands between the company and the customer, the company risks becoming merely that agent's stock and logistics. The customer talks to the agent, compares in the agent, decides in the agent. The relationship, the data and much of the margin stay with whoever controls the agent.", "g11": "I do not read this case as an isolated legal accident. I read it as the first visible dispute over position in the new chain of commerce. Whoever controls the interface controls the customer, and that was already true in the era of search and social networks. The difference now is that the interface does not show options for the person to choose: it chooses for the person. My position is clear: agents will be the entry door for a growing share of purchases, and every company needs to decide whether it wants to be found by them on sustainable terms, or ignored by them in silence.", "igk": "Infographic", "igt": "Two readers, two readings", "c1h": "What the person sees", "c1p": "Brand, story, design and social proof. The feeling of trust that a good page conveys and that always decided purchases.", "c2h": "What the agent reads", "c2p": "Structured data, pricing, availability, terms and verifiable reputation, in the format it can compare in seconds.", "ign": "The offer is the same. The reading has changed, and now there are two. Preparing only one of them is preparing half the sale.", "pq": "A digital presence that is beautiful for humans and invisible to agents is the new way of not existing.", "g12": "Governance becomes a commercial precondition", "g13": "There is a second effect that almost nobody is connecting to B2A, and for me it is the most important one. If an agent buys, books and pays on behalf of the customer, someone has to answer when it makes a mistake: it bought the wrong thing, accepted a bad term, executed outside its mandate. On the other side, the company selling to agents must prove it is trustworthy not only to people, but to the machines they send: clear identity, stable terms, a record of what was promised and what was delivered. Governance stops being an internal compliance topic and becomes a sales argument.", "g14": "This is where B2A meets the chain I defend for any agent: approves, supervises, interrupts, answers. In the B2A world, that chain holds on both sides of the transaction. The customer needs it to send the agent shopping. The company needs it to receive that agent, sell to it and account for it afterwards. Whoever cannot say who answers for their agents will not know how to negotiate with everyone else's agents either.", "g15": "My prediction", "g16": "My bet is this: in the coming years, the first version of any commercial offer will be written for machines and the second for people. Websites will have an agent-readable layer as mandatory as the mobile version became in the last decade, and preparing that layer will stop being a technical task and become a commercial decision. A discipline of optimisation for agents will be born, and in part is already being born, as contested as search optimisation once was.", "g17": "I also predict conflict, and plenty of it. Platforms will try to close their doors to outside agents, companies will compete for position inside agents as they competed for position in search engines, and regulators will arrive late to a conversation the market has already had. Whoever prepares now, with clean data, a readable offer and governance with names, enters that dispute with a real advantage. It is my bet, not a certainty. But the direction of the incentives all points the same way, and I would rather arrive early than explain later why I arrived late.", "g18": "Sources", "g19": "Thoughtworks, <em>Beyond B2B and B2C: Preparing for the business-to-agents (B2A) era</em>, article on the business-to-agents model.", "g20": "Kantar, <em>B2A: The business-to-agent model and the next retail disruption</em>, analysis of the business-to-agent model and retail.", "sig": "Julio Esteves", "g21": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment shows which level your organisation is at, including whether your offer is already readable by your customers' agents, and what the right next step is: <a href=\"/avaliacao/\">get the free assessment</a>.", "pg_title": "B2A: your next customer is an agent | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "g01": "B2A: tu próximo cliente es un agente", "cap": "La oferta es la misma. Quién la lee primero ha cambiado, y ahora son dos lectores, no uno.", "g02": "Tu empresa pasó años aprendiendo a hablar con personas: marca, emoción, una buena historia, una página bonita. Ahora necesita aprender un segundo idioma, porque quien lee tu oferta primero ya no es una persona. Es un agente de IA que trabaja para tu cliente, con instrucciones claras, poco tiempo y ninguna paciencia para páginas bonitas que no dicen nada. Ese movimiento tiene nombre, B2A, business-to-agents, y no es invención mía: el concepto viene siendo descrito por casas como Thoughtworks y Kantar. Mi lectura es directa y un poco incómoda: quien no sea legible por máquina no entra en la lista corta. Y quien no entra en la lista corta no vende.", "g03": "Dos públicos, una sola oferta", "g04": "La empresa siempre tuvo un público: la persona que decide. Ella investigaba, comparaba, pedía propuestas, negociaba y, al final, elegía. El B2A divide ese público en dos. La persona sigue definiendo la intención, el presupuesto y los límites. Pero quien investiga, compara, filtra y ejecuta es cada vez más un agente que actúa en su nombre. La persona aprueba al final, solo que la lista que llega hasta ella ya fue armada por una máquina, con criterios que la máquina pudo aplicar.", "g05": "Eso cambia el orden de todo. La página hecha para impresionar a un humano puede ser inútil para un agente: texto vago, precio escondido detrás de un formulario, especificaciones dentro de una imagen, condiciones escritas en lenguaje de marketing. Para el agente, eso no es encanto. Es ruido, o peor, es ausencia. No es que el agente no guste de tu empresa. Simplemente no consigue leerla, y lo que no consigue leer no lo recomienda.", "g06": "Lo que el agente lee antes de recomendarte", "g07": "Un agente lee lo que puede verificar y comparar: datos estructurados, precio actual, disponibilidad, plazos, condiciones de entrega y devolución, reputación que pueda comprobarse. Compara en segundos lo que una persona tardaría días en comparar, y compara sin cansancio y sin simpatía previa por tu marca. Su criterio es el mandato que recibió del cliente: menor costo total, plazo que funciona, riesgo aceptable. La fidelidad emocional, la que el marketing tradicional cultivó durante décadas, solo entra en la cuenta si la persona la convierte en instrucción explícita.", "g08": "Piensa en dos empresas que venden el mismo servicio, con calidad parecida. La primera tiene una página elegante, un video bonito y un botón de contáctanos. La segunda publica servicios, precios, plazos y condiciones en un formato que una máquina lee, y mantiene esa información actualizada. Cuando el agente del cliente arme la lista corta, la segunda empresa entra. La primera ni siquiera es considerada. No perdió por ser peor. Perdió por ser ilegible. Y lo más injusto, desde su punto de vista, es que nadie le avisará de que perdió.", "g09": "El caso que despertó al mercado: Amazon contra Comet", "g10": "El conflicto que volvió concreta esta discusión fue la disputa entre Amazon y Perplexity por Comet, el agente de compras de Perplexity. Amazon avanzó contra Perplexity porque un agente pasó a intermediar la compra dentro de su territorio. La lógica del conflicto es simple de entender: cuando un agente se pone entre la empresa y el cliente, la empresa corre el riesgo de convertirse en solo stock y logística de ese agente. El cliente conversa con el agente, compara en el agente, decide en el agente. La relación, los datos y buena parte del margen quedan con quien controla el agente.", "g11": "No leo este caso como un accidente jurídico aislado. Lo leo como la primera disputa visible por posición en la nueva cadena del comercio. Quien controla la interfaz controla al cliente, y eso ya era verdad en la era de los buscadores y las redes sociales. La diferencia ahora es que la interfaz no muestra opciones para que la persona elija: elige por la persona. Mi posición es clara: los agentes serán la puerta de entrada de una parte creciente de las compras, y cada empresa necesita decidir si quiere ser encontrada por ellos en condiciones sostenibles, o ser ignorada por ellos en silencio.", "igk": "Infografía", "igt": "Dos lectores, dos lecturas", "c1h": "Lo que la persona ve", "c1p": "Marca, historia, diseño y prueba social. La sensación de confianza que transmite una buena página y que siempre decidió las compras.", "c2h": "Lo que el agente lee", "c2p": "Datos estructurados, precio, disponibilidad, condiciones y reputación verificable, en el formato que puede comparar en segundos.", "ign": "La oferta es la misma. La lectura cambió, y ahora son dos. Preparar solo una de ellas es preparar la mitad de la venta.", "pq": "Una presencia digital bonita para humanos e invisible para agentes es la nueva forma de no existir.", "g12": "La gobernanza se vuelve precondición comercial", "g13": "Hay un segundo efecto que casi nadie está conectando con el B2A, y para mí es el más importante. Si un agente compra, reserva y paga en nombre del cliente, alguien tiene que responder cuando se equivoca: compró mal, aceptó una condición mala, ejecutó fuera del mandato. Del otro lado, la empresa que vende a agentes necesita probar que es confiable no solo para personas, sino para las máquinas que ellas envían: identidad clara, condiciones estables, registro de lo prometido y de lo entregado. La gobernanza deja de ser un asunto interno de compliance y pasa a ser un argumento de venta.", "g14": "Aquí es donde el B2A se encuentra con la cadena que defiendo para cualquier agente: aprueba, supervisa, interrumpe, responde. En el mundo B2A, esa cadena vale para los dos lados de la transacción. El cliente la necesita para enviar al agente a comprar. La empresa la necesita para recibir a ese agente, venderle y rendir cuentas después. Quien no sepa decir quién responde por sus agentes tampoco sabrá negociar con los agentes de los demás.", "g15": "Mi predicción", "g16": "Mi apuesta es la siguiente: en los próximos años, la primera versión de cualquier oferta comercial será escrita para máquinas y la segunda para personas. Los sitios tendrán una capa legible por agentes tan obligatoria como la versión móvil se volvió en la década pasada, y preparar esa capa dejará de ser tarea técnica para volverse decisión comercial. Nacerá, y en parte ya está naciendo, una disciplina de optimización para agentes, tan disputada como fue la optimización para buscadores.", "g17": "También predigo conflicto, y bastante. Las plataformas intentarán cerrar las puertas a los agentes de fuera, las empresas disputarán posición dentro de los agentes como disputaron posición en los buscadores, y los reguladores llegarán tarde a una conversación que el mercado ya tuvo. Quien se prepare ahora, con datos limpios, oferta legible y gobernanza con nombres, entra en esa disputa con ventaja real. Es mi apuesta, no una certeza. Pero la dirección de los incentivos apunta toda hacia el mismo lado, y prefiero llegar temprano a explicar después por qué llegué tarde.", "g18": "Fuentes", "g19": "Thoughtworks, <em>Beyond B2B and B2C: Preparing for the business-to-agents (B2A) era</em>, artículo sobre el modelo business-to-agents.", "g20": "Kantar, <em>B2A: The business-to-agent model and the next retail disruption</em>, análisis sobre el modelo business-to-agent y el comercio minorista.", "sig": "Julio Esteves", "g21": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment muestra en qué nivel está tu organización, incluido si tu oferta ya es legible para los agentes de tus clientes, y cuál es el próximo paso correcto: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "pg_title": "B2A: tu próximo cliente es un agente | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
+
+</body>
+</html>
