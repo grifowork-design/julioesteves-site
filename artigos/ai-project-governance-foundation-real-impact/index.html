@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Project Governance: The Foundation for Real Impact | Julio Esteves</title>
+<meta name="description" content="Most companies do not have an AI problem. They have an AI governance problem. A practical framework to organize, prioritize, execute and scale AI initiatives across your company.">
+<link rel="canonical" href="https://julioesteves.com/artigos/ai-project-governance-foundation-real-impact/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Project Governance: The Foundation for Real Impact | Julio Esteves">
+<meta property="og:description" content="Most companies do not have an AI problem. They have an AI governance problem. A practical framework to organize, prioritize, execute and scale AI initiatives across your company.">
+<meta property="og:url" content="https://julioesteves.com/artigos/ai-project-governance-foundation-real-impact/">
+<meta property="og:image" content="https://julioesteves.com/artigos/ai-project-governance-foundation-real-impact/capa.jpg">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-29">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Project Governance: The Foundation for Real Impact | Julio Esteves">
+<meta name="twitter:description" content="Most companies do not have an AI problem. They have an AI governance problem. A practical framework to organize, prioritize, execute and scale AI initiatives across your company.">
+<meta name="twitter:image" content="https://julioesteves.com/artigos/ai-project-governance-foundation-real-impact/capa.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "AI Project Governance: The Foundation for Real Impact",
+ "description": "Most companies do not have an AI problem. They have an AI governance problem. A practical framework to organize, prioritize, execute and scale AI initiatives across your company.",
+ "image": [
+  "https://julioesteves.com/artigos/ai-project-governance-foundation-real-impact/capa.jpg"
+ ],
+ "datePublished": "2026-12-29",
+ "dateModified": "2026-12-29",
+ "inLanguage": "en",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/ai-project-governance-foundation-real-impact/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Articles",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "AI Project Governance: The Foundation for Real Impact",
+   "item": "https://julioesteves.com/artigos/ai-project-governance-foundation-real-impact/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">HOME</a><a href="/artigos/" data-i="nav_art" class="on">ARTICLES</a><a href="/noticias/" data-i="nav_news">NEWS</a><a href="/na-midia/" data-i="nav_mid">IN THE MEDIA</a></div></nav><div class="lang"><button data-lang="pt">PT</button><button data-lang="en" class="on">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← All articles</a></p>
+<article>
+<h1 data-i="e01">AI Project Governance: The Foundation for Real Impact</h1>
+<figure class="hero"><img src="/artigos/ai-project-governance-foundation-real-impact/capa.jpg" alt="Cover of the AI Project Governance series: a white chess king ahead of three pawns" width="1200" height="675"><figcaption data-i="cap">Governance is the operating system that decides what gets funded, what gets stopped and what gets scaled.</figcaption></figure>
+<p class="lede" data-i="e02">Most companies do not have an AI problem. They have an AI governance problem. I keep meeting leadership teams that can show me a dozen pilots, three vendor contracts and a board presentation full of logos, but cannot answer four simple questions: how many AI initiatives are running right now, who owns each one, what each one costs, and what number each one has actually moved.</p>
+<p data-i="e03">When those answers do not exist, what exists is not a strategy. It is a collection of experiments competing for budget, attention and excuses. The technology is rarely the bottleneck. The bottleneck is that nobody built the operating system that decides what gets funded, what gets stopped and what gets scaled.</p>
+<p data-i="e04">That operating system is what I call AI Project Governance. It is a practical framework with four movements: organize, prioritize, execute and scale. None of them requires new software. All of them require decisions most companies keep postponing.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Framework</div><h3 data-i="igt">AI Project Governance in four movements</h3><div class="ig-flow"><div class="ig-step"><div class="n">1</div><b data-i="s1t">Organize</b><span data-i="s1p">Inventory every initiative: name, owner, status, monthly cost and the objective it was funded to achieve.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">2</div><b data-i="s2t">Prioritize</b><span data-i="s2p">Rank by impact against effort, scored in writing, reviewed by the same small group every time.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">3</div><b data-i="s3t">Execute</b><span data-i="s3p">Named owners, clear guardrails and stage gates with written criteria.</span></div><div class="ig-arrow">→</div><div class="ig-step"><div class="n">4</div><b data-i="s4t">Scale</b><span data-i="s4p">Kill or scale, nothing in between, at the monthly portfolio decision.</span></div></div><p class="ig-note" data-i="ign">None of the four movements requires new software. All of them require decisions.</p></div>
+<h2 data-i="e05">Organize: you cannot govern what you have not counted</h2>
+<p data-i="e06">Governance starts with an inventory, and I mean a boring, living, one-line-per-initiative inventory. Every AI initiative in the company gets a line: name, owner, status, monthly cost and the objective it was funded to achieve.</p>
+<p data-i="e07">This sounds trivial until you try it. In my experience, the first inventory exercise always produces two shocks. The first is the count, which is almost always higher than leadership believed, because every department quietly started something. The second is the blank column: the objective. A surprising share of initiatives cannot state, in one sentence, what they were supposed to change.</p>
+<p data-i="e08">That blank column is the most valuable output of the whole exercise. An initiative without a stated objective cannot succeed or fail. It can only continue, and continuing is the most expensive outcome of all.</p>
+<h2 data-i="e09">Prioritize: impact beats novelty</h2>
+<p data-i="e10">Once the inventory exists, it has to be ranked. My rule is deliberately simple: impact against effort, scored in writing, reviewed by the same small group every time.</p>
+<p data-i="e11">Impact means a number the business already cares about: cost removed, hours returned, errors avoided, revenue influenced. Effort means money, time and organizational pain, including the cost of the data and integration work nobody puts in the demo.</p>
+<p data-i="e12">This ranking does something uncomfortable and necessary. It kills the random pilots, the ones started because a vendor presented well or a competitor issued a press release. Those pilots share a signature: no named owner and no metric. In a governed portfolio, that signature is disqualifying.</p>
+<aside class="pullq"><p data-i="pq">I would rather defend a short portfolio of five initiatives with owners and numbers than present a wall of thirty logos. The first is management. The second is decoration.</p></aside>
+<h2 data-i="e13">Execute: owners, guardrails and gates</h2>
+<p data-i="e14">Execution is where governance either becomes real or becomes theatre. Three mechanisms make it real.</p>
+<p data-i="e15">First, ownership. Every initiative has one named person who answers for its budget, its risks and its results. Not a steering committee, not a department. A person. When something fails, and something always fails, the owner is the one who explains what happened and what changes next.</p>
+<p data-i="e16">Second, guardrails. Before any AI system acts with autonomy, the rules come first: which data it can touch, which actions need approval, and where a human stays in the loop. I am not arguing against autonomy. I am arguing that autonomy is earned in stages, as evidence accumulates. Freedom inside clear limits scales safely. Freedom without limits eventually becomes a headline.</p>
+<p data-i="e17">Third, stage gates. An initiative moves from pilot to production by passing written criteria: value proven on real data, risks reviewed, owner confirmed, cost per result acceptable. A gate is not bureaucracy. It is the mechanism that stops weak projects while they are still cheap, and it protects strong projects from being judged by opinion instead of evidence.</p>
+<p data-i="e18">Around these mechanisms sits a cadence. A weekly operational review keeps initiatives moving and surfaces problems while they are small. A monthly portfolio decision kills, scales or funds, with the numbers on the table. Small, regular, documented. Governance is a rhythm, not an annual event.</p>
+<h2 data-i="e19">Scale: kill or scale, nothing in between</h2>
+<p data-i="e20">The monthly portfolio decision has only two honest outcomes for each initiative: kill it or scale it.</p>
+<p data-i="e21">My working rule: an initiative that misses its number twice gets stopped. One that delivers twice gets scaled. Everything else is sentiment, and sentiment is not a criterion. Killing a weak project is not an admission of failure. Funding it for another year, knowing what you know, is much closer to one.</p>
+<p data-i="e22">Scaling, by the way, is also a governance act. The initiatives that earn more budget should be the ones with an owner, clean numbers and guardrails already in place, because scale multiplies whatever is underneath, discipline or disorder alike.</p>
+<h2 data-i="e23">My prediction</h2>
+<p data-i="e24">Here is what I believe happens next. Within two years, the competitive gap between companies using AI will not be defined by which models they can access. Access is converging and getting cheaper every quarter. The gap will be defined by governance: by which companies can decide fast, stop what does not work and scale what does, while competitors are still arguing about whose pilot matters.</p>
+<p data-i="e25">I also expect the governance function itself to professionalize. Today it is often an informal duty of whoever cares most. It will become a named operating model with an inventory, a cadence and a portfolio review, in the same way financial control stopped being informal a century ago. The companies that build it early will compound an advantage that latecomers cannot buy with a bigger model budget.</p>
+<p data-i="e26">The foundation for real impact from AI is not a better prompt, a bigger model or a louder announcement. It is a small table, clear decisions and the discipline to count, rank, gate and cut. Organize, prioritize, execute, scale. That is the whole framework, and it starts with one page: your inventory.</p>
+<p><em data-i="e27">Julio Esteves writes about AI adoption and governance at julioesteves.com.</em></p>
+<hr>
+<p data-i-html="e28"><strong>A free resource I share with my audience:</strong> the AI Maturity Assessment helps your organisation map where AI is already in use, including initiatives with no owner and no metric, and shows the right next step for your real level: <a href="/avaliacao/">get the free assessment</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisbon, Portugal</span></small>
+</div></footer>
+<script>
+const T={"pt": {"nav_home": "INÍCIO", "nav_art": "ARTIGOS", "nav_news": "NOTÍCIAS", "nav_mid": "NA MÍDIA", "bk": "← Todos os artigos", "foot": "Lisboa, Portugal", "e01": "Governação de projetos de IA: a base para um impacto real", "cap": "A governação é o sistema operativo que decide o que é financiado, o que é interrompido e o que é escalado.", "e02": "A maioria das empresas não tem um problema de IA. Tem um problema de governação de IA. Continuo a encontrar equipas de liderança que me mostram uma dúzia de pilotos, três contratos com fornecedores e uma apresentação ao conselho cheia de logótipos, mas não conseguem responder a quatro perguntas simples: quantas iniciativas de IA estão a decorrer neste momento, quem é o dono de cada uma, quanto custa cada uma e que número cada uma realmente moveu.", "e03": "Quando essas respostas não existem, o que existe não é uma estratégia. É um conjunto de experiências a competir por orçamento, atenção e desculpas. A tecnologia raramente é o estrangulamento. O estrangulamento é que ninguém construiu o sistema operativo que decide o que é financiado, o que é interrompido e o que é escalado.", "e04": "Esse sistema operativo é aquilo a que chamo Governação de Projetos de IA. É um framework prático com quatro movimentos: organizar, priorizar, executar e escalar. Nenhum deles exige software novo. Todos exigem decisões que a maioria das empresas continua a adiar.", "igk": "Framework", "igt": "A Governação de Projetos de IA em quatro movimentos", "s1t": "Organizar", "s1p": "Inventariar cada iniciativa: nome, dono, estado, custo mensal e o objetivo para o qual foi financiada.", "s2t": "Priorizar", "s2p": "Ordenar por impacto contra esforço, pontuado por escrito, revisto sempre pelo mesmo pequeno grupo.", "s3t": "Executar", "s3p": "Donos nomeados, limites claros e portas de passagem com critérios escritos.", "s4t": "Escalar", "s4p": "Matar ou escalar, sem meio-termo, na decisão mensal de portefólio.", "ign": "Nenhum dos quatro movimentos exige software novo. Todos exigem decisões.", "e05": "Organizar: não se governa o que não se contou", "e06": "A governação começa com um inventário, e falo de um inventário aborrecido, vivo, com uma linha por iniciativa. Cada iniciativa de IA da empresa tem uma linha: nome, dono, estado, custo mensal e o objetivo para o qual foi financiada.", "e07": "Isto parece trivial até se tentar. Na minha experiência, o primeiro exercício de inventário produz sempre dois choques. O primeiro é a contagem, quase sempre mais alta do que a liderança acreditava, porque cada departamento começou qualquer coisa em silêncio. O segundo é a coluna em branco: o objetivo. Uma parte surpreendente das iniciativas não consegue dizer, numa frase, o que era suposto mudarem.", "e08": "Essa coluna em branco é o resultado mais valioso de todo o exercício. Uma iniciativa sem objetivo declarado não pode ter sucesso nem falhar. Só pode continuar, e continuar é o resultado mais caro de todos.", "e09": "Priorizar: o impacto vence a novidade", "e10": "Quando o inventário existe, tem de ser ordenado. A minha regra é deliberadamente simples: impacto contra esforço, pontuado por escrito, revisto sempre pelo mesmo pequeno grupo.", "e11": "Impacto significa um número de que o negócio já gosta: custo removido, horas devolvidas, erros evitados, receita influenciada. Esforço significa dinheiro, tempo e dor organizacional, incluindo o custo do trabalho de dados e integração que ninguém põe na demonstração.", "e12": "Esta ordenação faz algo desconfortável e necessário. Mata os pilotos aleatórios, os que começaram porque um fornecedor apresentou bem ou um concorrente emitiu um comunicado. Esses pilotos partilham uma assinatura: sem dono nomeado e sem métrica. Num portefólio governado, essa assinatura é desqualificante.", "pq": "Prefiro defender um portefólio curto de cinco iniciativas com donos e números a apresentar uma parede de trinta logótipos. O primeiro é gestão. A segunda é decoração.", "e13": "Executar: donos, limites e portas de passagem", "e14": "A execução é onde a governação se torna real ou se torna teatro. Três mecanismos tornam-na real.", "e15": "Primeiro, a responsabilidade. Cada iniciativa tem uma pessoa nomeada que responde pelo seu orçamento, pelos seus riscos e pelos seus resultados. Não um comité de direção, não um departamento. Uma pessoa. Quando algo falha, e algo falha sempre, é o dono que explica o que aconteceu e o que muda a seguir.", "e16": "Segundo, os limites. Antes de qualquer sistema de IA agir com autonomia, as regras vêm primeiro: que dados pode tocar, que ações precisam de aprovação e onde um humano permanece no circuito. Não estou a argumentar contra a autonomia. Estou a argumentar que a autonomia se conquista por etapas, à medida que a evidência se acumula. Liberdade dentro de limites claros escala com segurança. Liberdade sem limites acaba, mais cedo ou mais tarde, numa manchete.", "e17": "Terceiro, as portas de passagem. Uma iniciativa passa de piloto a produção ao cumprir critérios escritos: valor provado em dados reais, riscos revistos, dono confirmado, custo por resultado aceitável. Uma porta não é burocracia. É o mecanismo que para projetos fracos enquanto ainda são baratos, e protege os projetos fortes de serem julgados por opinião em vez de evidência.", "e18": "À volta destes mecanismos vive uma cadência. Uma revisão operacional semanal mantém as iniciativas a andar e faz emergir os problemas enquanto são pequenos. Uma decisão mensal de portefólio mata, escala ou financia, com os números em cima da mesa. Pequena, regular, documentada. A governação é um ritmo, não um evento anual.", "e19": "Escalar: matar ou escalar, sem meio-termo", "e20": "A decisão mensal de portefólio tem apenas dois resultados honestos para cada iniciativa: matá-la ou escalá-la.", "e21": "A minha regra prática: uma iniciativa que falha o seu número duas vezes é interrompida. Uma que entrega duas vezes é escalada. Tudo o resto é sentimento, e sentimento não é um critério. Matar um projeto fraco não é uma admissão de falhanço. Financiá-lo por mais um ano, sabendo o que se sabe, está muito mais perto disso.", "e22": "Escalar, já agora, também é um ato de governação. As iniciativas que merecem mais orçamento devem ser as que têm dono, números limpos e limites já instalados, porque a escala multiplica o que estiver por baixo, seja disciplina ou desordem.", "e23": "A minha previsão", "e24": "É isto que acredito que acontece a seguir. Dentro de dois anos, a distância competitiva entre empresas que usam IA não será definida pelos modelos a que conseguem aceder. O acesso está a convergir e a ficar mais barato a cada trimestre. A distância será definida pela governação: por quais empresas conseguem decidir depressa, parar o que não funciona e escalar o que funciona, enquanto os concorrentes ainda discutem qual é o piloto que importa.", "e25": "Também espero que a própria função de governação se profissionalize. Hoje é muitas vezes um dever informal de quem mais se importa. Vai tornar-se um modelo operativo com nome, um inventário, uma cadência e uma revisão de portefólio, da mesma forma que o controlo financeiro deixou de ser informal há um século. As empresas que o construírem cedo vão acumular uma vantagem que os retardatários não conseguem comprar com um orçamento maior para modelos.", "e26": "A base do impacto real da IA não é um prompt melhor, um modelo maior ou um anúncio mais ruidoso. É uma mesa pequena, decisões claras e a disciplina de contar, ordenar, filtrar e cortar. Organizar, priorizar, executar, escalar. É este o framework inteiro, e começa com uma página: o seu inventário.", "e27": "Julio Esteves escreve sobre adoção e governação de IA em julioesteves.com.", "e28": "<strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment ajuda a sua organização a mapear onde a IA já está em uso, incluindo iniciativas sem dono e sem métrica, e indica o próximo passo certo para o seu nível real: <a href=\"/avaliacao/\">receber o assessment gratuito</a>.", "pg_title": "Governação de projetos de IA: a base para um impacto real | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "e01": "Gobernanza de proyectos de IA: la base para un impacto real", "cap": "La gobernanza es el sistema operativo que decide qué se financia, qué se detiene y qué se escala.", "e02": "La mayoría de las empresas no tiene un problema de IA. Tiene un problema de gobernanza de IA. Sigo encontrando equipos de liderazgo que me muestran una docena de pilotos, tres contratos con proveedores y una presentación al consejo llena de logotipos, pero no saben responder a cuatro preguntas simples: cuántas iniciativas de IA están en marcha ahora mismo, quién es el dueño de cada una, cuánto cuesta cada una y qué número ha movido realmente cada una.", "e03": "Cuando esas respuestas no existen, lo que existe no es una estrategia. Es una colección de experimentos que compiten por presupuesto, atención y excusas. La tecnología rara vez es el cuello de botella. El cuello de botella es que nadie construyó el sistema operativo que decide qué se financia, qué se detiene y qué se escala.", "e04": "Ese sistema operativo es lo que yo llamo Gobernanza de Proyectos de IA. Es un marco práctico con cuatro movimientos: organizar, priorizar, ejecutar y escalar. Ninguno requiere software nuevo. Todos requieren decisiones que la mayoría de las empresas sigue posponiendo.", "igk": "Marco", "igt": "La Gobernanza de Proyectos de IA en cuatro movimientos", "s1t": "Organizar", "s1p": "Inventariar cada iniciativa: nombre, dueño, estado, coste mensual y el objetivo para el que fue financiada.", "s2t": "Priorizar", "s2p": "Ordenar por impacto frente a esfuerzo, puntuado por escrito y revisado siempre por el mismo grupo reducido.", "s3t": "Ejecutar", "s3p": "Dueños nombrados, límites claros y puertas de paso con criterios escritos.", "s4t": "Escalar", "s4p": "Matar o escalar, sin término medio, en la decisión mensual de portafolio.", "ign": "Ninguno de los cuatro movimientos requiere software nuevo. Todos requieren decisiones.", "e05": "Organizar: no se gobierna lo que no se ha contado", "e06": "La gobernanza empieza con un inventario, y me refiero a un inventario aburrido, vivo, de una línea por iniciativa. Cada iniciativa de IA de la empresa tiene una línea: nombre, dueño, estado, coste mensual y el objetivo para el que fue financiada.", "e07": "Esto parece trivial hasta que se intenta. En mi experiencia, el primer ejercicio de inventario produce siempre dos choques. El primero es la cuenta, casi siempre más alta de lo que el liderazgo creía, porque cada departamento empezó algo en silencio. El segundo es la columna en blanco: el objetivo. Una parte sorprendente de las iniciativas no sabe decir, en una frase, qué se suponía que debían cambiar.", "e08": "Esa columna en blanco es el resultado más valioso de todo el ejercicio. Una iniciativa sin un objetivo declarado no puede tener éxito ni fracasar. Solo puede continuar, y continuar es el resultado más caro de todos.", "e09": "Priorizar: el impacto vence a la novedad", "e10": "Cuando el inventario existe, hay que ordenarlo. Mi regla es deliberadamente simple: impacto frente a esfuerzo, puntuado por escrito, revisado siempre por el mismo grupo reducido.", "e11": "Impacto significa un número que al negocio ya le importa: coste eliminado, horas devueltas, errores evitados, ingresos influidos. Esfuerzo significa dinero, tiempo y dolor organizacional, incluido el coste del trabajo de datos e integración que nadie pone en la demostración.", "e12": "Este ordenamiento hace algo incómodo y necesario. Mata los pilotos aleatorios, los que empezaron porque un proveedor presentó bien o un competidor emitió un comunicado. Esos pilotos comparten una firma: sin dueño nombrado y sin métrica. En un portafolio gobernado, esa firma es descalificante.", "pq": "Prefiero defender un portafolio corto de cinco iniciativas con dueños y números que presentar una pared de treinta logotipos. Lo primero es gestión. Lo segundo es decoración.", "e13": "Ejecutar: dueños, límites y puertas de paso", "e14": "La ejecución es donde la gobernanza se vuelve real o se vuelve teatro. Tres mecanismos la hacen real.", "e15": "Primero, la responsabilidad. Cada iniciativa tiene una persona nombrada que responde por su presupuesto, sus riesgos y sus resultados. No un comité de dirección, no un departamento. Una persona. Cuando algo falla, y algo siempre falla, el dueño es quien explica qué pasó y qué cambia a continuación.", "e16": "Segundo, los límites. Antes de que cualquier sistema de IA actúe con autonomía, las reglas van primero: qué datos puede tocar, qué acciones necesitan aprobación y dónde permanece un humano en el circuito. No estoy argumentando contra la autonomía. Estoy argumentando que la autonomía se gana por etapas, a medida que se acumula la evidencia. La libertad dentro de límites claros escala con seguridad. La libertad sin límites termina, tarde o temprano, en un titular.", "e17": "Tercero, las puertas de paso. Una iniciativa pasa de piloto a producción al cumplir criterios escritos: valor probado con datos reales, riesgos revisados, dueño confirmado, coste por resultado aceptable. Una puerta no es burocracia. Es el mecanismo que detiene los proyectos débiles mientras aún son baratos, y protege a los proyectos fuertes de ser juzgados por opinión en lugar de evidencia.", "e18": "Alrededor de estos mecanismos vive una cadencia. Una revisión operativa semanal mantiene las iniciativas en marcha y hace emerger los problemas mientras son pequeños. Una decisión mensual de portafolio mata, escala o financia, con los números sobre la mesa. Pequeña, regular, documentada. La gobernanza es un ritmo, no un evento anual.", "e19": "Escalar: matar o escalar, sin término medio", "e20": "La decisión mensual de portafolio tiene solo dos resultados honestos para cada iniciativa: matarla o escalarla.", "e21": "Mi regla práctica: una iniciativa que falla su número dos veces se detiene. Una que entrega dos veces se escala. Todo lo demás es sentimiento, y el sentimiento no es un criterio. Matar un proyecto débil no es una admisión de fracaso. Financiarlo un año más, sabiendo lo que se sabe, está mucho más cerca de serlo.", "e22": "Escalar, por cierto, también es un acto de gobernanza. Las iniciativas que merecen más presupuesto deben ser las que tienen dueño, números limpios y límites ya instalados, porque la escala multiplica lo que haya debajo, disciplina o desorden.", "e23": "Mi predicción", "e24": "Esto es lo que creo que pasa a continuación. En dos años, la distancia competitiva entre empresas que usan IA no se definirá por los modelos a los que pueden acceder. El acceso está convergiendo y abaratándose cada trimestre. La distancia se definirá por la gobernanza: por qué empresas pueden decidir rápido, detener lo que no funciona y escalar lo que funciona, mientras los competidores aún discuten qué piloto importa.", "e25": "También espero que la propia función de gobernanza se profesionalice. Hoy suele ser un deber informal de quien más se preocupa. Se convertirá en un modelo operativo con nombre, un inventario, una cadencia y una revisión de portafolio, de la misma forma en que el control financiero dejó de ser informal hace un siglo. Las empresas que lo construyan pronto acumularán una ventaja que los rezagados no podrán comprar con un presupuesto mayor para modelos.", "e26": "La base del impacto real de la IA no es un prompt mejor, un modelo más grande o un anuncio más ruidoso. Es una mesa pequeña, decisiones claras y la disciplina de contar, ordenar, filtrar y cortar. Organizar, priorizar, ejecutar, escalar. Ese es todo el marco, y empieza con una página: tu inventario.", "e27": "Julio Esteves escribe sobre adopción y gobernanza de IA en julioesteves.com.", "e28": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment ayuda a tu organización a mapear dónde ya está en uso la IA, incluidas iniciativas sin dueño y sin métrica, e indica el siguiente paso correcto para tu nivel real: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "pg_title": "Gobernanza de proyectos de IA: la base para un impacto real | Julio Esteves"}};
+T.en={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.en[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.en[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.en[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
