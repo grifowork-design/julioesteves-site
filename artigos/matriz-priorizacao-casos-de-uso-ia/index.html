@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matriz de priorização de casos de uso de IA: valor e prontidão decidem a ordem | Julio Esteves</title>
+<meta name="description" content="Dois eixos decidem a ordem dos seus casos de uso de IA: valor para o negócio e prontidão para executar. Os quatro quadrantes, o que fazer em cada um, como pontuar sem burocracia e por que um portfólio bom também é feito de nãos.">
+<link rel="canonical" href="https://julioesteves.com/artigos/matriz-priorizacao-casos-de-uso-ia/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Matriz de priorização de casos de uso de IA: valor e prontidão decidem a ordem | Julio Esteves">
+<meta property="og:description" content="Dois eixos decidem a ordem dos seus casos de uso de IA: valor para o negócio e prontidão para executar. Os quatro quadrantes, o que fazer em cada um, como pontuar sem burocracia e por que um portfólio bom também é feito de nãos.">
+<meta property="og:url" content="https://julioesteves.com/artigos/matriz-priorizacao-casos-de-uso-ia/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2026-12-30">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Matriz de priorização de casos de uso de IA: valor e prontidão decidem a ordem | Julio Esteves">
+<meta name="twitter:description" content="Dois eixos decidem a ordem dos seus casos de uso de IA: valor para o negócio e prontidão para executar. Os quatro quadrantes, o que fazer em cada um, como pontuar sem burocracia e por que um portfólio bom também é feito de nãos.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Matriz de priorização de casos de uso de IA: valor e prontidão decidem a ordem",
+ "description": "Dois eixos decidem a ordem dos seus casos de uso de IA: valor para o negócio e prontidão para executar. Os quatro quadrantes, o que fazer em cada um, como pontuar sem burocracia e por que um portfólio bom também é feito de nãos.",
+ "image": [
+  "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2026-12-30",
+ "dateModified": "2026-12-30",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/matriz-priorizacao-casos-de-uso-ia/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Matriz de priorização de casos de uso de IA: valor e prontidão decidem a ordem",
+   "item": "https://julioesteves.com/artigos/matriz-priorizacao-casos-de-uso-ia/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="e01">Matriz de priorização de casos de uso de IA: valor e prontidão decidem a ordem</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop" alt="Fotografia: equipe desenhando uma matriz de priorização num quadro branco" width="1200" height="675">
+<figcaption data-i="cap">Priorizar não é escolher o que empolga. É escolher o que entra primeiro, o que espera e o que sai da lista.</figcaption></figure>
+<p class="lede" data-i="e02">Toda empresa que eu observo tem a mesma cena: uma lista de ideias de IA que só cresce. Um chatbot aqui, um copiloto ali, uma automação pedida por cada área, uma demonstração impressionante de um fornecedor. O problema não é a lista. O problema é que, sem um critério de ordem, a lista vira a estratégia. E lista não é estratégia: é inventário de desejos. Neste artigo, apresento o instrumento que uso para transformar essa lista em decisão de portfólio: a matriz de priorização de casos de uso de IA, com dois eixos apenas, valor e prontidão.</p>
+<h2 data-i="e03">O erro: priorizar pela demonstração mais bonita</h2>
+<p data-i="e04">A forma mais comum de priorizar IA é também a pior: escolher o caso de uso que fez a melhor demonstração. A demonstração é feita para impressionar. Ela usa dados limpos, um cenário controlado e um problema escolhido para a ferramenta brilhar. Nada disso diz se aquele caso merece ser o primeiro da sua empresa, nem se a sua empresa consegue executá-lo agora.</p>
+<p data-i="e05">O resultado eu vejo repetido: a empresa começa pelo caso mais visível, não pelo mais valioso nem pelo mais executável. Meses depois, o piloto trava num dado que não existe, num dono que nunca foi nomeado ou num risco que ninguém avaliou. A conclusão errada costuma ser que a IA não funciona. A conclusão certa é outra: a ordem estava errada desde o início.</p>
+<h2 data-i="e06">Eixo 1: valor, a razão para entrar</h2>
+<p data-i="e07">Valor é a primeira pergunta, e ela precisa ser concreta: se este caso de uso funcionar, o que muda? A resposta cabe em cinco famílias: receita, custo, tempo, qualidade ou risco do processo. Um caso que não muda nenhuma delas de forma observável pode ser interessante como experimento, mas não merece disputar o topo do portfólio.</p>
+<p data-i="e08">Repare que valor não é entusiasmo. Entusiasmo se mede pelo volume da sala na apresentação. Valor se mede pela decisão que ele alimenta: que processo fica mais rápido, mais barato, mais confiável ou menos arriscado, e para quem. Se ninguém consegue dizer quem ganha o quê quando o caso funcionar, o valor ainda é uma hipótese, e deve ser tratado como hipótese, não como justificativa de investimento.</p>
+<h2 data-i="e09">Eixo 2: prontidão, a condição para entrar agora</h2>
+<p data-i="e10">Prontidão é a pergunta que quase ninguém faz antes do piloto: a empresa consegue executar isto agora? Quatro sinais respondem: os dados necessários existem e podem ser usados, o processo é estável o suficiente para receber a IA, existe um dono claro para o caso e o risco envolvido é tratável com os controles que a empresa tem ou consegue criar.</p>
+<p data-i="e11">Um caso de alto valor e baixa prontidão não é um mau caso. É um caso fora de ordem. Tratá-lo como prioridade imediata é a receita do piloto que promete muito e entrega uma reunião de crise. A matriz existe exatamente para separar essas duas conversas: por que entrar, e se já é possível entrar.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i="igt">Matriz de priorização: valor x prontidão</h3><div class="ig-levels"><div class="lv"><div class="ln">1</div><div><b data-i="q1t">Q1. Valor alto, prontidão alta: pilote primeiro</b><p data-i="q1p">Entre agora, com critério de escala definido antes de começar: o que precisa acontecer para este caso virar operação.</p></div></div><div class="lv"><div class="ln">2</div><div><b data-i="q2t">Q2. Valor alto, prontidão baixa: prepare o terreno</b><p data-i="q2p">Não descarte nem force. Dado, dono e governança vêm antes do piloto. A tarefa agora é construir a prontidão que falta.</p></div></div><div class="lv"><div class="ln">3</div><div><b data-i="q3t">Q3. Valor baixo, prontidão alta: faça se for barato e rápido</b><p data-i="q3p">Execute sem consumir a agenda estratégica. Ganhos pequenos e rápidos são úteis, desde que não finjam ser transformação.</p></div></div><div class="lv"><div class="ln">4</div><div><b data-i="q4t">Q4. Valor baixo, prontidão baixa: descarte sem culpa</b><p data-i="q4p">Saia da lista. Portfólio bom também é feito de nãos, e cada não libera tempo, dado e atenção para o que importa.</p></div></div></div><p class="ig-note" data-i="ign">A matriz não decide por você. Ela obriga a conversa certa: valor diz por que entrar, prontidão diz se é agora.</p></div>
+<h2 data-i="e12">Os quatro quadrantes, um a um</h2>
+<p data-i="e13">No quadrante 1, valor alto e prontidão alta, está o seu piloto sério. É aqui que a empresa deve concentrar dono, prazo e critério de decisão. O erro neste quadrante é tratar o piloto como vitrine: piloto sério nasce com a pergunta de escala já escrita, para que o sucesso não vire um novo problema de improviso.</p>
+<p data-i="e14">No quadrante 2, valor alto e prontidão baixa, está o trabalho mais estratégico e menos glamouroso: preparar o terreno. Organizar os dados, nomear o dono, desenhar a governança mínima, tratar o risco. Quem pula esta etapa para acelerar acaba pagando a preparação depois, em retrabalho e em incidente, com juros.</p>
+<p data-i="e15">No quadrante 3, valor baixo e prontidão alta, mora a armadilha simpática: é fácil de fazer, então faz-se. Não há mal nenhum em colher ganhos rápidos, desde que eles não ocupem o lugar nem o discurso da transformação. O perigo é a empresa encher o portfólio de pequenas vitórias e continuar sem nenhuma mudança relevante.</p>
+<p data-i="e16">No quadrante 4, valor baixo e prontidão baixa, a decisão correta é a mais difícil de dizer em voz alta: não. Descartar sem culpa não é falta de ambição. É a disciplina que protege os outros três quadrantes. Cada caso descartado com critério é uma reunião a menos, um risco a menos e um dono livre para o que realmente importa.</p>
+<h2 data-i="e17">Como pontuar sem transformar a matriz em burocracia</h2>
+<p data-i="e18">A matriz funciona com pontuação simples. Para cada caso, pontue o valor pelas cinco famílias, receita, custo, tempo, qualidade e risco, e pontue a prontidão pelos quatro sinais, dados, processo, dono e risco tratável. Use uma escala curta e, sobretudo, exija uma frase de evidência para cada nota alta: quem afirma valor alto precisa dizer onde ele aparece; quem afirma prontidão alta precisa mostrar o dado, o processo e o nome do dono.</p>
+<p data-i="e19">Um cenário para deixar isto concreto, assinalado como cenário e não como caso real: imagine uma empresa com três pedidos na mesa. Um assistente para responder perguntas frequentes de clientes, com dados organizados e dono nomeado. Um sistema para prever demanda, valioso, mas apoiado em dados que hoje estão espalhados e sem responsável. E uma automação de relatório de baixo impacto, fácil de ligar, que ninguém pediu com urgência. Na matriz, o primeiro entra como piloto, o segundo vai para preparação de terreno e o terceiro só entra se sobrar capacidade. Sem a matriz, a ordem provavelmente seria outra: a do fornecedor que gritou mais alto.</p>
+<p data-i="e20">Esta lógica conversa com a triagem que já publiquei neste site, a de avaliar cada caso por valor, dado, risco e tempo. A diferença é de função: a triagem avalia o caso individual; a matriz ordena o conjunto. Uma sem a outra deixa metade do trabalho por fazer.</p>
+<aside class="pullq"><p data-i="pq">Priorizar é dizer não com critério. Um portfólio de IA sem nãos é só uma lista de desejos com orçamento.</p></aside>
+<h2 data-i="e21">A minha previsão: a conversa de portfólio vai substituir a conversa de ferramentas</h2>
+<p data-i="e22">A minha previsão é que, nos próximos ciclos, a pergunta que separa as empresas vai mudar. Hoje, a maioria ainda pergunta qual ferramenta comprar. As empresas que estão construindo capacidade já perguntam outra coisa: qual é a ordem do nosso portfólio, o que está em piloto, o que está em preparação, o que foi descartado e por quê. Essa segunda conversa é menos animada e muito mais valiosa, porque é nela que a IA vira gestão em vez de coleção de experimentos.</p>
+<p data-i="e23">Por isso, deixo o exercício com que fecho quase todas as conversas de adoção: pegue a lista de ideias de IA da sua empresa e coloque cada uma num quadrante, com uma frase de evidência por eixo. Você vai descobrir que a lista encolhe, que dois ou três casos sobem com clareza e que o próximo passo fica óbvio. Não é comprar mais uma ferramenta. É decidir a ordem. Adopt AI. Transform Business.</p>
+<h2 data-i="e24">Fontes e referenciais</h2>
+<ul><li data-i-html="e25">National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, funções Map e Govern, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 30-12-2026).</li><li data-i-html="e26">ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado a 30-12-2026).</li><li data-i-html="e27">União Europeia, <em>Regulation (EU) 2024/1689 (AI Act)</em>, texto oficial, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado a 30-12-2026).</li></ul>
+<hr>
+<p data-i-html="e28"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment ajuda a sua organização a situar o nível real de maturidade de IA e a ordenar os próximos casos de uso com critério: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "igk": "Infographic", "e01": "AI use case prioritisation matrix: value and readiness decide the order", "cap": "Prioritising is not choosing what excites. It is choosing what comes first, what waits and what leaves the list.", "e02": "Every company I observe has the same scene: a list of AI ideas that only grows. A chatbot here, a copilot there, an automation requested by each team, an impressive vendor demo. The problem is not the list. The problem is that, without an ordering criterion, the list becomes the strategy. And a list is not a strategy: it is an inventory of wishes. In this article I present the instrument I use to turn that list into a portfolio decision: the AI use case prioritisation matrix, with only two axes, value and readiness.", "e03": "The mistake: prioritising by the prettiest demo", "e04": "The most common way to prioritise AI is also the worst: choosing the use case that made the best demo. A demo is built to impress. It uses clean data, a controlled scenario and a problem chosen for the tool to shine. None of that says whether that case deserves to be your company's first, or whether your company can execute it now.", "e05": "The result I see repeated: the company starts with the most visible case, not the most valuable or the most executable. Months later, the pilot stalls on data that does not exist, an owner who was never named or a risk nobody assessed. The wrong conclusion is usually that AI does not work. The right conclusion is different: the order was wrong from the start.", "e06": "Axis 1: value, the reason to enter", "e07": "Value is the first question, and it must be concrete: if this use case works, what changes? The answer fits five families: revenue, cost, time, quality or process risk. A case that observably changes none of them may be interesting as an experiment, but it does not deserve to compete for the top of the portfolio.", "e08": "Note that value is not enthusiasm. Enthusiasm is measured by the volume in the room during the presentation. Value is measured by the decision it feeds: which process becomes faster, cheaper, more reliable or less risky, and for whom. If nobody can say who gains what when the case works, the value is still a hypothesis, and it must be treated as a hypothesis, not as an investment justification.", "e09": "Axis 2: readiness, the condition to enter now", "e10": "Readiness is the question almost nobody asks before the pilot: can the company execute this now? Four signals answer it: the necessary data exists and can be used, the process is stable enough to receive AI, there is a clear owner for the case, and the risk involved is treatable with the controls the company has or can create.", "e11": "A high-value, low-readiness case is not a bad case. It is a case out of order. Treating it as an immediate priority is the recipe for the pilot that promises a lot and delivers a crisis meeting. The matrix exists precisely to separate these two conversations: why to enter, and whether it is possible to enter now.", "igt": "Prioritisation matrix: value x readiness", "q1t": "Q1. High value, high readiness: pilot first", "q1p": "Enter now, with a scale criterion defined before you start: what must happen for this case to become an operation.", "q2t": "Q2. High value, low readiness: prepare the ground", "q2p": "Do not discard it and do not force it. Data, owner and governance come before the pilot. The task now is to build the missing readiness.", "q3t": "Q3. Low value, high readiness: do it if it is cheap and fast", "q3p": "Execute without consuming the strategic agenda. Small, quick wins are useful, as long as they do not pretend to be transformation.", "q4t": "Q4. Low value, low readiness: discard without guilt", "q4p": "Leave the list. A good portfolio is also made of nos, and each no frees time, data and attention for what matters.", "ign": "The matrix does not decide for you. It forces the right conversation: value says why to enter, readiness says whether it is now.", "e12": "The four quadrants, one by one", "e13": "In quadrant 1, high value and high readiness, sits your serious pilot. This is where the company should concentrate owner, deadline and decision criterion. The mistake in this quadrant is treating the pilot as a showcase: a serious pilot is born with the scale question already written, so that success does not become a new improvisation problem.", "e14": "In quadrant 2, high value and low readiness, sits the most strategic and least glamorous work: preparing the ground. Organising the data, naming the owner, designing minimum governance, treating the risk. Whoever skips this stage to move faster ends up paying for the preparation later, in rework and incidents, with interest.", "e15": "In quadrant 3, low value and high readiness, lives the friendly trap: it is easy to do, so it gets done. There is nothing wrong with harvesting quick wins, as long as they do not take the place or the discourse of transformation. The danger is the company filling the portfolio with small wins while still having no relevant change.", "e16": "In quadrant 4, low value and low readiness, the right decision is the hardest to say out loud: no. Discarding without guilt is not a lack of ambition. It is the discipline that protects the other three quadrants. Each case discarded with a criterion is one meeting less, one risk less and one owner free for what really matters.", "e17": "How to score without turning the matrix into bureaucracy", "e18": "The matrix works with simple scoring. For each case, score value across the five families, revenue, cost, time, quality and risk, and score readiness across the four signals, data, process, owner and treatable risk. Use a short scale and, above all, demand one sentence of evidence for each high score: whoever claims high value must say where it shows up; whoever claims high readiness must show the data, the process and the owner's name.", "e19": "A scenario to make this concrete, marked as a scenario and not as a real case: imagine a company with three requests on the table. An assistant to answer frequent customer questions, with organised data and a named owner. A demand forecasting system, valuable, but resting on data that today is scattered and ownerless. And a low-impact report automation, easy to switch on, that nobody urgently asked for. On the matrix, the first enters as a pilot, the second goes to ground preparation and the third only enters if capacity remains. Without the matrix, the order would probably be a different one: that of the vendor who shouted loudest.", "e20": "This logic connects with the triage I have already published on this site, assessing each case by value, data, risk and time. The difference is one of function: triage assesses the individual case; the matrix orders the set. One without the other leaves half the work undone.", "pq": "Prioritising is saying no with a criterion. An AI portfolio without nos is just a wish list with a budget.", "e21": "My prediction: the portfolio conversation will replace the tool conversation", "e22": "My prediction is that, in the next cycles, the question that separates companies will change. Today, most still ask which tool to buy. The companies building capability already ask something else: what is the order of our portfolio, what is in pilot, what is in preparation, what was discarded and why. That second conversation is less lively and far more valuable, because it is where AI becomes management instead of a collection of experiments.", "e23": "So I leave the exercise with which I close almost every adoption conversation: take your company's list of AI ideas and place each one in a quadrant, with one sentence of evidence per axis. You will find that the list shrinks, that two or three cases rise clearly and that the next step becomes obvious. It is not buying one more tool. It is deciding the order. Adopt AI. Transform Business.", "e24": "Sources and references", "e25": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, Map and Govern functions, 2023, https://www.nist.gov/itl/ai-risk-management-framework (accessed 30-12-2026).", "e26": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (accessed 30-12-2026).", "e27": "European Union, <em>Regulation (EU) 2024/1689 (AI Act)</em>, official text, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (accessed 30-12-2026).", "e28": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment helps your organisation locate its real AI maturity level and order the next use cases with a criterion: <a href=\"/avaliacao/\">get the free assessment</a>.", "pg_title": "AI use case prioritisation matrix: value and readiness decide the order | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "igk": "Infografía", "e01": "Matriz de priorización de casos de uso de IA: el valor y la preparación deciden el orden", "cap": "Priorizar no es elegir lo que entusiasma. Es elegir lo que entra primero, lo que espera y lo que sale de la lista.", "e02": "Toda empresa que observo tiene la misma escena: una lista de ideas de IA que solo crece. Un chatbot aquí, un copiloto allá, una automatización pedida por cada área, una demostración impresionante de un proveedor. El problema no es la lista. El problema es que, sin un criterio de orden, la lista se convierte en la estrategia. Y una lista no es estrategia: es un inventario de deseos. En este artículo presento el instrumento que uso para transformar esa lista en decisión de portafolio: la matriz de priorización de casos de uso de IA, con solo dos ejes, valor y preparación.", "e03": "El error: priorizar por la demostración más bonita", "e04": "La forma más común de priorizar la IA es también la peor: elegir el caso de uso que hizo la mejor demostración. La demostración está hecha para impresionar. Usa datos limpios, un escenario controlado y un problema elegido para que la herramienta brille. Nada de eso dice si ese caso merece ser el primero de tu empresa, ni si tu empresa puede ejecutarlo ahora.", "e05": "El resultado que veo repetido: la empresa empieza por el caso más visible, no por el más valioso ni por el más ejecutable. Meses después, el piloto se atasca en un dato que no existe, un dueño que nunca fue nombrado o un riesgo que nadie evaluó. La conclusión equivocada suele ser que la IA no funciona. La conclusión correcta es otra: el orden estaba mal desde el principio.", "e06": "Eje 1: valor, la razón para entrar", "e07": "El valor es la primera pregunta, y debe ser concreta: si este caso de uso funciona, ¿qué cambia? La respuesta cabe en cinco familias: ingresos, costo, tiempo, calidad o riesgo del proceso. Un caso que no cambia ninguna de ellas de forma observable puede ser interesante como experimento, pero no merece disputar la cima del portafolio.", "e08": "Fíjate en que valor no es entusiasmo. El entusiasmo se mide por el volumen de la sala en la presentación. El valor se mide por la decisión que alimenta: qué proceso se vuelve más rápido, más barato, más confiable o menos riesgoso, y para quién. Si nadie puede decir quién gana qué cuando el caso funcione, el valor sigue siendo una hipótesis, y debe tratarse como hipótesis, no como justificación de inversión.", "e09": "Eje 2: preparación, la condición para entrar ahora", "e10": "La preparación es la pregunta que casi nadie hace antes del piloto: ¿la empresa puede ejecutar esto ahora? Cuatro señales responden: los datos necesarios existen y pueden usarse, el proceso es lo bastante estable para recibir la IA, existe un dueño claro para el caso y el riesgo implicado es tratable con los controles que la empresa tiene o puede crear.", "e11": "Un caso de alto valor y baja preparación no es un mal caso. Es un caso fuera de orden. Tratarlo como prioridad inmediata es la receta del piloto que promete mucho y entrega una reunión de crisis. La matriz existe exactamente para separar esas dos conversaciones: por qué entrar, y si ya es posible entrar.", "igt": "Matriz de priorización: valor x preparación", "q1t": "Q1. Valor alto, preparación alta: pilote primero", "q1p": "Entre ahora, con un criterio de escala definido antes de empezar: qué debe ocurrir para que este caso se convierta en operación.", "q2t": "Q2. Valor alto, preparación baja: prepare el terreno", "q2p": "No lo descarte ni lo fuerce. Datos, dueño y gobernanza vienen antes del piloto. La tarea ahora es construir la preparación que falta.", "q3t": "Q3. Valor bajo, preparación alta: hágalo si es barato y rápido", "q3p": "Ejecute sin consumir la agenda estratégica. Las ganancias pequeñas y rápidas son útiles, siempre que no finjan ser transformación.", "q4t": "Q4. Valor bajo, preparación baja: descarte sin culpa", "q4p": "Salga de la lista. Un buen portafolio también se hace de noes, y cada no libera tiempo, datos y atención para lo que importa.", "ign": "La matriz no decide por usted. Obliga a la conversación correcta: el valor dice por qué entrar, la preparación dice si es ahora.", "e12": "Los cuatro cuadrantes, uno a uno", "e13": "En el cuadrante 1, valor alto y preparación alta, está su piloto serio. Aquí la empresa debe concentrar dueño, plazo y criterio de decisión. El error en este cuadrante es tratar el piloto como vitrina: un piloto serio nace con la pregunta de escala ya escrita, para que el éxito no se convierta en un nuevo problema de improvisación.", "e14": "En el cuadrante 2, valor alto y preparación baja, está el trabajo más estratégico y menos glamoroso: preparar el terreno. Organizar los datos, nombrar al dueño, diseñar la gobernanza mínima, tratar el riesgo. Quien se salta esta etapa para acelerar termina pagando la preparación después, en retrabajo y en incidentes, con intereses.", "e15": "En el cuadrante 3, valor bajo y preparación alta, vive la trampa simpática: es fácil de hacer, entonces se hace. No hay nada malo en cosechar ganancias rápidas, siempre que no ocupen el lugar ni el discurso de la transformación. El peligro es que la empresa llene el portafolio de pequeñas victorias y siga sin ningún cambio relevante.", "e16": "En el cuadrante 4, valor bajo y preparación baja, la decisión correcta es la más difícil de decir en voz alta: no. Descartar sin culpa no es falta de ambición. Es la disciplina que protege a los otros tres cuadrantes. Cada caso descartado con criterio es una reunión menos, un riesgo menos y un dueño libre para lo que realmente importa.", "e17": "Cómo puntuar sin convertir la matriz en burocracia", "e18": "La matriz funciona con una puntuación simple. Para cada caso, puntúe el valor por las cinco familias, ingresos, costo, tiempo, calidad y riesgo, y puntúe la preparación por las cuatro señales, datos, proceso, dueño y riesgo tratable. Use una escala corta y, sobre todo, exija una frase de evidencia por cada nota alta: quien afirma valor alto debe decir dónde aparece; quien afirma preparación alta debe mostrar el dato, el proceso y el nombre del dueño.", "e19": "Un escenario para concretar esto, señalado como escenario y no como caso real: imagine una empresa con tres pedidos sobre la mesa. Un asistente para responder preguntas frecuentes de clientes, con datos organizados y dueño nombrado. Un sistema para prever la demanda, valioso, pero apoyado en datos que hoy están dispersos y sin responsable. Y una automatización de informes de bajo impacto, fácil de activar, que nadie pidió con urgencia. En la matriz, el primero entra como piloto, el segundo va a preparación del terreno y el tercero solo entra si sobra capacidad. Sin la matriz, el orden probablemente sería otro: el del proveedor que gritó más fuerte.", "e20": "Esta lógica conversa con la clasificación que ya publiqué en este sitio, la de evaluar cada caso por valor, dato, riesgo y tiempo. La diferencia es de función: la clasificación evalúa el caso individual; la matriz ordena el conjunto. Una sin la otra deja la mitad del trabajo sin hacer.", "pq": "Priorizar es decir no con criterio. Un portafolio de IA sin noes es solo una lista de deseos con presupuesto.", "e21": "Mi predicción: la conversación de portafolio sustituirá a la conversación de herramientas", "e22": "Mi predicción es que, en los próximos ciclos, la pregunta que separa a las empresas cambiará. Hoy, la mayoría aún pregunta qué herramienta comprar. Las empresas que están construyendo capacidad ya preguntan otra cosa: cuál es el orden de nuestro portafolio, qué está en piloto, qué está en preparación, qué se descartó y por qué. Esa segunda conversación es menos animada y mucho más valiosa, porque es donde la IA se convierte en gestión en lugar de colección de experimentos.", "e23": "Por eso dejo el ejercicio con el que cierro casi todas las conversaciones de adopción: tome la lista de ideas de IA de su empresa y coloque cada una en un cuadrante, con una frase de evidencia por eje. Descubrirá que la lista se encoge, que dos o tres casos suben con claridad y que el próximo paso se vuelve obvio. No es comprar una herramienta más. Es decidir el orden. Adopt AI. Transform Business.", "e24": "Fuentes y referencias", "e25": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, funciones Map y Govern, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado el 30-12-2026).", "e26": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado el 30-12-2026).", "e27": "Unión Europea, <em>Regulation (EU) 2024/1689 (AI Act)</em>, texto oficial, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado el 30-12-2026).", "e28": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment ayuda a tu organización a situar su nivel real de madurez de IA y a ordenar los próximos casos de uso con criterio: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "pg_title": "Matriz de priorización de casos de uso de IA: el valor y la preparación deciden el orden | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
+</body>
+</html>
