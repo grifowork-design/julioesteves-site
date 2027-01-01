@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklist antes de colocar um agente em produção | Julio Esteves</title>
+<meta name="description" content="Colocar um agente de IA em produção é uma decisão operacional, não uma comemoração de projeto. Seis verificações, dono, tarefa, dados, autonomia, registro e interrupção, que separam automação séria de risco improvisado, com destaque para o erro mais comum: os dados sem controle.">
+<link rel="canonical" href="https://julioesteves.com/artigos/checklist-agente-ia-em-producao/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Checklist antes de colocar um agente em produção | Julio Esteves">
+<meta property="og:description" content="Colocar um agente de IA em produção é uma decisão operacional, não uma comemoração de projeto. Seis verificações, dono, tarefa, dados, autonomia, registro e interrupção, que separam automação séria de risco improvisado, com destaque para o erro mais comum: os dados sem controle.">
+<meta property="og:url" content="https://julioesteves.com/artigos/checklist-agente-ia-em-producao/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2027-01-01">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Checklist antes de colocar um agente em produção | Julio Esteves">
+<meta name="twitter:description" content="Colocar um agente de IA em produção é uma decisão operacional, não uma comemoração de projeto. Seis verificações, dono, tarefa, dados, autonomia, registro e interrupção, que separam automação séria de risco improvisado, com destaque para o erro mais comum: os dados sem controle.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Checklist antes de colocar um agente em produção",
+ "description": "Colocar um agente de IA em produção é uma decisão operacional, não uma comemoração de projeto. Seis verificações, dono, tarefa, dados, autonomia, registro e interrupção, que separam automação séria de risco improvisado, com destaque para o erro mais comum: os dados sem controle.",
+ "image": [
+  "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2027-01-01",
+ "dateModified": "2027-01-01",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/checklist-agente-ia-em-producao/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Checklist antes de colocar um agente em produção",
+   "item": "https://julioesteves.com/artigos/checklist-agente-ia-em-producao/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="e01">Checklist antes de colocar um agente em produção</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop" alt="Fotografia: equipe acompanhando uma tela com um sistema em operação" width="1200" height="675">
+<figcaption data-i="cap">Produção não é o fim do teste. É o começo da responsabilidade.</figcaption></figure>
+<p class="lede" data-i="e02">Há um momento em que quase toda empresa com agentes de IA erra: o dia da entrada em produção. O projeto funcionou no teste, a demonstração convenceu, a equipe comemora, e o agente passa a agir sobre clientes, dados e processos reais sem que ninguém tenha respondido às perguntas básicas de operação. Eu vejo esse padrão se repetir: a liberação é tratada como a linha de chegada, quando ela é exatamente o contrário. Neste artigo deixo a checklist que uso antes de qualquer agente entrar em produção: seis verificações simples. Falhar numa delas não significa cancelar o agente. Significa que ele ainda não está pronto, e que o item em falta é o trabalho que falta fazer.</p>
+<h2 data-i="e03">O erro: tratar produção como comemoração</h2>
+<p data-i="e04">No ambiente de teste, o erro de um agente custa pouco: uma resposta ruim é apagada, um fluxo errado é refeito, ninguém fora da equipe fica sabendo. Em produção, o mesmo erro muda de natureza. Ele atinge um cliente, altera um registro, dispara uma comunicação ou toma uma decisão que alguém vai precisar desfazer explicando o que aconteceu. A tecnologia é a mesma. A responsabilidade é outra.</p>
+<p data-i="e05">Por isso, colocar um agente em produção não é uma etapa técnica. É uma decisão operacional, com dono, limite e plano de saída. As seis verificações a seguir não pedem documento longo nem comitê. Pedem respostas concretas, escritas antes da liberação, quando corrigir ainda é barato. E deixo um aviso desde já: o item 3, os dados sob controle, é onde a maioria das empresas falha, quase sempre sem perceber.</p>
+<h2 data-i="e06">Verificação 1: dono nomeado</h2>
+<p data-i="e07">Uma pessoa responde pelo agente. Não a equipe, não a área, não o fornecedor: uma pessoa, com nome, com autoridade para limitar o agente e com a obrigação de olhar para ele depois que a novidade passa. Se o agente errar em produção, é esse nome que aparece na primeira pergunta, a mesma que faço sempre: quem responde por isso?</p>
+<p data-i="e08">Dono nomeado não é dono decorativo. É quem aprova mudanças no comportamento do agente, quem recebe os alertas e quem decide, com critério combinado antes, se ele continua, é corrigido ou sai do ar. Agente sem dono não é autonomia. É risco distribuído sem endereço.</p>
+<h2 data-i="e09">Verificação 2: tarefa delimitada</h2>
+<p data-i="e10">Antes da liberação, a tarefa do agente precisa caber numa descrição curta: qual é a entrada, qual é a saída esperada e qual é o critério para dizer que a saída é boa. Se ninguém consegue escrever essas três linhas, o agente não tem tarefa. Tem uma intenção vaga, e intenção vaga em produção vira comportamento imprevisível.</p>
+<p data-i="e11">Delimitar a tarefa é também delimitar o que está fora dela. Um agente de triagem não decide a resposta final ao cliente. Um agente de resumo não altera o documento original. A fronteira explícita protege a empresa do desvio mais comum dos agentes: fazer um pouco mais do que foi pedido, porque tecnicamente ele consegue.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i="igt">Checklist: agente em produção, as 6 verificações</h3><div class="ig-levels"><div class="lv"><div class="ln">1</div><div><b data-i="c1t">1. Dono nomeado</b><p data-i="c1p">Uma pessoa responde pelo agente, aprova mudanças e decide sobre a continuidade.</p></div></div><div class="lv"><div class="ln">2</div><div><b data-i="c2t">2. Tarefa delimitada</b><p data-i="c2p">Entrada, saída e critério de qualidade escritos antes da liberação.</p></div></div><div class="lv on"><div class="ln">3</div><div><b data-i="c3t">3. Dados sob controle</b><p data-i="c3p">Fontes permitidas, dados sensíveis tratados e acessos revisados. O erro mais comum.</p></div><span class="act">Erro comum</span></div><div class="lv"><div class="ln">4</div><div><b data-i="c4t">4. Autonomia explícita</b><p data-i="c4p">Sugerir, executar com aprovação ou executar com auditoria: um modo, declarado.</p></div></div><div class="lv"><div class="ln">5</div><div><b data-i="c5t">5. Registro desde o primeiro dia</b><p data-i="c5p">Ações registradas desde a liberação, não depois do primeiro problema.</p></div></div><div class="lv"><div class="ln">6</div><div><b data-i="c6t">6. Interrupção testada</b><p data-i="c6p">Quem para, como para e o que acontece com o trabalho em curso, ensaiado antes.</p></div></div></div><p class="ig-note" data-i="ign">Regra prática: item sem resposta não cancela o agente. Ele define o trabalho que falta antes da liberação.</p></div>
+<h2 data-i="e12">Verificação 3: dados sob controle, o erro mais comum</h2>
+<p data-i="e13">É aqui que a maioria falha. O agente é liberado com acesso ao que estava disponível no ambiente de teste e ninguém revisa, fonte por fonte, o que ele pode ler, alterar ou compartilhar em produção. Documentos internos, dados de clientes, históricos que contêm informação sensível: tudo o que o agente alcança passa a fazer parte do seu perímetro de risco, tenha alguém decidido isso ou não.</p>
+<p data-i="e14">A verificação tem três perguntas: quais fontes são permitidas, quais dados sensíveis estão tratados ou fora do alcance, e quem revisou os acessos com olhar de produção, não de demonstração. Essa disciplina conversa diretamente com a função Map do NIST AI RMF 1.0, mapear contexto, dados e impacto antes de escalar, e com a lógica de risco do Regulation (EU) 2024/1689, o EU AI Act: o controle acompanha a consequência do uso, não o entusiasmo do projeto.</p>
+<h2 data-i="e15">Verificação 4: nível de autonomia explícito</h2>
+<p data-i="e16">Todo agente trabalha num de três modos: sugerir, e o humano decide antes da ação; executar com aprovação, e o humano valida os passos relevantes; ou executar com auditoria, e o humano revisa por registro, amostragem e exceção. Os três modos são legítimos. O que não é legítimo é o agente operar sem que ninguém tenha declarado em qual deles ele está.</p>
+<p data-i="e17">A escolha do modo depende do custo do erro e da reversibilidade da ação. Erro barato e reversível admite auditoria. Erro caro ou irreversível pede aprovação antes. Quando a empresa não faz essa conta na liberação, ela a faz depois, na pior hora: a da explicação do incidente.</p>
+<h2 data-i="e18">Verificação 5: registro de ações desde o primeiro dia</h2>
+<p data-i="e19">O que o agente fez, quando fez, com que dados e com que resultado precisa ficar registrado desde o primeiro dia de produção. Não depois do primeiro problema, quando a empresa descobre que não consegue reconstruir a sequência que levou ao erro. Registro não é burocracia de auditoria: é a matéria-prima de qualquer supervisão, correção ou defesa séria do uso.</p>
+<p data-i="e20">Um cenário para deixar isto concreto, assinalado como cenário e não como caso real: imagine um agente de atendimento que passa a responder clientes em produção sem registro estruturado das respostas. Na terceira semana, um cliente contesta uma informação recebida. Sem registro, a empresa não sabe se a resposta saiu do agente, de um humano ou de uma versão antiga do fluxo. O problema deixou de ser a resposta errada. Passou a ser a impossibilidade de saber. Com registro desde o primeiro dia, o mesmo incidente é uma correção de uma tarde.</p>
+<h2 data-i="e21">Verificação 6: plano de interrupção testado</h2>
+<p data-i="e22">A última verificação é a que separa discurso de desenho: quem pode parar o agente, como ele é parado na prática e o que acontece com o trabalho que estava em curso quando ele para. Se a resposta for teórica, ela não existe. Plano de interrupção precisa ser testado, com o agente ainda em ambiente controlado, do mesmo jeito que se testa qualquer saída de emergência antes de precisar dela.</p>
+<p data-i="e23">Repare que interromper não é punir o agente nem admitir fracasso do projeto. É a garantia que torna os outros cinco itens reais: dono sem botão de parada é espectador, autonomia sem interrupção é aposta, registro sem interrupção é apenas o arquivo do acidente. A função Manage do NIST AI RMF trata exatamente disto: responder a incidentes e ajustar o sistema como rotina de gestão, não como improviso.</p>
+<aside class="pullq"><p data-i="pq">Produção não é o fim do teste. É o começo da responsabilidade.</p></aside>
+<h2 data-i="e24">A minha previsão: liberação de agente vai virar um ato formal de gestão</h2>
+<p data-i="e25">A minha previsão é que, nos próximos ciclos, colocar um agente em produção vai deixar de ser um momento informal da equipe técnica e vai virar um ato formal de gestão, com checklist assinado, dono nomeado e autonomia declarada, do mesmo jeito que empresas sérias tratam a entrada de um sistema crítico ou de um fornecedor relevante. Os referenciais já apontam nessa direção: o sistema de gestão de IA da ISO/IEC 42001:2023 pede responsabilidades, controles e melhoria contínua, e a lógica do EU AI Act empurra a supervisão humana e o registro para o centro dos usos relevantes.</p>
+<p data-i="e26">As empresas que chegarem lá primeiro vão liberar agentes mais rápido, não mais devagar, porque a confiança para escalar nasce exatamente dessas seis respostas. As que continuarem liberando por comemoração vão aprender a checklist do jeito caro: item por item, incidente por incidente. Antes da próxima liberação na sua empresa, passe pelas seis verificações por escrito. A que ficar em branco é o seu próximo trabalho. Govern Responsibly. Scale Confidently.</p>
+<h2 data-i="e27">Fontes e referenciais</h2>
+<ul><li data-i-html="e28">National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, funções Map e Manage, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 01-01-2027).</li><li data-i-html="e29">União Europeia, <em>Regulation (EU) 2024/1689 (AI Act)</em>, texto oficial, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado a 01-01-2027).</li><li data-i-html="e30">ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado a 01-01-2027).</li></ul>
+<hr>
+<p data-i-html="e31"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment ajuda a sua organização a situar o nível real de maturidade de IA e a verificar, antes da próxima liberação, se dono, governança e supervisão já existem: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "igk": "Infographic", "e01": "Checklist before putting an AI agent into production", "cap": "Production is not the end of testing. It is the beginning of responsibility.", "e02": "There is a moment when almost every company with AI agents gets it wrong: the day of going into production. The project worked in testing, the demo convinced everyone, the team celebrates, and the agent starts acting on real customers, data and processes without anyone having answered the basic questions of operation. I see this pattern repeat: go-live is treated as the finish line, when it is exactly the opposite. In this article I leave the checklist I use before any agent enters production: six simple checks. Failing one of them does not mean cancelling the agent. It means it is not ready yet, and that the missing item is the work that still needs doing.", "e03": "The mistake: treating production as a celebration", "e04": "In a test environment, an agent error costs little: a bad answer is deleted, a wrong flow is redone, nobody outside the team hears about it. In production, the same error changes nature. It reaches a customer, alters a record, triggers a communication or makes a decision that someone will have to undo while explaining what happened. The technology is the same. The responsibility is different.", "e05": "That is why putting an agent into production is not a technical step. It is an operational decision, with an owner, limits and an exit plan. The six checks that follow require no long document and no committee. They require concrete answers, written before go-live, when fixing things is still cheap. And one warning upfront: item 3, data under control, is where most companies fail, usually without noticing.", "e06": "Check 1: a named owner", "e07": "One person answers for the agent. Not the team, not the department, not the vendor: one person, with a name, with the authority to limit the agent and the duty to keep watching it after the novelty fades. If the agent errs in production, that name appears in the first question, the one I always ask: who answers for this?", "e08": "A named owner is not a decorative owner. It is who approves changes to the agent behaviour, who receives the alerts and who decides, with criteria agreed in advance, whether it continues, is corrected or is taken offline. An agent without an owner is not autonomy. It is risk distributed with no address.", "e09": "Check 2: a delimited task", "e10": "Before go-live, the agent task must fit in a short description: what the input is, what the expected output is and what the criterion is for calling the output good. If nobody can write those three lines, the agent has no task. It has a vague intention, and a vague intention in production becomes unpredictable behaviour.", "e11": "Delimiting the task also means delimiting what lies outside it. A triage agent does not decide the final answer to the customer. A summarising agent does not alter the original document. The explicit boundary protects the company from the most common agent drift: doing a little more than was asked, because technically it can.", "igt": "Checklist: agent in production, the 6 checks", "c1t": "1. Named owner", "c1p": "One person answers for the agent, approves changes and decides on continuity.", "c2t": "2. Delimited task", "c2p": "Input, output and quality criterion written before go-live.", "c3t": "3. Data under control", "c3p": "Permitted sources, sensitive data handled and access reviewed. The most common failure.", "c4t": "4. Explicit autonomy", "c4p": "Suggest, execute with approval or execute with audit: one mode, declared.", "c5t": "5. Logging from day one", "c5p": "Actions logged from go-live, not after the first problem.", "c6t": "6. Tested interruption", "c6p": "Who stops it, how it stops and what happens to work in progress, rehearsed beforehand.", "ign": "Practical rule: an unanswered item does not cancel the agent. It defines the work missing before go-live.", "e12": "Check 3: data under control, the most common failure", "e13": "This is where most fail. The agent is released with access to whatever was available in the test environment and nobody reviews, source by source, what it can read, alter or share in production. Internal documents, customer data, histories containing sensitive information: everything the agent can reach becomes part of its risk perimeter, whether someone decided that or not.", "e14": "The check has three questions: which sources are permitted, which sensitive data is handled or out of reach, and who reviewed the access with a production mindset, not a demo mindset. This discipline speaks directly to the Map function of the NIST AI RMF 1.0, mapping context, data and impact before scaling, and to the risk logic of Regulation (EU) 2024/1689, the EU AI Act: control follows the consequence of use, not the enthusiasm of the project.", "e15": "Check 4: an explicit level of autonomy", "e16": "Every agent works in one of three modes: suggest, and the human decides before the action; execute with approval, and the human validates the relevant steps; or execute with audit, and the human reviews by log, sampling and exception. All three modes are legitimate. What is not legitimate is an agent operating without anyone having declared which mode it is in.", "e17": "The choice of mode depends on the cost of error and the reversibility of the action. A cheap, reversible error allows audit. An expensive or irreversible error calls for approval beforehand. When a company does not do this maths at go-live, it does it later, at the worst possible time: when explaining the incident.", "e18": "Check 5: logging of actions from day one", "e19": "What the agent did, when it did it, with which data and with what result must be logged from the first day of production. Not after the first problem, when the company discovers it cannot reconstruct the sequence that led to the error. Logging is not audit bureaucracy: it is the raw material of any serious supervision, correction or defence of the use.", "e20": "A scenario to make this concrete, marked as a scenario and not as a real case: imagine a support agent that starts answering customers in production without structured logging of its answers. In the third week, a customer disputes information received. Without a log, the company does not know whether the answer came from the agent, from a human or from an old version of the flow. The problem is no longer the wrong answer. It is the impossibility of knowing. With logging from day one, the same incident is an afternoon correction.", "e21": "Check 6: a tested interruption plan", "e22": "The last check is the one that separates talk from design: who can stop the agent, how it is stopped in practice and what happens to the work in progress when it stops. If the answer is theoretical, it does not exist. An interruption plan must be tested, with the agent still in a controlled environment, the same way any emergency exit is tested before it is needed.", "e23": "Note that interrupting is not punishing the agent or admitting project failure. It is the guarantee that makes the other five items real: an owner without a stop button is a spectator, autonomy without interruption is a bet, logging without interruption is just the archive of the accident. The Manage function of the NIST AI RMF is exactly about this: responding to incidents and adjusting the system as a management routine, not as improvisation.", "pq": "Production is not the end of testing. It is the beginning of responsibility.", "e24": "My prediction: agent go-live will become a formal act of management", "e25": "My prediction is that, in the next cycles, putting an agent into production will stop being an informal moment of the technical team and will become a formal act of management, with a signed checklist, a named owner and declared autonomy, in the same way serious companies treat the entry of a critical system or a relevant vendor. The references already point in that direction: the AI management system of ISO/IEC 42001:2023 calls for responsibilities, controls and continual improvement, and the logic of the EU AI Act pushes human oversight and logging to the centre of relevant uses.", "e26": "Companies that get there first will release agents faster, not slower, because the confidence to scale is born precisely from these six answers. Those that keep releasing by celebration will learn the checklist the expensive way: item by item, incident by incident. Before the next go-live in your company, go through the six checks in writing. The one left blank is your next job. Govern Responsibly. Scale Confidently.", "e27": "Sources and references", "e28": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, Map and Manage functions, 2023, https://www.nist.gov/itl/ai-risk-management-framework (accessed 01-01-2027).", "e29": "European Union, <em>Regulation (EU) 2024/1689 (AI Act)</em>, official text, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (accessed 01-01-2027).", "e30": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (accessed 01-01-2027).", "e31": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment helps your organisation locate its real AI maturity level and check, before the next go-live, whether owner, governance and oversight already exist: <a href=\"/avaliacao/\">get the free assessment</a>.", "pg_title": "Checklist before putting an AI agent into production | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "igk": "Infografía", "e01": "Lista de verificación antes de poner un agente en producción", "cap": "La producción no es el fin de la prueba. Es el comienzo de la responsabilidad.", "e02": "Hay un momento en el que casi toda empresa con agentes de IA se equivoca: el día de la entrada en producción. El proyecto funcionó en la prueba, la demostración convenció, el equipo celebra, y el agente pasa a actuar sobre clientes, datos y procesos reales sin que nadie haya respondido a las preguntas básicas de operación. Veo repetirse este patrón: la liberación se trata como la línea de llegada, cuando es exactamente lo contrario. En este artículo dejo la lista de verificación que uso antes de que cualquier agente entre en producción: seis verificaciones simples. Fallar en una de ellas no significa cancelar el agente. Significa que aún no está listo, y que el punto que falta es el trabajo que falta hacer.", "e03": "El error: tratar la producción como una celebración", "e04": "En el entorno de prueba, el error de un agente cuesta poco: una respuesta mala se borra, un flujo equivocado se rehace, nadie fuera del equipo se entera. En producción, el mismo error cambia de naturaleza. Alcanza a un cliente, altera un registro, dispara una comunicación o toma una decisión que alguien tendrá que deshacer explicando lo que ocurrió. La tecnología es la misma. La responsabilidad es otra.", "e05": "Por eso, poner un agente en producción no es un paso técnico. Es una decisión operativa, con dueño, límite y plan de salida. Las seis verificaciones siguientes no piden un documento largo ni un comité. Piden respuestas concretas, escritas antes de la liberación, cuando corregir todavía es barato. Y dejo un aviso desde ya: el punto 3, los datos bajo control, es donde la mayoría de las empresas falla, casi siempre sin percibirlo.", "e06": "Verificación 1: dueño nombrado", "e07": "Una persona responde por el agente. No el equipo, no el área, no el proveedor: una persona, con nombre, con autoridad para limitar al agente y con la obligación de seguirlo mirando después de que pasa la novedad. Si el agente se equivoca en producción, ese nombre aparece en la primera pregunta, la que hago siempre: ¿quién responde por esto?", "e08": "Dueño nombrado no es dueño decorativo. Es quien aprueba cambios en el comportamiento del agente, quien recibe las alertas y quien decide, con un criterio acordado antes, si continúa, se corrige o sale del aire. Un agente sin dueño no es autonomía. Es riesgo distribuido sin dirección.", "e09": "Verificación 2: tarea delimitada", "e10": "Antes de la liberación, la tarea del agente debe caber en una descripción corta: cuál es la entrada, cuál es la salida esperada y cuál es el criterio para decir que la salida es buena. Si nadie puede escribir esas tres líneas, el agente no tiene tarea. Tiene una intención vaga, y una intención vaga en producción se convierte en comportamiento imprevisible.", "e11": "Delimitar la tarea es también delimitar lo que está fuera de ella. Un agente de clasificación no decide la respuesta final al cliente. Un agente de resumen no altera el documento original. La frontera explícita protege a la empresa de la desviación más común de los agentes: hacer un poco más de lo pedido, porque técnicamente puede.", "igt": "Lista de verificación: agente en producción, las 6 verificaciones", "c1t": "1. Dueño nombrado", "c1p": "Una persona responde por el agente, aprueba cambios y decide sobre la continuidad.", "c2t": "2. Tarea delimitada", "c2p": "Entrada, salida y criterio de calidad escritos antes de la liberación.", "c3t": "3. Datos bajo control", "c3p": "Fuentes permitidas, datos sensibles tratados y accesos revisados. El error más común.", "c4t": "4. Autonomía explícita", "c4p": "Sugerir, ejecutar con aprobación o ejecutar con auditoría: un modo, declarado.", "c5t": "5. Registro desde el primer día", "c5p": "Acciones registradas desde la liberación, no después del primer problema.", "c6t": "6. Interrupción probada", "c6p": "Quién para, cómo para y qué ocurre con el trabajo en curso, ensayado antes.", "ign": "Regla práctica: un punto sin respuesta no cancela el agente. Define el trabajo que falta antes de la liberación.", "e12": "Verificación 3: datos bajo control, el error más común", "e13": "Aquí es donde la mayoría falla. El agente se libera con acceso a lo que estaba disponible en el entorno de prueba y nadie revisa, fuente por fuente, lo que puede leer, alterar o compartir en producción. Documentos internos, datos de clientes, historiales que contienen información sensible: todo lo que el agente alcanza pasa a formar parte de su perímetro de riesgo, lo haya decidido alguien o no.", "e14": "La verificación tiene tres preguntas: qué fuentes están permitidas, qué datos sensibles están tratados o fuera del alcance, y quién revisó los accesos con mirada de producción, no de demostración. Esta disciplina conversa directamente con la función Map del NIST AI RMF 1.0, mapear contexto, datos e impacto antes de escalar, y con la lógica de riesgo del Regulation (EU) 2024/1689, el EU AI Act: el control acompaña la consecuencia del uso, no el entusiasmo del proyecto.", "e15": "Verificación 4: nivel de autonomía explícito", "e16": "Todo agente trabaja en uno de tres modos: sugerir, y el humano decide antes de la acción; ejecutar con aprobación, y el humano valida los pasos relevantes; o ejecutar con auditoría, y el humano revisa por registro, muestreo y excepción. Los tres modos son legítimos. Lo que no es legítimo es que el agente opere sin que nadie haya declarado en cuál de ellos está.", "e17": "La elección del modo depende del costo del error y de la reversibilidad de la acción. Un error barato y reversible admite auditoría. Un error caro o irreversible pide aprobación antes. Cuando la empresa no hace esta cuenta en la liberación, la hace después, en la peor hora: la de explicar el incidente.", "e18": "Verificación 5: registro de acciones desde el primer día", "e19": "Lo que el agente hizo, cuándo lo hizo, con qué datos y con qué resultado debe quedar registrado desde el primer día de producción. No después del primer problema, cuando la empresa descubre que no puede reconstruir la secuencia que llevó al error. El registro no es burocracia de auditoría: es la materia prima de cualquier supervisión, corrección o defensa seria del uso.", "e20": "Un escenario para concretar esto, señalado como escenario y no como caso real: imagine un agente de atención que pasa a responder clientes en producción sin registro estructurado de las respuestas. En la tercera semana, un cliente cuestiona una información recibida. Sin registro, la empresa no sabe si la respuesta salió del agente, de un humano o de una versión antigua del flujo. El problema dejó de ser la respuesta equivocada. Pasó a ser la imposibilidad de saber. Con registro desde el primer día, el mismo incidente es una corrección de una tarde.", "e21": "Verificación 6: plan de interrupción probado", "e22": "La última verificación es la que separa el discurso del diseño: quién puede parar al agente, cómo se para en la práctica y qué ocurre con el trabajo que estaba en curso cuando se para. Si la respuesta es teórica, no existe. El plan de interrupción debe probarse, con el agente aún en un entorno controlado, del mismo modo que se prueba cualquier salida de emergencia antes de necesitarla.", "e23": "Fíjese en que interrumpir no es castigar al agente ni admitir el fracaso del proyecto. Es la garantía que vuelve reales los otros cinco puntos: un dueño sin botón de parada es un espectador, la autonomía sin interrupción es una apuesta, el registro sin interrupción es solo el archivo del accidente. La función Manage del NIST AI RMF trata exactamente de esto: responder a incidentes y ajustar el sistema como rutina de gestión, no como improvisación.", "pq": "La producción no es el fin de la prueba. Es el comienzo de la responsabilidad.", "e24": "Mi predicción: la liberación de un agente se convertirá en un acto formal de gestión", "e25": "Mi predicción es que, en los próximos ciclos, poner un agente en producción dejará de ser un momento informal del equipo técnico y se convertirá en un acto formal de gestión, con lista firmada, dueño nombrado y autonomía declarada, del mismo modo que las empresas serias tratan la entrada de un sistema crítico o de un proveedor relevante. Los referentes ya apuntan en esa dirección: el sistema de gestión de IA de la ISO/IEC 42001:2023 pide responsabilidades, controles y mejora continua, y la lógica del EU AI Act empuja la supervisión humana y el registro al centro de los usos relevantes.", "e26": "Las empresas que lleguen allí primero liberarán agentes más rápido, no más despacio, porque la confianza para escalar nace exactamente de estas seis respuestas. Las que sigan liberando por celebración aprenderán la lista del modo caro: punto por punto, incidente por incidente. Antes de la próxima liberación en su empresa, pase por las seis verificaciones por escrito. La que quede en blanco es su próximo trabajo. Govern Responsibly. Scale Confidently.", "e27": "Fuentes y referencias", "e28": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, funciones Map y Manage, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado el 01-01-2027).", "e29": "Unión Europea, <em>Regulation (EU) 2024/1689 (AI Act)</em>, texto oficial, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado el 01-01-2027).", "e30": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado el 01-01-2027).", "e31": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment ayuda a tu organización a situar su nivel real de madurez de IA y a verificar, antes de la próxima liberación, si dueño, gobernanza y supervisión ya existen: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "pg_title": "Lista de verificación antes de poner un agente en producción | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
+</body>
+</html>
