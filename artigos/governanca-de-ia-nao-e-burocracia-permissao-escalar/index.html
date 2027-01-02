@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Governança de IA não é burocracia: é permissão para escalar | Julio Esteves</title>
+<meta name="description" content="Quem trata governança de IA como burocracia acaba governando no improviso quando o primeiro incidente aparece. Governança proporcional, com inventário, classificação por risco e responsáveis nomeados, é o que permite escalar IA sem perder o controle.">
+<link rel="canonical" href="https://julioesteves.com/artigos/governanca-de-ia-nao-e-burocracia-permissao-escalar/">
+<link rel="icon" href="/foto-principal-oculos.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f7f4;--bg2:#ffffff;--line:#e2e5e0;--acc:#0d7a87;--teal:#0d7a87;--teal2:#0d7a87;--ink:#101c26;--txt:#101c26;--mut:#51626f;--rad:20px;--shadow:0 12px 32px rgba(16,28,38,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;line-height:1.65}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+header.site{padding:28px 0 6px}
+.logo{font-family:Anton,sans-serif;font-size:25px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:3px}
+.snav{display:flex;gap:22px;font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em}
+.snav a{color:var(--mut);text-decoration:none}.snav a:hover{color:var(--acc)}.snav a.on{color:var(--acc)}
+.kicker{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.34em;color:var(--acc);text-transform:uppercase}
+h1{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,4.8vw,54px);line-height:1.06;letter-spacing:.005em;margin:20px 0 26px;color:var(--ink)}
+article h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(24px,3vw,32px);line-height:1.2;margin:46px 0 16px;color:var(--ink)}
+article h3{font-family:Poppins,sans-serif;font-weight:700;font-size:20px;margin:30px 0 12px;color:var(--ink)}
+article p{color:#2b3a45;font-size:17px;margin:0 0 18px}
+article ul,article ol{margin:0 0 18px 22px;color:#2b3a45;font-size:17px}
+article li{margin-bottom:8px}
+article hr{border:none;border-top:1px solid var(--line);margin:38px 0}
+article em{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;padding:15px 28px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid #b7c1c8;color:var(--ink)}
+.lede{font-size:19px;color:#3c4c58;margin-bottom:26px;border-left:3px solid var(--acc);padding-left:20px}
+.card{display:block;background:#fff;border:none;box-shadow:var(--shadow);border-radius:var(--rad);padding:26px;margin-bottom:18px;text-decoration:none}
+.card h2{font-family:Poppins,sans-serif;font-size:23px;font-weight:700;color:var(--ink);margin:8px 0 10px}
+.card h3{font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:var(--ink);margin:8px 0 8px;line-height:1.3}
+.card p{color:var(--mut);font-size:15px}
+.card .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.card.has-img{display:flex;gap:24px;align-items:center;padding:18px}
+.card.has-img img.thumb{width:240px;height:160px;object-fit:cover;border-radius:14px;flex:0 0 auto;display:block}
+.card.has-img .cb{min-width:0}
+main{padding:30px 0 80px}
+footer{border-top:1px solid var(--line);margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px;gap:14px;flex-wrap:wrap;max-width:1240px}
+footer small{color:var(--mut)}
+footer .logo{font-size:19px;border-bottom:none;padding-bottom:0}
+.backlink{font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.backlink a{color:var(--acc);text-decoration:none}
+.hero{margin:10px 0 32px}.hero img{width:100%;height:auto;border-radius:var(--rad);border:none;display:block;background:#eceee9;box-shadow:var(--shadow)}.hero figcaption{color:var(--mut);font-size:13.5px;margin-top:12px}
+.byline{display:flex;gap:14px;align-items:center;margin:22px 0 4px}
+.byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid var(--acc)}
+.byline .bn{font-family:Poppins,sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.byline .bm{color:var(--mut);font-size:13px}
+.meta{color:var(--mut);font-size:13.5px;margin-bottom:10px}
+.infog{background:#fff;border:none;border-radius:24px;box-shadow:var(--shadow);padding:34px;margin:38px 0}
+.infog .ig-k{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.24em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.infog h3{font-family:Poppins,sans-serif;font-weight:700;font-size:21px;margin:0 0 20px;color:var(--ink)}
+.ig-flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.ig-step{flex:1 1 150px;background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 8px 4px}
+.ig-step .n{font-family:Anton,sans-serif;font-size:26px;color:var(--acc);line-height:1}
+.ig-step b{display:block;font-family:Poppins,sans-serif;font-size:15px;margin:8px 0 6px;color:var(--ink)}
+.ig-step span{font-size:13.5px;color:var(--mut);line-height:1.5;display:block}
+.ig-arrow{align-self:center;color:#fff;background:var(--acc);font-size:14px;font-family:Poppins,sans-serif;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.ig-stat{background:transparent;border:none;border-top:3px solid var(--ink);border-radius:0;padding:16px 2px 0}
+.ig-stat .n{font-family:Anton,sans-serif;font-size:34px;color:var(--ink);line-height:1.05}
+.ig-stat span{font-size:13.5px;color:var(--mut);display:block;margin-top:8px;line-height:1.5}
+.ig-note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.ig-levels{display:flex;flex-direction:column}
+.lv{display:flex;gap:16px;align-items:flex-start;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:18px 6px;background:transparent}
+.lv:last-child{border-bottom:none}
+.lv .ln{font-family:Anton,sans-serif;font-size:24px;color:#9fb0ba;line-height:1}
+.lv.on{background:#eef5f5;border-radius:14px;box-shadow:inset 3px 0 0 var(--acc);border-bottom-color:transparent;padding-left:16px}
+.lv.on .ln{color:var(--acc)}
+.lv b{font-family:Poppins,sans-serif;font-size:16px;display:block;color:var(--ink)}
+.lv p{font-size:14px;color:var(--mut);margin:2px 0 0}
+.lv .act{margin-left:auto;font-family:Poppins,sans-serif;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff;background:var(--acc);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ig-tl{border-left:2px solid var(--line);padding-left:28px;display:flex;flex-direction:column;gap:22px;margin-top:6px}
+.ig-tl .st{position:relative}
+.ig-tl .st:before{content:"";position:absolute;left:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(13,122,135,.13)}
+.ig-tl .when{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ig-tl p{font-size:15px;color:#2b3a45;margin:4px 0 0}
+.ig-cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.ig-col{background:transparent;border:none;border-radius:0;padding:0}
+.ig-col h4{font-family:Poppins,sans-serif;font-size:16px;margin:0 0 10px;color:var(--ink)}
+.ig-col p{font-size:14.5px;color:var(--mut);margin:0 0 10px}
+.ig-col p:last-child{margin-bottom:0}
+.price-big{font-family:Anton,sans-serif;font-size:54px;color:var(--ink);line-height:1}
+.price-per{color:var(--mut);font-size:15px;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #c3ccd1;color:var(--ink);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px}
+.pullq{border:none;border-top:3px solid var(--acc);background:transparent;border-radius:0;padding:26px 2px 6px;margin:40px 0}
+.pullq p{font-family:Poppins,sans-serif;font-weight:600;font-size:22px;line-height:1.45;color:var(--ink);margin:0}
+.qline{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:var(--ink);margin:28px 0 6px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 6px}
+.rel .card{margin-bottom:0}
+.cta-soft{border:none;border-top:1px solid var(--line);border-radius:0;padding:32px 2px 6px;margin:40px 0;background:transparent}
+.cta-soft h3{font-family:Poppins,sans-serif;font-weight:700;font-size:22px;margin:0 0 10px;color:var(--ink)}
+.cta-soft p{color:var(--mut);font-size:15.5px;margin:0 0 20px}
+.src{color:var(--mut);font-size:13.5px}
+.igx{background:#fff;border-radius:26px;box-shadow:var(--shadow);padding:40px 42px;margin:40px 0}
+.igx-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.igx-mast{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.04em;color:var(--ink);border-bottom:4px solid var(--acc);padding-bottom:4px;line-height:1.1}
+.igx-kick{font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-transform:uppercase;display:flex;align-items:center;gap:12px;padding-top:6px}
+.igx-kick:after{content:"";width:44px;height:2px;background:var(--acc)}
+.igx-head{display:flex;gap:30px;margin:28px 0 32px;align-items:flex-start}
+.igx-head h3{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1.05;color:var(--ink);margin:0;flex:1.15}
+.igx-head h3 .acc{color:var(--acc)}
+.igx-sf{flex:1;border-left:2px solid var(--acc);padding-left:22px;color:#33434f;font-size:16.5px;line-height:1.55;margin:6px 0 0}
+.igx-cards{display:flex;align-items:stretch}
+.igx-card{flex:1;background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(16,28,38,.12);overflow:hidden;min-width:0}
+.igx-card img{width:100%;height:128px;object-fit:cover;display:block}
+.igx-media{height:128px;background:linear-gradient(155deg,#fdf4f2,#f3e3df);display:flex;align-items:center;justify-content:center}
+.igx-card .cb{padding:18px 18px 20px}
+.igx-lab{display:flex;align-items:center;gap:9px;font-family:Poppins,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);text-transform:uppercase}
+.igx-lab svg{flex:0 0 auto}
+.igx-rule{width:34px;height:3px;background:var(--acc);margin:11px 0 10px}
+.igx-card p{font-size:13.8px;color:#3c4c58;line-height:1.5;margin:0}
+.igx-arrow{align-self:center;flex:0 0 auto;width:34px;height:34px;margin:0 -12px;z-index:2;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-family:Poppins,sans-serif;box-shadow:0 6px 16px rgba(13,122,135,.35)}
+.igx-foot{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px;flex-wrap:wrap}
+.igx-foot .fl{display:flex;gap:14px;align-items:center;font-family:Poppins,sans-serif;font-size:16px;color:var(--ink)}
+.igx-foot .fl .acc{color:var(--acc);font-weight:600}
+.igx-foot .fr{font-family:Poppins,sans-serif;font-weight:600;color:var(--ink);font-size:15.5px}
+.igx-foot .fr:before{content:"/";color:var(--acc);margin-right:7px;font-weight:700}
+iframe{max-width:100%}
+.form-embed{margin:36px 0;width:100%}
+.form-embed iframe{display:block;width:100%;max-width:540px;height:620px;margin:0 auto;border:0;background:#fff;border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:700px){.form-embed iframe{height:690px}}
+@media(max-width:480px){.form-embed iframe{height:760px}}
+.lang{display:flex;gap:6px}.lang button{background:#fff;border:1px solid #c9d1d6;color:var(--mut);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:600;letter-spacing:.1em;cursor:pointer}.lang button.on{color:#fff;background:var(--acc);border-color:var(--acc)}
+.feat{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:none;box-shadow:var(--shadow);border-radius:26px;overflow:hidden;text-decoration:none;margin-bottom:30px}
+.feat img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.feat .fb{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.feat h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(26px,3.2vw,38px);line-height:1.15;color:var(--ink);margin:12px 0 12px}
+.feat p{color:var(--mut);font-size:16px;margin:0}
+.feat .pil{font-family:Poppins,sans-serif;font-size:11px;font-weight:600;letter-spacing:.22em;color:var(--acc);text-transform:uppercase}
+.badge{align-self:flex-start;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.2em;color:#fff;background:var(--acc);border-radius:999px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ncard{display:block;background:#fff;border:none;box-shadow:0 8px 22px rgba(16,28,38,.07);border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.ncard:hover{transform:translateY(-4px)}
+.ncard img{width:100%;height:170px;object-fit:cover;display:block}
+.ncard .nb{padding:20px}
+.ncard h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:700;line-height:1.3;color:var(--ink);margin:8px 0 8px}
+.ncard p{color:var(--mut);font-size:14px;margin:0}
+.ncard .pil{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--acc);text-transform:uppercase}
+.ncard .meta,.feat .meta{color:var(--mut);font-size:13px}
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.feat{grid-template-columns:1fr}.feat img{min-height:220px}}
+@media(max-width:760px){.igx{padding:28px 22px}.igx-head{flex-direction:column;gap:16px}.igx-cards{flex-direction:column;gap:20px}.igx-arrow{transform:rotate(90deg);margin:-6px auto}.igx-card img,.igx-media{height:150px}}
+@media(max-width:640px){.ig-stats{grid-template-columns:1fr}.ig-cols{grid-template-columns:1fr}.rel{grid-template-columns:1fr}.snav{display:none}.card.has-img{flex-direction:column;align-items:stretch}.card.has-img img.thumb{width:100%;height:180px}}
+</style>
+<style>
+/* ===== JE-NAV-2026: unified responsive header ===== */
+.je-head{position:sticky;top:0;z-index:90;background:rgba(247,247,244,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.je-in{max-width:1240px;margin:0 auto;padding:0 28px;display:flex;align-items:center;gap:24px;min-height:70px;position:relative}
+.je-logo{font-family:Anton,sans-serif;font-size:26px;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:4px solid var(--acc);padding-bottom:2px;line-height:1.15;flex:0 0 auto}
+.je-menu{display:flex;align-items:center;margin-left:auto}
+.je-links{display:flex;gap:6px;font-family:Poppins,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.je-links a{color:var(--mut);text-decoration:none;padding:12px 10px;border-radius:10px}
+.je-links a:hover{color:var(--acc)}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:inline-flex;align-items:center;font-family:Poppins,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;padding:12px 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;margin-left:14px;white-space:nowrap}
+.je-cta:hover{background:var(--acc)}
+.je-head .lang{flex:0 0 auto}
+.je-head .lang button{min-height:38px;padding:7px 13px}
+.je-burger{display:none;width:46px;height:46px;border:1px solid #c9d1d6;background:#fff;border-radius:12px;cursor:pointer;flex:0 0 auto;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.je-burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+.je-burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.je-burger.x span:nth-child(2){opacity:0}
+.je-burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:920px){
+.je-in{padding:0 20px;gap:12px;min-height:64px}
+.je-head .lang{margin-left:auto}
+.je-burger{display:flex}
+.je-menu{display:none;position:absolute;top:calc(100% + 1px);left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 28px 44px rgba(16,28,38,.16);padding:8px 20px 20px;margin-left:0}
+.je-menu.open{display:block}
+.je-links{flex-direction:column;gap:0}
+.je-links a{display:flex;align-items:center;min-height:54px;font-size:14px;letter-spacing:.13em;color:var(--ink);border-bottom:1px solid var(--line);border-radius:0;padding:6px 2px}
+.je-links a.on{color:var(--acc)}
+.je-cta{display:flex;justify-content:center;margin:16px 0 4px;min-height:52px;font-size:13px}
+}
+@media(max-width:400px){.je-logo{font-size:22px}.je-head .lang button{padding:6px 9px;min-height:36px}}
+section[id]{scroll-margin-top:86px}
+html,body{overflow-x:hidden;overflow-x:clip}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}}
+</style>
+
+<!-- ===== JE-SEO-2026 ===== -->
+<meta name="theme-color" content="#0d7a87">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Governança de IA não é burocracia: é permissão para escalar | Julio Esteves">
+<meta property="og:description" content="Quem trata governança de IA como burocracia acaba governando no improviso quando o primeiro incidente aparece. Governança proporcional, com inventário, classificação por risco e responsáveis nomeados, é o que permite escalar IA sem perder o controle.">
+<meta property="og:url" content="https://julioesteves.com/artigos/governanca-de-ia-nao-e-burocracia-permissao-escalar/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<meta property="og:site_name" content="Julio Esteves">
+<meta property="og:locale" content="pt_BR">
+<meta property="article:published_time" content="2027-01-02">
+<meta property="article:author" content="https://julioesteves.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Governança de IA não é burocracia: é permissão para escalar | Julio Esteves">
+<meta name="twitter:description" content="Quem trata governança de IA como burocracia acaba governando no improviso quando o primeiro incidente aparece. Governança proporcional, com inventário, classificação por risco e responsáveis nomeados, é o que permite escalar IA sem perder o controle.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Governança de IA não é burocracia: é permissão para escalar",
+ "description": "Quem trata governança de IA como burocracia acaba governando no improviso quando o primeiro incidente aparece. Governança proporcional, com inventário, classificação por risco e responsáveis nomeados, é o que permite escalar IA sem perder o controle.",
+ "image": [
+  "https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=1200&h=675&auto=format&fit=crop"
+ ],
+ "datePublished": "2027-01-02",
+ "dateModified": "2027-01-02",
+ "inLanguage": "pt",
+ "mainEntityOfPage": "https://julioesteves.com/artigos/governanca-de-ia-nao-e-burocracia-permissao-escalar/",
+ "author": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ },
+ "publisher": {
+  "@type": "Person",
+  "@id": "https://julioesteves.com/#julio-esteves",
+  "name": "Julio Esteves",
+  "url": "https://julioesteves.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://julioesteves.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artigos",
+   "item": "https://julioesteves.com/artigos/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Governança de IA não é burocracia: é permissão para escalar",
+   "item": "https://julioesteves.com/artigos/governanca-de-ia-nao-e-burocracia-permissao-escalar/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="je-head"><div class="je-in"><a class="je-logo" href="/">ESTEVES</a><nav class="je-menu" id="jeMenu"><div class="je-links"><a href="/" data-i="nav_home">INÍCIO</a><a href="/artigos/" data-i="nav_art" class="on">ARTIGOS</a><a href="/noticias/" data-i="nav_news">NOTÍCIAS</a><a href="/na-midia/" data-i="nav_mid">NA MÍDIA</a></div></nav><div class="lang"><button data-lang="pt" class="on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div><button class="je-burger" id="jeBurger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="jeMenu"><span></span><span></span><span></span></button></div></header>
+<main><div class="wrap">
+<p class="backlink"><a href="/artigos/" data-i="bk">← Todos os artigos</a></p>
+<article>
+<h1 data-i="e01">Governança de IA não é burocracia: é permissão para escalar</h1>
+<figure class="hero"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&amp;w=1200&amp;h=675&amp;auto=format&amp;fit=crop" alt="Fotografia: equipe reunida em escritório claro discutindo uma decisão em torno de uma mesa" width="1200" height="675">
+<figcaption data-i="cap">Governança não é o freio. É a pista.</figcaption></figure>
+<p class="lede" data-i="e02">Toda vez que proponho governança de IA numa empresa, alguém na sala traduz a palavra para burocracia antes de eu terminar a frase. É uma tradução injusta e cara. Quem trata governança como freio não elimina o controle: elimina apenas a parte planejada dele, e fica com a parte improvisada, que aparece depois, na forma de incidente, retrabalho e reunião de crise. Neste artigo defendo a tese oposta, com o método que uso na prática: governança proporcional, desenhada conforme o risco de cada uso, é a condição que permite escalar IA sem perder o controle. Sem ela, a empresa não anda mais rápido. Anda sem saber onde está pisando.</p>
+<h2 data-i="e03">O improviso que se disfarça de agilidade</h2>
+<p data-i="e04">Sem governança, cada área compra, testa e liga IA do seu jeito. O marketing assina uma ferramenta, o atendimento automatiza respostas, o comercial conecta um agente à base de clientes, e ninguém tem a foto completa. O resultado é previsível: inventário invisível, o mesmo risco avaliado três vezes em três áreas ou em nenhuma, e decisões sobre IA tomadas sem registro, impossíveis de reconstruir depois.</p>
+<p data-i="e05">Repare que nada disso parece lento no começo. Parece agilidade. A conta chega quando o primeiro incidente aparece: uma resposta errada para um cliente importante, um dado sensível exposto, um agente agindo além do combinado. Nesse dia, a empresa descobre que vai precisar de governança de qualquer jeito. Só que agora ela será construída às pressas, sob pressão, com o custo político de quem precisa explicar por que ninguém tinha pensado nisso antes.</p>
+<h2 data-i="e06">Governança mínima: quatro respostas, não quarenta documentos</h2>
+<p data-i="e07">Governança de IA, na versão que defendo, começa pequena. A empresa precisa conseguir responder a quatro perguntas sobre cada uso relevante de IA: o que está sendo usado, para quê, com quais dados e sob qual limite. Se essas quatro respostas existem e estão escritas, já existe governança. Se não existem, nenhum comitê mensal compensa a ausência delas.</p>
+<p data-i="e08">É exatamente esse o espírito da função Govern do NIST AI RMF 1.0: políticas, responsabilidades e cultura de gestão de risco como fundamento das outras funções, mapear, medir e gerenciar. E é também a lógica do sistema de gestão de IA da ISO/IEC 42001:2023, que pede política, responsabilidades definidas e melhoria contínua. Nenhum dos dois referenciais pede papelada pela papelada. Pedem que a decisão sobre risco tenha dono, critério e registro.</p>
+<div class="infog"><div class="ig-k" data-i="igk">Infográfico</div><h3 data-i="igt">Governança proporcional: o controle acompanha o risco do uso</h3><div class="ig-levels"><div class="lv"><div class="ln">1</div><div><b data-i="c1t">1. Uso simples, impacto baixo</b><p data-i="c1p">Resumo interno, apoio à redação, organização de informação sem dado sensível. Controle leve: uso registrado e responsável conhecido.</p></div></div><div class="lv"><div class="ln">2</div><div><b data-i="c2t">2. Uso relevante, impacto moderado</b><p data-i="c2p">Atendimento, classificação e apoio a decisões com dados da operação. Controle médio: aprovação prévia, limites definidos e revisão periódica.</p></div></div><div class="lv on"><div class="ln">3</div><div><b data-i="c3t">3. Uso sensível, impacto alto</b><p data-i="c3p">Decisão sobre pessoas, dinheiro ou direitos, dado sensível ou ação autônoma. Controle forte: aprovação formal, supervisão humana, registro completo e plano de interrupção.</p></div></div></div><p class="ig-note" data-i="ign">Regra prática: o erro não é controlar pouco nem controlar muito. É tratar tudo como se fosse igual, ou não tratar nada.</p></div>
+<h2 data-i="e09">A pergunta certa não é como controlar tudo</h2>
+<p data-i="e10">A pergunta que muda a conversa é outra: qual controle este uso específico precisa? Um assistente que resume reuniões internas não precisa do mesmo regime de um agente que responde clientes ou de um sistema que participa de decisões sobre pessoas. Tratar os três com o mesmo peso gera dois problemas ao mesmo tempo: burocracia inútil no uso simples, que ensina a equipe a contornar o processo, e controle insuficiente no uso sensível, que é onde o dano mora.</p>
+<p data-i="e11">Essa proporcionalidade é também a lógica central do Regulation (EU) 2024/1689, o EU AI Act: o nível de exigência acompanha o nível de risco do sistema e do uso. Não é uma lei de um controle único para tudo. É uma arquitetura de controles graduados. A gestão interna da empresa ganha quando copia essa lógica em vez de inventar um processo pesado próprio.</p>
+<h2 data-i="e12">O que a governança acelera de verdade</h2>
+<p data-i="e13">Um cenário, assinalado como cenário e não como caso real: duas empresas lançam o mesmo tipo de agente de atendimento. A primeira libera em uma semana, sem inventário nem limites escritos. A segunda leva três semanas, mas entra com dono nomeado, dados revisados, autonomia declarada e registro desde o primeiro dia. Na primeira troca difícil com um cliente, a primeira empresa para tudo: ninguém sabe o que o agente pode dizer, quem pode corrigi-lo ou como auditar o que ele já disse. A segunda corrige em horas e segue operando. Quem foi mais rápido?</p>
+<p data-i="e14">Governança não atrasa bons projetos. Atrasa retrabalho, incidente e reunião de crise. Ela também acelera a decisão seguinte: quando o portfólio de usos é visível e os critérios são conhecidos, aprovar o próximo caso de uso deixa de ser uma negociação do zero e vira aplicação de um padrão. É assim que empresas escalam IA: não liberando tudo, mas tornando a liberação repetível.</p>
+<aside class="pullq"><p data-i="pq">Governança de IA não é o freio. É a pista.</p></aside>
+<h2 data-i="e15">A minha previsão: governança vira critério de confiança e de compra</h2>
+<p data-i="e16">A minha previsão é que, nos próximos ciclos, governança de IA deixa de ser tema interno de compliance e vira critério externo de confiança. Clientes corporativos vão pedir evidência de como a empresa usa IA antes de assinar, do mesmo jeito que hoje pedem evidência sobre segurança da informação. A aplicação faseada do EU AI Act empurra nessa direção, e a procura por sistemas de gestão no espírito da ISO/IEC 42001 tende a crescer onde a IA já entrou em processos relevantes.</p>
+<p data-i="e17">As empresas que construírem essa evidência cedo vão vender mais fácil e escalar mais rápido, porque confiança documentada vira vantagem comercial. As que continuarem tratando governança como burocracia vão continuar governando, só que no improviso, depois do incidente, com plateia. Comece pelas quatro respostas: o que usa, para quê, com quais dados e sob qual limite. Govern Responsibly. Scale Confidently.</p>
+<h2 data-i="e18">Fontes e referenciais</h2>
+<ul><li data-i-html="e19">National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, função Govern, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado a 02-01-2027).</li><li data-i-html="e20">União Europeia, <em>Regulation (EU) 2024/1689 (AI Act)</em>, texto oficial, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado a 02-01-2027).</li><li data-i-html="e21">ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado a 02-01-2027).</li></ul>
+<hr>
+<p data-i-html="e22"><strong>Um recurso gratuito que partilho com a minha audiência:</strong> o AI Maturity Assessment ajuda a sua organização a verificar se inventário, responsáveis e limites de IA já existem e onde a governança precisa nascer: <a href="/avaliacao/">receber o assessment gratuito</a>.</p>
+</article>
+</div></main>
+<footer><div class="wrap">
+  <div class="logo" style="font-size:20px">JULIO ESTEVES</div>
+  <small>© 2026 Julio Esteves · <span data-i="foot">Lisboa, Portugal</span></small>
+</div></footer>
+<script>
+const T={"en": {"nav_home": "HOME", "nav_art": "ARTICLES", "nav_news": "NEWS", "nav_mid": "IN THE MEDIA", "bk": "← All articles", "foot": "Lisbon, Portugal", "igk": "Infographic", "e01": "AI governance is not bureaucracy: it is permission to scale", "cap": "Governance is not the brake. It is the track.", "e02": "Every time I propose AI governance in a company, someone in the room translates the word into bureaucracy before I finish the sentence. It is an unfair and expensive translation. Treating governance as a brake does not eliminate control: it eliminates only the planned part of it, and keeps the improvised part, which shows up later as an incident, rework and a crisis meeting. In this article I defend the opposite thesis, with the method I use in practice: proportional governance, designed according to the risk of each use, is the condition that allows scaling AI without losing control. Without it, the company does not move faster. It moves without knowing where it is stepping.", "e03": "The improvisation disguised as agility", "e04": "Without governance, each department buys, tests and switches on AI in its own way. Marketing subscribes to a tool, support automates answers, sales connects an agent to the customer base, and nobody has the full picture. The result is predictable: an invisible inventory, the same risk assessed three times in three departments or in none, and decisions about AI taken with no record, impossible to reconstruct later.", "e05": "Notice that none of this looks slow at the beginning. It looks like agility. The bill arrives when the first incident appears: a wrong answer to an important customer, sensitive data exposed, an agent acting beyond what was agreed. On that day, the company discovers it will need governance anyway. Only now it will be built in a hurry, under pressure, with the political cost of explaining why nobody had thought about it before.", "e06": "Minimum governance: four answers, not forty documents", "e07": "AI governance, in the version I defend, starts small. The company must be able to answer four questions about each relevant use of AI: what is being used, for what, with which data and under which limit. If those four answers exist and are written down, governance already exists. If they do not, no monthly committee makes up for their absence.", "e08": "That is exactly the spirit of the Govern function of the NIST AI RMF 1.0: policies, responsibilities and a risk management culture as the foundation of the other functions, Map, Measure and Manage. And it is also the logic of the AI management system of ISO/IEC 42001:2023, which calls for policy, defined responsibilities and continual improvement. Neither reference asks for paperwork for its own sake. They ask that decisions about risk have an owner, criteria and a record.", "igt": "Proportional governance: control follows the risk of the use", "c1t": "1. Simple use, low impact", "c1p": "Internal summaries, writing support, organising information with no sensitive data. Light control: registered use and a known owner.", "c2t": "2. Relevant use, moderate impact", "c2p": "Support, classification and decision support with operational data. Medium control: prior approval, defined limits and periodic review.", "c3t": "3. Sensitive use, high impact", "c3p": "Decisions about people, money or rights, sensitive data or autonomous action. Strong control: formal approval, human oversight, full logging and an interruption plan.", "ign": "Practical rule: the mistake is not controlling too little or too much. It is treating everything as if it were the same, or treating nothing at all.", "e09": "The right question is not how to control everything", "e10": "The question that changes the conversation is another one: which control does this specific use need? An assistant that summarises internal meetings does not need the same regime as an agent that answers customers or a system that takes part in decisions about people. Treating the three with the same weight creates two problems at once: useless bureaucracy in the simple use, which teaches the team to bypass the process, and insufficient control in the sensitive use, which is where the damage lives.", "e11": "This proportionality is also the central logic of Regulation (EU) 2024/1689, the EU AI Act: the level of requirement follows the level of risk of the system and the use. It is not a law of one single control for everything. It is an architecture of graduated controls. Internal management gains when it copies that logic instead of inventing a heavy process of its own.", "e12": "What governance really speeds up", "e13": "A scenario, marked as a scenario and not as a real case: two companies launch the same kind of support agent. The first releases it in one week, with no inventory and no written limits. The second takes three weeks, but goes live with a named owner, reviewed data, declared autonomy and logging from day one. At the first difficult exchange with a customer, the first company stops everything: nobody knows what the agent may say, who can correct it or how to audit what it has already said. The second corrects it in hours and keeps operating. Who was faster?", "e14": "Governance does not delay good projects. It delays rework, incidents and crisis meetings. It also speeds up the next decision: when the portfolio of uses is visible and the criteria are known, approving the next use case stops being a negotiation from zero and becomes the application of a standard. That is how companies scale AI: not by releasing everything, but by making release repeatable.", "pq": "AI governance is not the brake. It is the track.", "e15": "My prediction: governance becomes a criterion of trust and purchasing", "e16": "My prediction is that, in the coming cycles, AI governance stops being an internal compliance topic and becomes an external criterion of trust. Corporate customers will ask for evidence of how a company uses AI before signing, in the same way they now ask for evidence about information security. The phased application of the EU AI Act pushes in that direction, and demand for management systems in the spirit of ISO/IEC 42001 tends to grow wherever AI has already entered relevant processes.", "e17": "Companies that build that evidence early will sell more easily and scale faster, because documented trust becomes a commercial advantage. Those that keep treating governance as bureaucracy will keep governing, only improvised, after the incident, with an audience. Start with the four answers: what you use, for what, with which data and under which limit. Govern Responsibly. Scale Confidently.", "e18": "Sources and references", "e19": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, Govern function, 2023, https://www.nist.gov/itl/ai-risk-management-framework (accessed 02-01-2027).", "e20": "European Union, <em>Regulation (EU) 2024/1689 (AI Act)</em>, official text, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (accessed 02-01-2027).", "e21": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (accessed 02-01-2027).", "e22": "<strong>A free resource I share with my audience:</strong> the AI Maturity Assessment helps your organisation check whether an AI inventory, owners and limits already exist and where governance needs to be born: <a href=\"/avaliacao/\">get the free assessment</a>.", "pg_title": "AI governance is not bureaucracy: it is permission to scale | Julio Esteves"}, "es": {"nav_home": "INICIO", "nav_art": "ARTÍCULOS", "nav_news": "NOTICIAS", "nav_mid": "EN LOS MEDIOS", "bk": "← Todos los artículos", "foot": "Lisboa, Portugal", "igk": "Infografía", "e01": "La gobernanza de IA no es burocracia: es permiso para escalar", "cap": "La gobernanza no es el freno. Es la pista.", "e02": "Cada vez que propongo gobernanza de IA en una empresa, alguien en la sala traduce la palabra a burocracia antes de que termine la frase. Es una traducción injusta y cara. Quien trata la gobernanza como un freno no elimina el control: elimina solo la parte planificada de él, y se queda con la parte improvisada, que aparece después, en forma de incidente, retrabajo y reunión de crisis. En este artículo defiendo la tesis opuesta, con el método que uso en la práctica: la gobernanza proporcional, diseñada según el riesgo de cada uso, es la condición que permite escalar la IA sin perder el control. Sin ella, la empresa no va más rápido. Va sin saber dónde pisa.", "e03": "La improvisación disfrazada de agilidad", "e04": "Sin gobernanza, cada área compra, prueba y activa IA a su manera. Marketing contrata una herramienta, atención automatiza respuestas, ventas conecta un agente a la base de clientes, y nadie tiene la foto completa. El resultado es previsible: inventario invisible, el mismo riesgo evaluado tres veces en tres áreas o en ninguna, y decisiones sobre IA tomadas sin registro, imposibles de reconstruir después.", "e05": "Fíjese en que nada de esto parece lento al principio. Parece agilidad. La cuenta llega cuando aparece el primer incidente: una respuesta equivocada a un cliente importante, un dato sensible expuesto, un agente actuando más allá de lo acordado. Ese día, la empresa descubre que necesitará gobernanza de todos modos. Solo que ahora se construirá con prisa, bajo presión, con el costo político de explicar por qué nadie lo había pensado antes.", "e06": "Gobernanza mínima: cuatro respuestas, no cuarenta documentos", "e07": "La gobernanza de IA, en la versión que defiendo, empieza pequeña. La empresa debe poder responder a cuatro preguntas sobre cada uso relevante de IA: qué se está usando, para qué, con qué datos y bajo qué límite. Si esas cuatro respuestas existen y están escritas, ya existe gobernanza. Si no existen, ningún comité mensual compensa su ausencia.", "e08": "Ese es exactamente el espíritu de la función Govern del NIST AI RMF 1.0: políticas, responsabilidades y cultura de gestión de riesgo como fundamento de las demás funciones, Map, Measure y Manage. Y es también la lógica del sistema de gestión de IA de la ISO/IEC 42001:2023, que pide política, responsabilidades definidas y mejora continua. Ninguno de los dos referentes pide papeleo por el papeleo. Piden que la decisión sobre el riesgo tenga dueño, criterio y registro.", "igt": "Gobernanza proporcional: el control acompaña el riesgo del uso", "c1t": "1. Uso simple, impacto bajo", "c1p": "Resumen interno, apoyo a la redacción, organización de información sin datos sensibles. Control ligero: uso registrado y responsable conocido.", "c2t": "2. Uso relevante, impacto moderado", "c2p": "Atención, clasificación y apoyo a decisiones con datos de la operación. Control medio: aprobación previa, límites definidos y revisión periódica.", "c3t": "3. Uso sensible, impacto alto", "c3p": "Decisión sobre personas, dinero o derechos, datos sensibles o acción autónoma. Control fuerte: aprobación formal, supervisión humana, registro completo y plan de interrupción.", "ign": "Regla práctica: el error no es controlar poco ni controlar mucho. Es tratar todo como si fuera igual, o no tratar nada.", "e09": "La pregunta correcta no es cómo controlarlo todo", "e10": "La pregunta que cambia la conversación es otra: ¿qué control necesita este uso específico? Un asistente que resume reuniones internas no necesita el mismo régimen que un agente que responde a clientes o que un sistema que participa en decisiones sobre personas. Tratar los tres con el mismo peso genera dos problemas a la vez: burocracia inútil en el uso simple, que enseña al equipo a rodear el proceso, y control insuficiente en el uso sensible, que es donde vive el daño.", "e11": "Esa proporcionalidad es también la lógica central del Regulation (EU) 2024/1689, el EU AI Act: el nivel de exigencia acompaña el nivel de riesgo del sistema y del uso. No es una ley de un control único para todo. Es una arquitectura de controles graduados. La gestión interna de la empresa gana cuando copia esa lógica en lugar de inventar un proceso pesado propio.", "e12": "Lo que la gobernanza acelera de verdad", "e13": "Un escenario, señalado como escenario y no como caso real: dos empresas lanzan el mismo tipo de agente de atención. La primera lo libera en una semana, sin inventario ni límites escritos. La segunda tarda tres semanas, pero entra con dueño nombrado, datos revisados, autonomía declarada y registro desde el primer día. En el primer intercambio difícil con un cliente, la primera empresa lo detiene todo: nadie sabe qué puede decir el agente, quién puede corregirlo o cómo auditar lo que ya dijo. La segunda corrige en horas y sigue operando. ¿Quién fue más rápido?", "e14": "La gobernanza no retrasa los buenos proyectos. Retrasa el retrabajo, el incidente y la reunión de crisis. También acelera la decisión siguiente: cuando la cartera de usos es visible y los criterios son conocidos, aprobar el próximo caso de uso deja de ser una negociación desde cero y se convierte en la aplicación de un estándar. Así escalan las empresas la IA: no liberándolo todo, sino haciendo la liberación repetible.", "pq": "La gobernanza de IA no es el freno. Es la pista.", "e15": "Mi predicción: la gobernanza se convierte en criterio de confianza y de compra", "e16": "Mi predicción es que, en los próximos ciclos, la gobernanza de IA deja de ser un tema interno de cumplimiento y se convierte en un criterio externo de confianza. Los clientes corporativos pedirán evidencia de cómo la empresa usa la IA antes de firmar, del mismo modo que hoy piden evidencia sobre seguridad de la información. La aplicación por fases del EU AI Act empuja en esa dirección, y la demanda de sistemas de gestión en el espíritu de la ISO/IEC 42001 tiende a crecer donde la IA ya entró en procesos relevantes.", "e17": "Las empresas que construyan esa evidencia pronto venderán más fácil y escalarán más rápido, porque la confianza documentada se convierte en ventaja comercial. Las que sigan tratando la gobernanza como burocracia seguirán gobernando, solo que improvisando, después del incidente, con público. Empiece por las cuatro respuestas: qué usa, para qué, con qué datos y bajo qué límite. Govern Responsibly. Scale Confidently.", "e18": "Fuentes y referencias", "e19": "National Institute of Standards and Technology, <em>AI Risk Management Framework (AI RMF 1.0)</em>, función Govern, 2023, https://www.nist.gov/itl/ai-risk-management-framework (consultado el 02-01-2027).", "e20": "Unión Europea, <em>Regulation (EU) 2024/1689 (AI Act)</em>, texto oficial, https://eur-lex.europa.eu/eli/reg/2024/1689/oj (consultado el 02-01-2027).", "e21": "ISO, <em>ISO/IEC 42001:2023, Information technology, Artificial intelligence, Management system</em>, https://www.iso.org/standard/81230.html (consultado el 02-01-2027).", "e22": "<strong>Un recurso gratuito que comparto con mi audiencia:</strong> el AI Maturity Assessment ayuda a tu organización a verificar si ya existen inventario, responsables y límites de IA y dónde debe nacer la gobernanza: <a href=\"/avaliacao/\">recibir la evaluación gratuita</a>.", "pg_title": "La gobernanza de IA no es burocracia: es permiso para escalar | Julio Esteves"}};
+T.pt={pg_title:document.title};document.querySelectorAll("[data-i]").forEach(e=>{T.pt[e.getAttribute("data-i")]=e.textContent});document.querySelectorAll("[data-i-html]").forEach(e=>{T.pt[e.getAttribute("data-i-html")]=e.innerHTML});document.querySelectorAll("[data-i-ph]").forEach(e=>{T.pt[e.getAttribute("data-i-ph")]=e.placeholder});
+function setLang(l){document.querySelectorAll("[data-i]").forEach(e=>{const k=e.getAttribute("data-i");if(T[l]&&T[l][k])e.textContent=T[l][k]});document.querySelectorAll("[data-i-html]").forEach(e=>{const k=e.getAttribute("data-i-html");if(T[l]&&T[l][k])e.innerHTML=T[l][k]});if(T[l]&&T[l].pg_title)document.title=T[l].pg_title;document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",b.getAttribute("data-lang")===l));document.documentElement.lang=l;try{localStorage.setItem("je-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.getAttribute("data-lang"))));
+const q=new URLSearchParams(location.search).get("lang");const saved=(()=>{try{return localStorage.getItem("je-lang")}catch(e){return null}})();if(q&&T[q])setLang(q);else if(saved&&T[saved])setLang(saved);
+</script>
+
+<script>
+/* JE-NAV-2026: mobile menu toggle */
+(function(){var b=document.getElementById("jeBurger"),m=document.getElementById("jeMenu");if(!b||!m)return;function close(){m.classList.remove("open");b.classList.remove("x");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=m.classList.toggle("open");b.classList.toggle("x",o);b.setAttribute("aria-expanded",o?"true":"false")});m.querySelectorAll("a").forEach(function(a){a.addEventListener("click",close)});document.addEventListener("click",function(e){if(m.classList.contains("open")&&!m.contains(e.target)&&!b.contains(e.target))close()});window.addEventListener("resize",function(){if(window.innerWidth>920)close()})})();
+</script>
+</body>
+</html>
+</body>
+</html>
